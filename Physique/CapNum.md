@@ -10,6 +10,10 @@ Pour travailler sur un notebook, téléchargez-le ainsi que ses fichiers de donn
     * À télécharger: [notebook](CapNum/CapNum09/CapNum09_incertitudes_CapNum_regression_lineaire_03.ipynb){: download="CapNum09_incertitudes_CapNum_regression_lineaire_03.ipynb"}, [donnees.py](CapNum/CapNum09/donnees.py){: download="donnees.py"}, [donnees.txt](CapNum/CapNum09/donnees.txt){: download="donnees.txt"}
 * CapNum10, [CN4, épisode I: intégration numérique d'une équation non linéaire](https://youtu.be/N2untg6FpV4) (15 min 06 s)
     * À télécharger: [notebook](CapNum/CapNum10/CapNum10_meca_CapNum_effets_non_lineaires_01.ipynb){: download="CapNum10_meca_CapNum_effets_non_lineaires_01.ipynb"}, [donnees.py](CapNum/CapNum10/donnees.py){: download="donnees.py"}
+* CapNum11, [CN4, épisode II: intégration numérique d'une équation non linéaire](https://youtu.be/JuKH655eB0A) (17 min 10 s)
+    * À télécharger: [notebook](CapNum/CapNum11/CapNum11_meca_CapNum_effets_non_lineaires_02.ipynb){: download="CapNum11_meca_CapNum_effets_non_lineaires_02.ipynb"}, [donnees.py](CapNum/CapNum11/donnees.py){: download="donnees.py"}
+* CapNum12, [CN4, épisode III: intégration numérique d'une équation non linéaire](https://youtu.be/IsRVeC8J2O0) (11 min 33 s)
+    * À télécharger: [notebook](CapNum/CapNum12/CapNum12_meca_CapNum_effets_non_lineaires_03.ipynb){: download="CapNum12_meca_CapNum_effets_non_lineaires_03.ipynb"}, [donnees.py](CapNum/CapNum12/donnees.py){: download="donnees.py"}
 
 
 ## Vidéos incluses dans la page
@@ -29,6 +33,18 @@ Pour travailler sur un notebook, téléchargez-le ainsi que ses fichiers de donn
 * CapNum10, CN4, épisode I: intégration numérique d'une équation non linéaire
 <div style="text-align:center">
 <iframe width="560" height="315" src="https://www.youtube.com/embed/N2untg6FpV4" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+</div>
+
+
+* CapNum11, CN4, épisode II: intégration numérique d'une équation non linéaire
+<div style="text-align:center">
+<iframe width="560" height="315" src="https://www.youtube.com/embed/JuKH655eB0A" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+</div>
+
+
+* CapNum12, CN4, épisode III: intégration numérique d'une équation non linéaire
+<div style="text-align:center">
+<iframe width="560" height="315" src="https://www.youtube.com/embed/IsRVeC8J2O0" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
 </div>
 
 
