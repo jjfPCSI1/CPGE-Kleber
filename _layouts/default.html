@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+{% seo %}
+<link rel="stylesheet" href="{{ '/assets/site.css' | relative_url }}?v={{ site.time | date: '%s' }}">
+</head>
+<body data-base="{{ '/' | relative_url }}" data-version="{{ site.time | date: '%s' }}">
+<header>
+<nav aria-label="Menu">
+<a href="{{ '/' | relative_url }}">CPGE-Kleber</a>
+<a href="{{ '/' | relative_url }}#chapitres">Chapitres</a>
+<a href="{{ '/' | relative_url }}#types">Par type</a>
+<a href="{{ '/Physique/pdf.html' | relative_url }}">Notes et TD en pdf</a>
+<a href="{{ '/informatique.html' | relative_url }}">Informatique</a>
+<a href="https://www.youtube.com/c/JeanJulienFleck">YouTube</a>
+</nav>
+<form id="recherche" role="search" hidden>
+<input id="mots" type="search" placeholder="Rechercher…" aria-label="Rechercher une vidéo" autocomplete="off">
+<select id="type" aria-label="Type de vidéo"><option value="">Tous les types</option></select>
+</form>
+</header>
+<main id="resultats" hidden><h2 aria-live="polite"></h2><ul></ul></main>
+<main id="page">
+{{ content | replace: ' src="https://www.youtube.com/embed/', ' loading="lazy" src="https://www.youtube.com/embed/' }}
+</main>
+<footer><p>Lycée Kléber, PCSI1. <a href="https://github.com/jjfPCSI1/CPGE-Kleber">Code du site sur GitHub</a></p></footer>
+<script src="{{ '/assets/site.js' | relative_url }}?v={{ site.time | date: '%s' }}"></script>
+</body>
+</html>

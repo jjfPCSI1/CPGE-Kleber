@@ -2,8 +2,6 @@ from fabrique_sous_pages import *
 
 CHAP_PHYS = lecture_chap('chapitres_physique.csv')
 
-import glob
-
 liste_chapitres = CHAP_PHYS.keys()
 
 # Trier les chapitres en fonction de la clé "ordre"
@@ -27,21 +25,9 @@ for chapitre, details in chapitres_tries:
     if old_bloc != bloc:
         old_bloc = bloc
         s += '\n\n## {}\n\n'.format(bloc)
-    C = chapitre
-    if 'S' in chapitre and len(chapitre) < 3:
-        C = chapitre[0] + '0' + chapitre[1]
-    pdf = ''
-    tde = ''
-    tdc = ''
-    tdi = ''
-    liste = glob.glob('Physique/pdf/{}*.pdf'.format(C))
-    if len(liste) > 0: pdf = liste[0].replace('Physique/','')
-    liste = glob.glob('Physique/pdf/td{}*enonce.pdf'.format(C))
-    if len(liste) > 0: tde = liste[0].replace('Physique/','')
-    liste = glob.glob('Physique/pdf/td{}*indications.pdf'.format(C))
-    if len(liste) > 0: tdi = liste[0].replace('Physique/','')
-    liste = glob.glob('Physique/pdf/td{}*corrige.pdf'.format(C))
-    if len(liste) > 0: tdc = liste[0].replace('Physique/','')
+    pdfs = pdf_du_chapitre(chapitre)
+    pdf, tde = pdfs.get('cours', ''), pdfs.get('enonce', '')
+    tdi, tdc = pdfs.get('indications', ''), pdfs.get('corrige', '')
     print(f"Chapitre: {chapitre}, Ordre: {details['Ordre']}", pdf)
     s += '* {}, {}: [Vidéos]({}.html)'.format(chapitre, details['Titre'], chapitre)
     if pdf != '': s+= ', [notes de cours]({})'.format(pdf)

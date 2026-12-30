@@ -1,372 +1,162 @@
 # Exercices de TD en Physique
 
+## Induction
 
+### [I1, Champ magnétique](I1.html)
 
-### Induction
-
-* [TD I1 et I2, partie 1](https://youtu.be/nuIbV-iBHbw)
-<div style="text-align:center">
-<iframe width="560" height="315" src="https://www.youtube.com/embed/nuIbV-iBHbw" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
-</div>
-* [TD I1 et I2, partie 1](https://youtu.be/nuIbV-iBHbw?t=541)
-<div style="text-align:center">
-<iframe width="560" height="315" src="https://www.youtube.com/embed/nuIbV-iBHbw?t=541" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
-</div>
-* [TD I3, loi de Faraday, partie 1](https://youtu.be/WS5DD5V5-Qk)
-<div style="text-align:center">
-<iframe width="560" height="315" src="https://www.youtube.com/embed/WS5DD5V5-Qk" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
-</div>
-* [TD I3, loi de Faraday, partie 2](https://youtu.be/EG9b0B68E2w)
-<div style="text-align:center">
-<iframe width="560" height="315" src="https://www.youtube.com/embed/EG9b0B68E2w" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
-</div>
-* [TD I4 Circuit mobile dans un champ stationnaire, partie 1](https://youtu.be/6_xqPg7rCiE)
-<div style="text-align:center">
-<iframe width="560" height="315" src="https://www.youtube.com/embed/6_xqPg7rCiE" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
-</div>
-* [TD I4 Circuit mobile dans un champ stationnaire, partie 2](https://youtu.be/Zq_Muua8LrU)
-<div style="text-align:center">
-<iframe width="560" height="315" src="https://www.youtube.com/embed/Zq_Muua8LrU" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
-</div>
-* [TD I4 Circuit mobile dans un champ stationnaire, partie 3](https://youtu.be/BlJoB1P1u18)
-<div style="text-align:center">
-<iframe width="560" height="315" src="https://www.youtube.com/embed/BlJoB1P1u18" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
-</div>
-* [TDI5, Circuit fixe soumis à un champ variable, partie 1](https://youtu.be/NCYg_-ljX6w)
-<div style="text-align:center">
-<iframe width="560" height="315" src="https://www.youtube.com/embed/NCYg_-ljX6w" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
-</div>
-* [TDI5, Circuit fixe soumis à un champ variable, partie 2](https://youtu.be/NJuFpIj1hwg)
-<div style="text-align:center">
-<iframe width="560" height="315" src="https://www.youtube.com/embed/NJuFpIj1hwg" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+<div class="grille">
+<div class="video"><a href="https://youtu.be/nuIbV-iBHbw" data-video="nuIbV-iBHbw"><img src="https://i.ytimg.com/vi/nuIbV-iBHbw/mqdefault.jpg" alt="" loading="lazy"><span>TD I1 et I2, partie 1</span></a></div>
 </div>
 
+### [I2, Forces de Laplace](I2.html)
 
-### Thermodynamique
-
-* [TD T0T1, partie 1](https://youtu.be/d18akoqTae4)
-<div style="text-align:center">
-<iframe width="560" height="315" src="https://www.youtube.com/embed/d18akoqTae4" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
-</div>
-* [TDT0T1, partie 2](https://youtu.be/tJq8GvrwOrY)
-<div style="text-align:center">
-<iframe width="560" height="315" src="https://www.youtube.com/embed/tJq8GvrwOrY" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
-</div>
-* [Limitateur de pression, T0, Ex06](https://youtu.be/rNdWPLfwtvA)
-<div style="text-align:center">
-<iframe width="560" height="315" src="https://www.youtube.com/embed/rNdWPLfwtvA" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
-</div>
-* [Glaçons et écologie, T0, Ex08](https://youtu.be/fTHAJgOo6IU)
-<div style="text-align:center">
-<iframe width="560" height="315" src="https://www.youtube.com/embed/fTHAJgOo6IU" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
-</div>
-* [Flottaison de deux boules, T0, Ex09](https://youtu.be/Njm3KBUJQkE)
-<div style="text-align:center">
-<iframe width="560" height="315" src="https://www.youtube.com/embed/Njm3KBUJQkE" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
-</div>
-* [TDT0 - Exo 2 "Poussée d'Archimède"](https://youtu.be/vdbDwMKLOok)
-<div style="text-align:center">
-<iframe width="560" height="315" src="https://www.youtube.com/embed/vdbDwMKLOok" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
-</div>
-* [TDT0 Exo 10 - Oscillateur d'Archimède](https://youtu.be/3zgGXJEiN3Y)
-<div style="text-align:center">
-<iframe width="560" height="315" src="https://www.youtube.com/embed/3zgGXJEiN3Y" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
-</div>
-* [Niveaux de population dans le dioxygène, T0, Ex17](https://youtu.be/_VjkVGft9nU)
-<div style="text-align:center">
-<iframe width="560" height="315" src="https://www.youtube.com/embed/_VjkVGft9nU" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
-</div>
-* [Distribution canonique dans l'hélium, T0, Ex18](https://youtu.be/VdAzLxjNz4A)
-<div style="text-align:center">
-<iframe width="560" height="315" src="https://www.youtube.com/embed/VdAzLxjNz4A" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
-</div>
-* [Pneu de fourgonette, T0, Ex16](https://youtu.be/OP2YWCss-O8)
-<div style="text-align:center">
-<iframe width="560" height="315" src="https://www.youtube.com/embed/OP2YWCss-O8" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
-</div>
-* [Barrage hémicylindrique, T0, Ex21](https://youtu.be/o45jq4sXtMI)
-<div style="text-align:center">
-<iframe width="560" height="315" src="https://www.youtube.com/embed/o45jq4sXtMI" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
-</div>
-* [Ballon atmosphérique, T0, Ex25](https://youtu.be/Pl1DIUqYwCo)
-<div style="text-align:center">
-<iframe width="560" height="315" src="https://www.youtube.com/embed/Pl1DIUqYwCo" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
-</div>
-* [TD T0T1, partie 1](https://youtu.be/d18akoqTae4)
-<div style="text-align:center">
-<iframe width="560" height="315" src="https://www.youtube.com/embed/d18akoqTae4" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
-</div>
-* [TDT0T1, partie 2](https://youtu.be/tJq8GvrwOrY)
-<div style="text-align:center">
-<iframe width="560" height="315" src="https://www.youtube.com/embed/tJq8GvrwOrY" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
-</div>
-* [Lecture table thermo, T2, Ex01](https://youtu.be/NssSqHn1hF0)
-<div style="text-align:center">
-<iframe width="560" height="315" src="https://www.youtube.com/embed/NssSqHn1hF0" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
-</div>
-* [Lecture de tables thermodynamiques, T2, Ex02](https://youtu.be/iXsQ4X1gZ7s)
-<div style="text-align:center">
-<iframe width="560" height="315" src="https://www.youtube.com/embed/iXsQ4X1gZ7s" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
-</div>
-* [De l'eau qui bout à 70°C, T2, Ex03](https://youtu.be/9f9elCuFDww)
-<div style="text-align:center">
-<iframe width="560" height="315" src="https://www.youtube.com/embed/9f9elCuFDww" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
-</div>
-* [Isothermes expérimentales de SF6, T2, Ex04](https://youtu.be/sPgyXsnDf9I)
-<div style="text-align:center">
-<iframe width="560" height="315" src="https://www.youtube.com/embed/sPgyXsnDf9I" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
-</div>
-* [Humidité relative et masse en eau, T2, Ex05 et 06](https://youtu.be/9FAIlrM3D4s)
-<div style="text-align:center">
-<iframe width="560" height="315" src="https://www.youtube.com/embed/9FAIlrM3D4s" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
-</div>
-* [Marmite sous pression ! T2, Ex09](https://youtu.be/jLh4GAivJ9M)
-<div style="text-align:center">
-<iframe width="560" height="315" src="https://www.youtube.com/embed/jLh4GAivJ9M" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
-</div>
-* [Pression au fond des océans, T2, Ex12](https://youtu.be/2PKyVu6PabA)
-<div style="text-align:center">
-<iframe width="560" height="315" src="https://www.youtube.com/embed/2PKyVu6PabA" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
-</div>
-* [Transformations d'un gaz réel, T2, Ex15](https://youtu.be/8q0sHgazEvw)
-<div style="text-align:center">
-<iframe width="560" height="315" src="https://www.youtube.com/embed/8q0sHgazEvw" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
-</div>
-* [Lecture d'un abaque, T2, Ex17](https://youtu.be/wz7yKmFVvCc)
-<div style="text-align:center">
-<iframe width="560" height="315" src="https://www.youtube.com/embed/wz7yKmFVvCc" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
-</div>
-* [Masse de vapeur, T2, Ex18](https://youtu.be/Feqtf11dAuc)
-<div style="text-align:center">
-<iframe width="560" height="315" src="https://www.youtube.com/embed/Feqtf11dAuc" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
-</div>
-* [Thermomètre de Galilée, T2, Ex21](https://youtu.be/z_LwetUgJ6M)
-<div style="text-align:center">
-<iframe width="560" height="315" src="https://www.youtube.com/embed/z_LwetUgJ6M" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
-</div>
-* [Cylindre et piston avec de l'eau, T2, Ex24](https://youtu.be/sH6bH_oRWMo)
-<div style="text-align:center">
-<iframe width="560" height="315" src="https://www.youtube.com/embed/sH6bH_oRWMo" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
-</div>
-* [Diagramme de Clapeyron, (1/4)lecture du travail](https://youtu.be/HVJW3qC5glc)
-<div style="text-align:center">
-<iframe width="560" height="315" src="https://www.youtube.com/embed/HVJW3qC5glc" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
-</div>
-* [Clapeyron, (2/4) Exemple du cycle d'Ericsson](https://youtu.be/ZjGxGV-spIg)
-<div style="text-align:center">
-<iframe width="560" height="315" src="https://www.youtube.com/embed/ZjGxGV-spIg" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
-</div>
-* [Clapeyron, (3/4) théorème des moments](https://youtu.be/_lg9BuSepmo)
-<div style="text-align:center">
-<iframe width="560" height="315" src="https://www.youtube.com/embed/_lg9BuSepmo" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
-</div>
-* [Clapeyron, application au réfrigérateur](https://youtu.be/kXR_HGJXLf0)
-<div style="text-align:center">
-<iframe width="560" height="315" src="https://www.youtube.com/embed/kXR_HGJXLf0" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
-</div>
-* [Le travail dépend du chemin suivi, T3, Ex01](https://youtu.be/ohbzhTEPb3E)
-<div style="text-align:center">
-<iframe width="560" height="315" src="https://www.youtube.com/embed/ohbzhTEPb3E" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
-</div>
-* [Evolution rectiligne, T3, Ex02](https://youtu.be/4aTRmoEIK5k)
-<div style="text-align:center">
-<iframe width="560" height="315" src="https://www.youtube.com/embed/4aTRmoEIK5k" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
-</div>
-* [Compression isotherme et détente adiabatique, T3, Ex04](https://youtu.be/ZmkTB_oAgcU)
-<div style="text-align:center">
-<iframe width="560" height="315" src="https://www.youtube.com/embed/ZmkTB_oAgcU" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
-</div>
-* [Confinement dans trois compartiments, T3, Ex08](https://youtu.be/gH8DPAPfEKM)
-<div style="text-align:center">
-<iframe width="560" height="315" src="https://www.youtube.com/embed/gH8DPAPfEKM" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
-</div>
-* [Oscillations adiabatiques d'un piston, T3, Ex12](https://youtu.be/bH9nDcUjWek)
-<div style="text-align:center">
-<iframe width="560" height="315" src="https://www.youtube.com/embed/bH9nDcUjWek" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
-</div>
-* [Expérience de Clément-Desormes, T3, Ex13](https://youtu.be/kd4FvBhmrTc)
-<div style="text-align:center">
-<iframe width="560" height="315" src="https://www.youtube.com/embed/kd4FvBhmrTc" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
-</div>
-* [Confinement d'un gaz par un liquide, T3, Ex15](https://youtu.be/nN7MPDjkz1E)
-<div style="text-align:center">
-<iframe width="560" height="315" src="https://www.youtube.com/embed/nN7MPDjkz1E" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
-</div>
-* [Cylindre et piston, T3, Ex16](https://youtu.be/orPuAVzuG1E)
-<div style="text-align:center">
-<iframe width="560" height="315" src="https://www.youtube.com/embed/orPuAVzuG1E" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
-</div>
-* [Cycle de Lenoir, T3, Ex17](https://youtu.be/IW9lSyTvplY)
-<div style="text-align:center">
-<iframe width="560" height="315" src="https://www.youtube.com/embed/IW9lSyTvplY" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
-</div>
-* [Application directe avec changement d'état, T4, Ex02](https://youtu.be/EF_6YixS_1I)
-<div style="text-align:center">
-<iframe width="560" height="315" src="https://www.youtube.com/embed/EF_6YixS_1I" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
-</div>
-* [Richtig oder Falsh, Premier principe, T4, Ex03](https://youtu.be/v2UXt1R2-tU)
-<div style="text-align:center">
-<iframe width="560" height="315" src="https://www.youtube.com/embed/v2UXt1R2-tU" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
-</div>
-* [Comparaison Gaz Réel et Gaz Parfait, T4, Ex08](https://youtu.be/EHy4fs2XCLs)
-<div style="text-align:center">
-<iframe width="560" height="315" src="https://www.youtube.com/embed/EHy4fs2XCLs" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
-</div>
-* [Arrêt par sac de sable, T4, Ex14](https://youtu.be/xJEHK1ZSJ_4)
-<div style="text-align:center">
-<iframe width="560" height="315" src="https://www.youtube.com/embed/xJEHK1ZSJ_4" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
-</div>
-* [Chauffage d'un gaz par une résistance, T4, Ex17](https://youtu.be/l_9Qz3iD6BQ)
-<div style="text-align:center">
-<iframe width="560" height="315" src="https://www.youtube.com/embed/l_9Qz3iD6BQ" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
-</div>
-* [Lecture d'un diagramme enthalpique, T4, Ex15](https://youtu.be/VSXKufMuzAY)
-<div style="text-align:center">
-<iframe width="560" height="315" src="https://www.youtube.com/embed/VSXKufMuzAY" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
-</div>
-* [Fusil à air comprimé, T4, Ex18](https://youtu.be/JsFFXwHKTI4)
-<div style="text-align:center">
-<iframe width="560" height="315" src="https://www.youtube.com/embed/JsFFXwHKTI4" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
-</div>
-* [Calorimétrie, méthode des débits, T4, Ex19](https://youtu.be/9MCBwedLapE)
-<div style="text-align:center">
-<iframe width="560" height="315" src="https://www.youtube.com/embed/9MCBwedLapE" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
-</div>
-* [Histoires d'eau, T4, Ex20](https://youtu.be/46SQqQ29ECA)
-<div style="text-align:center">
-<iframe width="560" height="315" src="https://www.youtube.com/embed/46SQqQ29ECA" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
-</div>
-* [Expérience de Rückardt, T4, Ex21](https://youtu.be/bpd1lPgvZjI)
-<div style="text-align:center">
-<iframe width="560" height="315" src="https://www.youtube.com/embed/bpd1lPgvZjI" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
-</div>
-* [Turboréacteur, T4, Ex22](https://youtu.be/8zo83Ur1xWc)
-<div style="text-align:center">
-<iframe width="560" height="315" src="https://www.youtube.com/embed/8zo83Ur1xWc" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
-</div>
-* [Condensation de vapeur d'eau, T5, Ex05](https://youtu.be/qFPVpF-op6E)
-<div style="text-align:center">
-<iframe width="560" height="315" src="https://www.youtube.com/embed/qFPVpF-op6E" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
-</div>
-* [Enoncé de Clausius du second principe, T5, Ex12](https://youtu.be/2WcT4lLvOCw)
-<div style="text-align:center">
-<iframe width="560" height="315" src="https://www.youtube.com/embed/2WcT4lLvOCw" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
-</div>
-* [Bilans d'énergie et d'entropie, T5, Ex13](https://youtu.be/zGljePI3e2I)
-<div style="text-align:center">
-<iframe width="560" height="315" src="https://www.youtube.com/embed/zGljePI3e2I" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
-</div>
-* [Evolution isentropique d'un mélange de gaz parfaits, T5, Ex15](https://youtu.be/f7GmRgfzuUI)
-<div style="text-align:center">
-<iframe width="560" height="315" src="https://www.youtube.com/embed/f7GmRgfzuUI" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
-</div>
-* [Mélange d'eau liquide et d'eau vapeur dans un calorimètre, T5, Ex17](https://youtu.be/3nRBuJCDmAY)
-<div style="text-align:center">
-<iframe width="560" height="315" src="https://www.youtube.com/embed/3nRBuJCDmAY" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
-</div>
-* [Vaporisation dans le vide, T5, Ex18](https://youtu.be/ooiciiA-INA)
-<div style="text-align:center">
-<iframe width="560" height="315" src="https://www.youtube.com/embed/ooiciiA-INA" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
-</div>
-* [Surfusion, T5, Ex20](https://youtu.be/AFapVMlGQ1g)
-<div style="text-align:center">
-<iframe width="560" height="315" src="https://www.youtube.com/embed/AFapVMlGQ1g" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
-</div>
-* [Fonction caractéristique, T5, Ex24](https://youtu.be/Xdn7expggoE)
-<div style="text-align:center">
-<iframe width="560" height="315" src="https://www.youtube.com/embed/Xdn7expggoE" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
-</div>
-* [Transformation irréversible d'un gaz parfait, T5, Ex26](https://youtu.be/R7u4EIRWTdQ)
-<div style="text-align:center">
-<iframe width="560" height="315" src="https://www.youtube.com/embed/R7u4EIRWTdQ" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
-</div>
-* [Installation frigorifique, T6, Ex01](https://youtu.be/ME2J-ZipWp0)
-<div style="text-align:center">
-<iframe width="560" height="315" src="https://www.youtube.com/embed/ME2J-ZipWp0" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
-</div>
-* [Réfrigérateur réversible puis irréversible, T6, Ex02](https://youtu.be/h8miwYitki8)
-<div style="text-align:center">
-<iframe width="560" height="315" src="https://www.youtube.com/embed/h8miwYitki8" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
-</div>
-* [Développement durable, T6, Ex03](https://youtu.be/dOb966R64y4)
-<div style="text-align:center">
-<iframe width="560" height="315" src="https://www.youtube.com/embed/dOb966R64y4" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
-</div>
-* [Comment marche une centrale nucléaire, T6, Ex05](https://youtu.be/WHeSF_D6VNs)
-<div style="text-align:center">
-<iframe width="560" height="315" src="https://www.youtube.com/embed/WHeSF_D6VNs" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
-</div>
-* [Mise en route d'un réfrigérateur, T6, Ex06](https://youtu.be/lc-C2IGM5Bw)
-<div style="text-align:center">
-<iframe width="560" height="315" src="https://www.youtube.com/embed/lc-C2IGM5Bw" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
-</div>
-* [Cycle Diesel, T6, Ex08](https://youtu.be/_3dJN5Qib_s)
-<div style="text-align:center">
-<iframe width="560" height="315" src="https://www.youtube.com/embed/_3dJN5Qib_s" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
-</div>
-* [Solidification et fonctionnement d'un réfrigérateur, T6, Ex07](https://youtu.be/2wVDF8BNY3k)
-<div style="text-align:center">
-<iframe width="560" height="315" src="https://www.youtube.com/embed/2wVDF8BNY3k" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
-</div>
-* [Machine de Linde, production de N2, T6, Ex09](https://youtu.be/qB2BNvIyqnQ)
-<div style="text-align:center">
-<iframe width="560" height="315" src="https://www.youtube.com/embed/qB2BNvIyqnQ" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
-</div>
-* [Machine à vapeur avec surchauffe, T6, Ex10](https://youtu.be/RiCx7yrVIhk)
-<div style="text-align:center">
-<iframe width="560" height="315" src="https://www.youtube.com/embed/RiCx7yrVIhk" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
-</div>
-* [Machine avec fluide en écoulement, T6, Ex13](https://youtu.be/ntlwiDfGT5A)
-<div style="text-align:center">
-<iframe width="560" height="315" src="https://www.youtube.com/embed/ntlwiDfGT5A" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
-</div>
-* [Pompe à chaleur avec pseudo-source, T6, Ex14](https://youtu.be/W5WYoAE7_a4)
-<div style="text-align:center">
-<iframe width="560" height="315" src="https://www.youtube.com/embed/W5WYoAE7_a4" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
-</div>
-* [Machine à vapeur, T6, Ex15](https://youtu.be/718nFJFSdvc)
-<div style="text-align:center">
-<iframe width="560" height="315" src="https://www.youtube.com/embed/718nFJFSdvc" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
-</div>
-* [Erratum, TDT6, Ex15](https://youtu.be/MHhFR9gVKLQ)
-<div style="text-align:center">
-<iframe width="560" height="315" src="https://www.youtube.com/embed/MHhFR9gVKLQ" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
-</div>
-* [MP XENS 2012, T6, Ex17, partie 1, diagramme de Mollier](https://youtu.be/aCpNyXRco2E)
-<div style="text-align:center">
-<iframe width="560" height="315" src="https://www.youtube.com/embed/aCpNyXRco2E" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
-</div>
-* [MP XENS 2012, T6, Ex17, partie 2, pompe à chaleur, le cycle](https://youtu.be/_ZwpL4YVO9I)
-<div style="text-align:center">
-<iframe width="560" height="315" src="https://www.youtube.com/embed/_ZwpL4YVO9I" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
-</div>
-* [MP XENS 2012, T6, Ex17, partie 3, cycle du compresseur](https://youtu.be/blXStlBo6-U)
-<div style="text-align:center">
-<iframe width="560" height="315" src="https://www.youtube.com/embed/blXStlBo6-U" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+<div class="grille">
+<div class="video"><a href="https://youtu.be/nuIbV-iBHbw?t=541" data-video="nuIbV-iBHbw"><img src="https://i.ytimg.com/vi/nuIbV-iBHbw/mqdefault.jpg" alt="" loading="lazy"><span>TD I1 et I2, partie 1</span></a></div>
 </div>
 
+### [I3, Loi de Faraday](I3.html)
 
-### Phénomènes ondulatoires
-
-* [S11, Exos 1 à 4](https://youtu.be/r5mHWGwlj74)
-<div style="text-align:center">
-<iframe width="560" height="315" src="https://www.youtube.com/embed/r5mHWGwlj74" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
-</div>
-* [Quantalouette, S11, Ex09](https://youtu.be/7bW6xF9MF1I)
-<div style="text-align:center">
-<iframe width="560" height="315" src="https://www.youtube.com/embed/7bW6xF9MF1I" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
-</div>
-* [Quantum interference experiment with large molecules, S11, Ex14](https://youtu.be/UqVaLmI_6yg)
-<div style="text-align:center">
-<iframe width="560" height="315" src="https://www.youtube.com/embed/UqVaLmI_6yg" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
-</div>
-* [Principe de superposition linéaire, S11, Ex17](https://youtu.be/l1aT0Rz2Dfg)
-<div style="text-align:center">
-<iframe width="560" height="315" src="https://www.youtube.com/embed/l1aT0Rz2Dfg" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
-</div>
-* [Puits infini et niveau de Fermi, S11, Ex20](https://youtu.be/DbZuuv_a7vI)
-<div style="text-align:center">
-<iframe width="560" height="315" src="https://www.youtube.com/embed/DbZuuv_a7vI" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+<div class="grille">
+<div class="video"><a href="https://youtu.be/WS5DD5V5-Qk" data-video="WS5DD5V5-Qk"><img src="https://i.ytimg.com/vi/WS5DD5V5-Qk/mqdefault.jpg" alt="" loading="lazy"><span>TD I3, loi de Faraday, partie 1</span></a></div>
+<div class="video"><a href="https://youtu.be/EG9b0B68E2w" data-video="EG9b0B68E2w"><img src="https://i.ytimg.com/vi/EG9b0B68E2w/mqdefault.jpg" alt="" loading="lazy"><span>TD I3, loi de Faraday, partie 2</span></a></div>
 </div>
 
+### [I4, Circuit mobile dans un champ stationnaire](I4.html)
+
+<div class="grille">
+<div class="video"><a href="https://youtu.be/6_xqPg7rCiE" data-video="6_xqPg7rCiE"><img src="https://i.ytimg.com/vi/6_xqPg7rCiE/mqdefault.jpg" alt="" loading="lazy"><span>TD I4 Circuit mobile dans un champ stationnaire, partie 1</span></a></div>
+<div class="video"><a href="https://youtu.be/Zq_Muua8LrU" data-video="Zq_Muua8LrU"><img src="https://i.ytimg.com/vi/Zq_Muua8LrU/mqdefault.jpg" alt="" loading="lazy"><span>TD I4 Circuit mobile dans un champ stationnaire, partie 2</span></a></div>
+<div class="video"><a href="https://youtu.be/BlJoB1P1u18" data-video="BlJoB1P1u18"><img src="https://i.ytimg.com/vi/BlJoB1P1u18/mqdefault.jpg" alt="" loading="lazy"><span>TD I4 Circuit mobile dans un champ stationnaire, partie 3</span></a></div>
+</div>
+
+### [I5, Circuit fixe dans un champ variable](I5.html)
+
+<div class="grille">
+<div class="video"><a href="https://youtu.be/NCYg_-ljX6w" data-video="NCYg_-ljX6w"><img src="https://i.ytimg.com/vi/NCYg_-ljX6w/mqdefault.jpg" alt="" loading="lazy"><span>TDI5, Circuit fixe soumis à un champ variable, partie 1</span></a></div>
+<div class="video"><a href="https://youtu.be/NJuFpIj1hwg" data-video="NJuFpIj1hwg"><img src="https://i.ytimg.com/vi/NJuFpIj1hwg/mqdefault.jpg" alt="" loading="lazy"><span>TDI5, Circuit fixe soumis à un champ variable, partie 2</span></a></div>
+</div>
+
+## Thermodynamique
+
+### [T0, Statique des fluides](T0.html)
+
+<div class="grille">
+<div class="video"><a href="https://youtu.be/d18akoqTae4" data-video="d18akoqTae4"><img src="https://i.ytimg.com/vi/d18akoqTae4/mqdefault.jpg" alt="" loading="lazy"><span>TD T0T1, partie 1</span></a></div>
+<div class="video"><a href="https://youtu.be/tJq8GvrwOrY" data-video="tJq8GvrwOrY"><img src="https://i.ytimg.com/vi/tJq8GvrwOrY/mqdefault.jpg" alt="" loading="lazy"><span>TDT0T1, partie 2</span></a></div>
+<div class="video"><a href="https://youtu.be/rNdWPLfwtvA" data-video="rNdWPLfwtvA"><img src="https://i.ytimg.com/vi/rNdWPLfwtvA/mqdefault.jpg" alt="" loading="lazy"><span>Limitateur de pression, T0, Ex06</span></a></div>
+<div class="video"><a href="https://youtu.be/fTHAJgOo6IU" data-video="fTHAJgOo6IU"><img src="https://i.ytimg.com/vi/fTHAJgOo6IU/mqdefault.jpg" alt="" loading="lazy"><span>Glaçons et écologie, T0, Ex08</span></a></div>
+<div class="video"><a href="https://youtu.be/Njm3KBUJQkE" data-video="Njm3KBUJQkE"><img src="https://i.ytimg.com/vi/Njm3KBUJQkE/mqdefault.jpg" alt="" loading="lazy"><span>Flottaison de deux boules, T0, Ex09</span></a></div>
+<div class="video"><a href="https://youtu.be/vdbDwMKLOok" data-video="vdbDwMKLOok"><img src="https://i.ytimg.com/vi/vdbDwMKLOok/mqdefault.jpg" alt="" loading="lazy"><span>TDT0 - Exo 2 &quot;Poussée d&#x27;Archimède&quot;</span></a></div>
+<div class="video"><a href="https://youtu.be/3zgGXJEiN3Y" data-video="3zgGXJEiN3Y"><img src="https://i.ytimg.com/vi/3zgGXJEiN3Y/mqdefault.jpg" alt="" loading="lazy"><span>TDT0 Exo 10 - Oscillateur d&#x27;Archimède</span></a></div>
+<div class="video"><a href="https://youtu.be/_VjkVGft9nU" data-video="_VjkVGft9nU"><img src="https://i.ytimg.com/vi/_VjkVGft9nU/mqdefault.jpg" alt="" loading="lazy"><span>Niveaux de population dans le dioxygène, T0, Ex17</span></a></div>
+<div class="video"><a href="https://youtu.be/VdAzLxjNz4A" data-video="VdAzLxjNz4A"><img src="https://i.ytimg.com/vi/VdAzLxjNz4A/mqdefault.jpg" alt="" loading="lazy"><span>Distribution canonique dans l&#x27;hélium, T0, Ex18</span></a></div>
+<div class="video"><a href="https://youtu.be/OP2YWCss-O8" data-video="OP2YWCss-O8"><img src="https://i.ytimg.com/vi/OP2YWCss-O8/mqdefault.jpg" alt="" loading="lazy"><span>Pneu de fourgonette, T0, Ex16</span></a></div>
+<div class="video"><a href="https://youtu.be/o45jq4sXtMI" data-video="o45jq4sXtMI"><img src="https://i.ytimg.com/vi/o45jq4sXtMI/mqdefault.jpg" alt="" loading="lazy"><span>Barrage hémicylindrique, T0, Ex21</span></a></div>
+<div class="video"><a href="https://youtu.be/Pl1DIUqYwCo" data-video="Pl1DIUqYwCo"><img src="https://i.ytimg.com/vi/Pl1DIUqYwCo/mqdefault.jpg" alt="" loading="lazy"><span>Ballon atmosphérique, T0, Ex25</span></a></div>
+</div>
+
+### [T1, Approche microscopique et macroscopique d’un système à l’équilibre](T1.html)
+
+<div class="grille">
+<div class="video"><a href="https://youtu.be/d18akoqTae4" data-video="d18akoqTae4"><img src="https://i.ytimg.com/vi/d18akoqTae4/mqdefault.jpg" alt="" loading="lazy"><span>TD T0T1, partie 1</span></a></div>
+<div class="video"><a href="https://youtu.be/tJq8GvrwOrY" data-video="tJq8GvrwOrY"><img src="https://i.ytimg.com/vi/tJq8GvrwOrY/mqdefault.jpg" alt="" loading="lazy"><span>TDT0T1, partie 2</span></a></div>
+</div>
+
+### [T2, Gaz réels, phases condensées et changement d’état](T2.html)
+
+<div class="grille">
+<div class="video"><a href="https://youtu.be/NssSqHn1hF0" data-video="NssSqHn1hF0"><img src="https://i.ytimg.com/vi/NssSqHn1hF0/mqdefault.jpg" alt="" loading="lazy"><span>Lecture table thermo, T2, Ex01</span></a></div>
+<div class="video"><a href="https://youtu.be/iXsQ4X1gZ7s" data-video="iXsQ4X1gZ7s"><img src="https://i.ytimg.com/vi/iXsQ4X1gZ7s/mqdefault.jpg" alt="" loading="lazy"><span>Lecture de tables thermodynamiques, T2, Ex02</span></a></div>
+<div class="video"><a href="https://youtu.be/9f9elCuFDww" data-video="9f9elCuFDww"><img src="https://i.ytimg.com/vi/9f9elCuFDww/mqdefault.jpg" alt="" loading="lazy"><span>De l&#x27;eau qui bout à 70°C, T2, Ex03</span></a></div>
+<div class="video"><a href="https://youtu.be/sPgyXsnDf9I" data-video="sPgyXsnDf9I"><img src="https://i.ytimg.com/vi/sPgyXsnDf9I/mqdefault.jpg" alt="" loading="lazy"><span>Isothermes expérimentales de SF6, T2, Ex04</span></a></div>
+<div class="video"><a href="https://youtu.be/9FAIlrM3D4s" data-video="9FAIlrM3D4s"><img src="https://i.ytimg.com/vi/9FAIlrM3D4s/mqdefault.jpg" alt="" loading="lazy"><span>Humidité relative et masse en eau, T2, Ex05 et 06</span></a></div>
+<div class="video"><a href="https://youtu.be/jLh4GAivJ9M" data-video="jLh4GAivJ9M"><img src="https://i.ytimg.com/vi/jLh4GAivJ9M/mqdefault.jpg" alt="" loading="lazy"><span>Marmite sous pression ! T2, Ex09</span></a></div>
+<div class="video"><a href="https://youtu.be/2PKyVu6PabA" data-video="2PKyVu6PabA"><img src="https://i.ytimg.com/vi/2PKyVu6PabA/mqdefault.jpg" alt="" loading="lazy"><span>Pression au fond des océans, T2, Ex12</span></a></div>
+<div class="video"><a href="https://youtu.be/8q0sHgazEvw" data-video="8q0sHgazEvw"><img src="https://i.ytimg.com/vi/8q0sHgazEvw/mqdefault.jpg" alt="" loading="lazy"><span>Transformations d&#x27;un gaz réel, T2, Ex15</span></a></div>
+<div class="video"><a href="https://youtu.be/wz7yKmFVvCc" data-video="wz7yKmFVvCc"><img src="https://i.ytimg.com/vi/wz7yKmFVvCc/mqdefault.jpg" alt="" loading="lazy"><span>Lecture d&#x27;un abaque, T2, Ex17</span></a></div>
+<div class="video"><a href="https://youtu.be/Feqtf11dAuc" data-video="Feqtf11dAuc"><img src="https://i.ytimg.com/vi/Feqtf11dAuc/mqdefault.jpg" alt="" loading="lazy"><span>Masse de vapeur, T2, Ex18</span></a></div>
+<div class="video"><a href="https://youtu.be/z_LwetUgJ6M" data-video="z_LwetUgJ6M"><img src="https://i.ytimg.com/vi/z_LwetUgJ6M/mqdefault.jpg" alt="" loading="lazy"><span>Thermomètre de Galilée, T2, Ex21</span></a></div>
+<div class="video"><a href="https://youtu.be/sH6bH_oRWMo" data-video="sH6bH_oRWMo"><img src="https://i.ytimg.com/vi/sH6bH_oRWMo/mqdefault.jpg" alt="" loading="lazy"><span>Cylindre et piston avec de l&#x27;eau, T2, Ex24</span></a></div>
+<div class="video"><a href="https://youtu.be/HVJW3qC5glc" data-video="HVJW3qC5glc"><img src="https://i.ytimg.com/vi/HVJW3qC5glc/mqdefault.jpg" alt="" loading="lazy"><span>Diagramme de Clapeyron, (1/4)lecture du travail</span></a></div>
+<div class="video"><a href="https://youtu.be/ZjGxGV-spIg" data-video="ZjGxGV-spIg"><img src="https://i.ytimg.com/vi/ZjGxGV-spIg/mqdefault.jpg" alt="" loading="lazy"><span>Clapeyron, (2/4) Exemple du cycle d&#x27;Ericsson</span></a></div>
+<div class="video"><a href="https://youtu.be/_lg9BuSepmo" data-video="_lg9BuSepmo"><img src="https://i.ytimg.com/vi/_lg9BuSepmo/mqdefault.jpg" alt="" loading="lazy"><span>Clapeyron, (3/4) théorème des moments</span></a></div>
+<div class="video"><a href="https://youtu.be/kXR_HGJXLf0" data-video="kXR_HGJXLf0"><img src="https://i.ytimg.com/vi/kXR_HGJXLf0/mqdefault.jpg" alt="" loading="lazy"><span>Clapeyron, application au réfrigérateur</span></a></div>
+</div>
+
+### [T3, Energie échangée par un système lors d’une transformation](T3.html)
+
+<div class="grille">
+<div class="video"><a href="https://youtu.be/ohbzhTEPb3E" data-video="ohbzhTEPb3E"><img src="https://i.ytimg.com/vi/ohbzhTEPb3E/mqdefault.jpg" alt="" loading="lazy"><span>Le travail dépend du chemin suivi, T3, Ex01</span></a></div>
+<div class="video"><a href="https://youtu.be/4aTRmoEIK5k" data-video="4aTRmoEIK5k"><img src="https://i.ytimg.com/vi/4aTRmoEIK5k/mqdefault.jpg" alt="" loading="lazy"><span>Evolution rectiligne, T3, Ex02</span></a></div>
+<div class="video"><a href="https://youtu.be/ZmkTB_oAgcU" data-video="ZmkTB_oAgcU"><img src="https://i.ytimg.com/vi/ZmkTB_oAgcU/mqdefault.jpg" alt="" loading="lazy"><span>Compression isotherme et détente adiabatique, T3, Ex04</span></a></div>
+<div class="video"><a href="https://youtu.be/gH8DPAPfEKM" data-video="gH8DPAPfEKM"><img src="https://i.ytimg.com/vi/gH8DPAPfEKM/mqdefault.jpg" alt="" loading="lazy"><span>Confinement dans trois compartiments, T3, Ex08</span></a></div>
+<div class="video"><a href="https://youtu.be/bH9nDcUjWek" data-video="bH9nDcUjWek"><img src="https://i.ytimg.com/vi/bH9nDcUjWek/mqdefault.jpg" alt="" loading="lazy"><span>Oscillations adiabatiques d&#x27;un piston, T3, Ex12</span></a></div>
+<div class="video"><a href="https://youtu.be/kd4FvBhmrTc" data-video="kd4FvBhmrTc"><img src="https://i.ytimg.com/vi/kd4FvBhmrTc/mqdefault.jpg" alt="" loading="lazy"><span>Expérience de Clément-Desormes, T3, Ex13</span></a></div>
+<div class="video"><a href="https://youtu.be/nN7MPDjkz1E" data-video="nN7MPDjkz1E"><img src="https://i.ytimg.com/vi/nN7MPDjkz1E/mqdefault.jpg" alt="" loading="lazy"><span>Confinement d&#x27;un gaz par un liquide, T3, Ex15</span></a></div>
+<div class="video"><a href="https://youtu.be/orPuAVzuG1E" data-video="orPuAVzuG1E"><img src="https://i.ytimg.com/vi/orPuAVzuG1E/mqdefault.jpg" alt="" loading="lazy"><span>Cylindre et piston, T3, Ex16</span></a></div>
+<div class="video"><a href="https://youtu.be/IW9lSyTvplY" data-video="IW9lSyTvplY"><img src="https://i.ytimg.com/vi/IW9lSyTvplY/mqdefault.jpg" alt="" loading="lazy"><span>Cycle de Lenoir, T3, Ex17</span></a></div>
+</div>
+
+### [T4, Premier principe de la thermodynamique, bilans d’énergie](T4.html)
+
+<div class="grille">
+<div class="video"><a href="https://youtu.be/EF_6YixS_1I" data-video="EF_6YixS_1I"><img src="https://i.ytimg.com/vi/EF_6YixS_1I/mqdefault.jpg" alt="" loading="lazy"><span>Application directe avec changement d&#x27;état, T4, Ex02</span></a></div>
+<div class="video"><a href="https://youtu.be/v2UXt1R2-tU" data-video="v2UXt1R2-tU"><img src="https://i.ytimg.com/vi/v2UXt1R2-tU/mqdefault.jpg" alt="" loading="lazy"><span>Richtig oder Falsh, Premier principe, T4, Ex03</span></a></div>
+<div class="video"><a href="https://youtu.be/EHy4fs2XCLs" data-video="EHy4fs2XCLs"><img src="https://i.ytimg.com/vi/EHy4fs2XCLs/mqdefault.jpg" alt="" loading="lazy"><span>Comparaison Gaz Réel et Gaz Parfait, T4, Ex08</span></a></div>
+<div class="video"><a href="https://youtu.be/xJEHK1ZSJ_4" data-video="xJEHK1ZSJ_4"><img src="https://i.ytimg.com/vi/xJEHK1ZSJ_4/mqdefault.jpg" alt="" loading="lazy"><span>Arrêt par sac de sable, T4, Ex14</span></a></div>
+<div class="video"><a href="https://youtu.be/l_9Qz3iD6BQ" data-video="l_9Qz3iD6BQ"><img src="https://i.ytimg.com/vi/l_9Qz3iD6BQ/mqdefault.jpg" alt="" loading="lazy"><span>Chauffage d&#x27;un gaz par une résistance, T4, Ex17</span></a></div>
+<div class="video"><a href="https://youtu.be/VSXKufMuzAY" data-video="VSXKufMuzAY"><img src="https://i.ytimg.com/vi/VSXKufMuzAY/mqdefault.jpg" alt="" loading="lazy"><span>Lecture d&#x27;un diagramme enthalpique, T4, Ex15</span></a></div>
+<div class="video"><a href="https://youtu.be/JsFFXwHKTI4" data-video="JsFFXwHKTI4"><img src="https://i.ytimg.com/vi/JsFFXwHKTI4/mqdefault.jpg" alt="" loading="lazy"><span>Fusil à air comprimé, T4, Ex18</span></a></div>
+<div class="video"><a href="https://youtu.be/9MCBwedLapE" data-video="9MCBwedLapE"><img src="https://i.ytimg.com/vi/9MCBwedLapE/mqdefault.jpg" alt="" loading="lazy"><span>Calorimétrie, méthode des débits, T4, Ex19</span></a></div>
+<div class="video"><a href="https://youtu.be/46SQqQ29ECA" data-video="46SQqQ29ECA"><img src="https://i.ytimg.com/vi/46SQqQ29ECA/mqdefault.jpg" alt="" loading="lazy"><span>Histoires d&#x27;eau, T4, Ex20</span></a></div>
+<div class="video"><a href="https://youtu.be/bpd1lPgvZjI" data-video="bpd1lPgvZjI"><img src="https://i.ytimg.com/vi/bpd1lPgvZjI/mqdefault.jpg" alt="" loading="lazy"><span>Expérience de Rückardt, T4, Ex21</span></a></div>
+<div class="video"><a href="https://youtu.be/8zo83Ur1xWc" data-video="8zo83Ur1xWc"><img src="https://i.ytimg.com/vi/8zo83Ur1xWc/mqdefault.jpg" alt="" loading="lazy"><span>Turboréacteur, T4, Ex22</span></a></div>
+</div>
+
+### [T5, Deuxième principe de la thermodynamique, bilans d’entropie](T5.html)
+
+<div class="grille">
+<div class="video"><a href="https://youtu.be/qFPVpF-op6E" data-video="qFPVpF-op6E"><img src="https://i.ytimg.com/vi/qFPVpF-op6E/mqdefault.jpg" alt="" loading="lazy"><span>Condensation de vapeur d&#x27;eau, T5, Ex05</span></a></div>
+<div class="video"><a href="https://youtu.be/2WcT4lLvOCw" data-video="2WcT4lLvOCw"><img src="https://i.ytimg.com/vi/2WcT4lLvOCw/mqdefault.jpg" alt="" loading="lazy"><span>Enoncé de Clausius du second principe, T5, Ex12</span></a></div>
+<div class="video"><a href="https://youtu.be/zGljePI3e2I" data-video="zGljePI3e2I"><img src="https://i.ytimg.com/vi/zGljePI3e2I/mqdefault.jpg" alt="" loading="lazy"><span>Bilans d&#x27;énergie et d&#x27;entropie, T5, Ex13</span></a></div>
+<div class="video"><a href="https://youtu.be/f7GmRgfzuUI" data-video="f7GmRgfzuUI"><img src="https://i.ytimg.com/vi/f7GmRgfzuUI/mqdefault.jpg" alt="" loading="lazy"><span>Evolution isentropique d&#x27;un mélange de gaz parfaits, T5, Ex15</span></a></div>
+<div class="video"><a href="https://youtu.be/3nRBuJCDmAY" data-video="3nRBuJCDmAY"><img src="https://i.ytimg.com/vi/3nRBuJCDmAY/mqdefault.jpg" alt="" loading="lazy"><span>Mélange d&#x27;eau liquide et d&#x27;eau vapeur dans un calorimètre, T5, Ex17</span></a></div>
+<div class="video"><a href="https://youtu.be/ooiciiA-INA" data-video="ooiciiA-INA"><img src="https://i.ytimg.com/vi/ooiciiA-INA/mqdefault.jpg" alt="" loading="lazy"><span>Vaporisation dans le vide, T5, Ex18</span></a></div>
+<div class="video"><a href="https://youtu.be/AFapVMlGQ1g" data-video="AFapVMlGQ1g"><img src="https://i.ytimg.com/vi/AFapVMlGQ1g/mqdefault.jpg" alt="" loading="lazy"><span>Surfusion, T5, Ex20</span></a></div>
+<div class="video"><a href="https://youtu.be/Xdn7expggoE" data-video="Xdn7expggoE"><img src="https://i.ytimg.com/vi/Xdn7expggoE/mqdefault.jpg" alt="" loading="lazy"><span>Fonction caractéristique, T5, Ex24</span></a></div>
+<div class="video"><a href="https://youtu.be/R7u4EIRWTdQ" data-video="R7u4EIRWTdQ"><img src="https://i.ytimg.com/vi/R7u4EIRWTdQ/mqdefault.jpg" alt="" loading="lazy"><span>Transformation irréversible d&#x27;un gaz parfait, T5, Ex26</span></a></div>
+</div>
+
+### [T6, Machines thermiques](T6.html)
+
+<div class="grille">
+<div class="video"><a href="https://youtu.be/ME2J-ZipWp0" data-video="ME2J-ZipWp0"><img src="https://i.ytimg.com/vi/ME2J-ZipWp0/mqdefault.jpg" alt="" loading="lazy"><span>Installation frigorifique, T6, Ex01</span></a></div>
+<div class="video"><a href="https://youtu.be/h8miwYitki8" data-video="h8miwYitki8"><img src="https://i.ytimg.com/vi/h8miwYitki8/mqdefault.jpg" alt="" loading="lazy"><span>Réfrigérateur réversible puis irréversible, T6, Ex02</span></a></div>
+<div class="video"><a href="https://youtu.be/dOb966R64y4" data-video="dOb966R64y4"><img src="https://i.ytimg.com/vi/dOb966R64y4/mqdefault.jpg" alt="" loading="lazy"><span>Développement durable, T6, Ex03</span></a></div>
+<div class="video"><a href="https://youtu.be/WHeSF_D6VNs" data-video="WHeSF_D6VNs"><img src="https://i.ytimg.com/vi/WHeSF_D6VNs/mqdefault.jpg" alt="" loading="lazy"><span>Comment marche une centrale nucléaire, T6, Ex05</span></a></div>
+<div class="video"><a href="https://youtu.be/lc-C2IGM5Bw" data-video="lc-C2IGM5Bw"><img src="https://i.ytimg.com/vi/lc-C2IGM5Bw/mqdefault.jpg" alt="" loading="lazy"><span>Mise en route d&#x27;un réfrigérateur, T6, Ex06</span></a></div>
+<div class="video"><a href="https://youtu.be/_3dJN5Qib_s" data-video="_3dJN5Qib_s"><img src="https://i.ytimg.com/vi/_3dJN5Qib_s/mqdefault.jpg" alt="" loading="lazy"><span>Cycle Diesel, T6, Ex08</span></a></div>
+<div class="video"><a href="https://youtu.be/2wVDF8BNY3k" data-video="2wVDF8BNY3k"><img src="https://i.ytimg.com/vi/2wVDF8BNY3k/mqdefault.jpg" alt="" loading="lazy"><span>Solidification et fonctionnement d&#x27;un réfrigérateur, T6, Ex07</span></a></div>
+<div class="video"><a href="https://youtu.be/qB2BNvIyqnQ" data-video="qB2BNvIyqnQ"><img src="https://i.ytimg.com/vi/qB2BNvIyqnQ/mqdefault.jpg" alt="" loading="lazy"><span>Machine de Linde, production de N2, T6, Ex09</span></a></div>
+<div class="video"><a href="https://youtu.be/RiCx7yrVIhk" data-video="RiCx7yrVIhk"><img src="https://i.ytimg.com/vi/RiCx7yrVIhk/mqdefault.jpg" alt="" loading="lazy"><span>Machine à vapeur avec surchauffe, T6, Ex10</span></a></div>
+<div class="video"><a href="https://youtu.be/ntlwiDfGT5A" data-video="ntlwiDfGT5A"><img src="https://i.ytimg.com/vi/ntlwiDfGT5A/mqdefault.jpg" alt="" loading="lazy"><span>Machine avec fluide en écoulement, T6, Ex13</span></a></div>
+<div class="video"><a href="https://youtu.be/W5WYoAE7_a4" data-video="W5WYoAE7_a4"><img src="https://i.ytimg.com/vi/W5WYoAE7_a4/mqdefault.jpg" alt="" loading="lazy"><span>Pompe à chaleur avec pseudo-source, T6, Ex14</span></a></div>
+<div class="video"><a href="https://youtu.be/718nFJFSdvc" data-video="718nFJFSdvc"><img src="https://i.ytimg.com/vi/718nFJFSdvc/mqdefault.jpg" alt="" loading="lazy"><span>Machine à vapeur, T6, Ex15</span></a></div>
+<div class="video"><a href="https://youtu.be/MHhFR9gVKLQ" data-video="MHhFR9gVKLQ"><img src="https://i.ytimg.com/vi/MHhFR9gVKLQ/mqdefault.jpg" alt="" loading="lazy"><span>Erratum, TDT6, Ex15</span></a></div>
+<div class="video"><a href="https://youtu.be/aCpNyXRco2E" data-video="aCpNyXRco2E"><img src="https://i.ytimg.com/vi/aCpNyXRco2E/mqdefault.jpg" alt="" loading="lazy"><span>MP XENS 2012, T6, Ex17, partie 1, diagramme de Mollier</span></a></div>
+<div class="video"><a href="https://youtu.be/_ZwpL4YVO9I" data-video="_ZwpL4YVO9I"><img src="https://i.ytimg.com/vi/_ZwpL4YVO9I/mqdefault.jpg" alt="" loading="lazy"><span>MP XENS 2012, T6, Ex17, partie 2, pompe à chaleur, le cycle</span></a></div>
+<div class="video"><a href="https://youtu.be/blXStlBo6-U" data-video="blXStlBo6-U"><img src="https://i.ytimg.com/vi/blXStlBo6-U/mqdefault.jpg" alt="" loading="lazy"><span>MP XENS 2012, T6, Ex17, partie 3, cycle du compresseur</span></a></div>
+</div>
+
+## Phénomènes ondulatoires
+
+### [S11, Introduction au monde quantique](S11.html)
+
+<div class="grille">
+<div class="video"><a href="https://youtu.be/r5mHWGwlj74" data-video="r5mHWGwlj74"><img src="https://i.ytimg.com/vi/r5mHWGwlj74/mqdefault.jpg" alt="" loading="lazy"><span>S11, Exos 1 à 4</span></a></div>
+<div class="video"><a href="https://youtu.be/7bW6xF9MF1I" data-video="7bW6xF9MF1I"><img src="https://i.ytimg.com/vi/7bW6xF9MF1I/mqdefault.jpg" alt="" loading="lazy"><span>Quantalouette, S11, Ex09</span></a></div>
+<div class="video"><a href="https://youtu.be/UqVaLmI_6yg" data-video="UqVaLmI_6yg"><img src="https://i.ytimg.com/vi/UqVaLmI_6yg/mqdefault.jpg" alt="" loading="lazy"><span>Quantum interference experiment with large molecules, S11, Ex14</span></a></div>
+<div class="video"><a href="https://youtu.be/l1aT0Rz2Dfg" data-video="l1aT0Rz2Dfg"><img src="https://i.ytimg.com/vi/l1aT0Rz2Dfg/mqdefault.jpg" alt="" loading="lazy"><span>Principe de superposition linéaire, S11, Ex17</span></a></div>
+<div class="video"><a href="https://youtu.be/DbZuuv_a7vI" data-video="DbZuuv_a7vI"><img src="https://i.ytimg.com/vi/DbZuuv_a7vI/mqdefault.jpg" alt="" loading="lazy"><span>Puits infini et niveau de Fermi, S11, Ex20</span></a></div>
+</div>
 

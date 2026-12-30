@@ -1,24 +1,19 @@
 # Par définition en Physique
 
+## Electricité & Mécanique
 
+### [S7, Oscillateurs amortis, régime sinusoïdal forcé](S7.html)
 
-### Mécanique
-
-* [Par déf, force centrale conservative ?](https://youtu.be/-qFl4VbnpKU)
-<div style="text-align:center">
-<iframe width="560" height="315" src="https://www.youtube.com/embed/-qFl4VbnpKU" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+<div class="grille">
+<div class="video"><a href="https://youtu.be/Bwr80nZXxW8" data-video="Bwr80nZXxW8"><img src="https://i.ytimg.com/vi/Bwr80nZXxW8/mqdefault.jpg" alt="" loading="lazy"><span>Par déf, Impédance complexe</span></a></div>
+<div class="video"><a href="https://youtu.be/QrAbmfEGpvQ" data-video="QrAbmfEGpvQ"><img src="https://i.ytimg.com/vi/QrAbmfEGpvQ/mqdefault.jpg" alt="" loading="lazy"><span>Par déf, notation complexe en régime sinusoïdal forcé</span></a></div>
 </div>
 
+## Mécanique
 
-### Electricité & Mécanique
+### [M7, Mouvement dans un champ de force centrale conservatif](M7.html)
 
-* [Par déf, Impédance complexe](https://youtu.be/Bwr80nZXxW8)
-<div style="text-align:center">
-<iframe width="560" height="315" src="https://www.youtube.com/embed/Bwr80nZXxW8" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+<div class="grille">
+<div class="video"><a href="https://youtu.be/-qFl4VbnpKU" data-video="-qFl4VbnpKU"><img src="https://i.ytimg.com/vi/-qFl4VbnpKU/mqdefault.jpg" alt="" loading="lazy"><span>Par déf, force centrale conservative ?</span></a></div>
 </div>
-* [Par déf, notation complexe en régime sinusoïdal forcé](https://youtu.be/QrAbmfEGpvQ)
-<div style="text-align:center">
-<iframe width="560" height="315" src="https://www.youtube.com/embed/QrAbmfEGpvQ" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
-</div>
-
 
