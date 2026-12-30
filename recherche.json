@@ -4059,26 +4059,6 @@
 },
 {
 "titre": "Vitesse et accélération en coordonnées cylindriques",
-"lien": "https://youtu.be/YfbY69V2dR4",
-"chapitres": [
-"M1"
-],
-"types": [
-"Animation"
-]
-},
-{
-"titre": "Les coordonnées cylindriques en 1 minute",
-"lien": "https://youtube.com/shorts/rYfazfRml90",
-"chapitres": [
-"M1"
-],
-"types": [
-"Animation"
-]
-},
-{
-"titre": "Vitesse et accélération en coordonnées sphériques (hors programme)",
 "lien": "https://youtu.be/AIbOwR8c42k",
 "chapitres": [
 "M1"
@@ -4088,8 +4068,28 @@
 ]
 },
 {
-"titre": "Les coordonnées sphériques en 1 minute (hors programme)",
+"titre": "Les coordonnées cylindriques en 1 minute",
 "lien": "https://youtube.com/shorts/E_2wi4vEXqE",
+"chapitres": [
+"M1"
+],
+"types": [
+"Animation"
+]
+},
+{
+"titre": "Vitesse et accélération en coordonnées sphériques (hors programme)",
+"lien": "https://youtu.be/YfbY69V2dR4",
+"chapitres": [
+"M1"
+],
+"types": [
+"Animation"
+]
+},
+{
+"titre": "Les coordonnées sphériques en 1 minute (hors programme)",
+"lien": "https://youtube.com/shorts/rYfazfRml90",
 "chapitres": [
 "M1"
 ],
