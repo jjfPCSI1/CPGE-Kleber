@@ -38,6 +38,8 @@
 
 <div class="grille">
 <div class="video short"><a href="https://youtube.com/shorts/rxOAt-qW-qo?feature=share" data-video="rxOAt-qW-qo"><img src="https://i.ytimg.com/vi/rxOAt-qW-qo/mqdefault.jpg" alt="" loading="lazy"><span>PrepaTD: Circuits du premier ordre, énoncé</span></a></div>
+<div class="video"><a href="https://youtu.be/0jgNpP-33YM" data-video="0jgNpP-33YM"><img src="https://i.ytimg.com/vi/0jgNpP-33YM/mqdefault.jpg" alt="" loading="lazy"><span>PrepaTD: Circuits du premier ordre, corrigé, 1/2</span></a></div>
+<div class="video"><a href="https://youtu.be/IUELKnhLtgc" data-video="IUELKnhLtgc"><img src="https://i.ytimg.com/vi/IUELKnhLtgc/mqdefault.jpg" alt="" loading="lazy"><span>PrepaTD: Circuits du premier ordre, corrigé, 2/2</span></a></div>
 </div>
 
 ## Electricité & Mécanique
@@ -62,6 +64,7 @@
 
 <div class="grille">
 <div class="video short"><a href="https://youtube.com/shorts/-xZeExU0kQk?feature=share" data-video="-xZeExU0kQk"><img src="https://i.ytimg.com/vi/-xZeExU0kQk/mqdefault.jpg" alt="" loading="lazy"><span>PrepaTD: équilibre de ressorts, énoncé</span></a></div>
+<div class="video"><a href="https://youtu.be/R3kRfQcvKnM" data-video="R3kRfQcvKnM"><img src="https://i.ytimg.com/vi/R3kRfQcvKnM/mqdefault.jpg" alt="" loading="lazy"><span>PrepaTD: équilibre de ressorts, corrigé</span></a></div>
 </div>
 
 ## Induction

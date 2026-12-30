@@ -1,5 +1,13 @@
 # Exercices de TD en Physique
 
+## Electricité
+
+### [S4, Circuits du premier ordre](S4.html)
+
+<div class="grille">
+<div class="video"><a href="https://youtu.be/bEfFurzRCiQ" data-video="bEfFurzRCiQ"><img src="https://i.ytimg.com/vi/bEfFurzRCiQ/mqdefault.jpg" alt="" loading="lazy"><span>Résolution d&#x27;un exercice sur les régimes transitoires, Cahier de vacances SUP vers SPE</span></a></div>
+</div>
+
 ## Induction
 
 ### [I1, Champ magnétique](I1.html)
@@ -11,7 +19,8 @@
 ### [I2, Forces de Laplace](I2.html)
 
 <div class="grille">
-<div class="video"><a href="https://youtu.be/nuIbV-iBHbw?t=541" data-video="nuIbV-iBHbw"><img src="https://i.ytimg.com/vi/nuIbV-iBHbw/mqdefault.jpg" alt="" loading="lazy"><span>TD I1 et I2, partie 1</span></a></div>
+<div class="video"><a href="https://youtu.be/nuIbV-iBHbw?t=541" data-video="nuIbV-iBHbw" data-debut="541"><img src="https://i.ytimg.com/vi/nuIbV-iBHbw/mqdefault.jpg" alt="" loading="lazy"><span>TD I1 et I2, partie 1</span></a></div>
+<div class="video"><a href="https://youtu.be/6wfmF_RmsVc" data-video="6wfmF_RmsVc"><img src="https://i.ytimg.com/vi/6wfmF_RmsVc/mqdefault.jpg" alt="" loading="lazy"><span>TD I1 et I2, partie 2</span></a></div>
 </div>
 
 ### [I3, Loi de Faraday](I3.html)
