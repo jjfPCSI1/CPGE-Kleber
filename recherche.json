@@ -15,6 +15,7 @@
 "TP-express": "TP-express",
 "CapNum": "CapNum (capacités numériques)",
 "Python": "Python",
+"Informatique": "Algorithmique et bases de données",
 "Prépa": "La prépa au lycée Kléber",
 "Conférence": "Conférences"
 },
@@ -4410,6 +4411,30 @@
 "chapitres": [],
 "types": [
 "Conférence"
+]
+},
+{
+"titre": "L'essentiel: estimation de la complexité sur un exemple",
+"lien": "https://youtu.be/9Oi0tQchkHg",
+"chapitres": [],
+"types": [
+"Informatique"
+]
+},
+{
+"titre": "L'essentiel: preuve d'algorithme par invariant de boucle",
+"lien": "https://youtu.be/AtR-RlsBeQw",
+"chapitres": [],
+"types": [
+"Informatique"
+]
+},
+{
+"titre": "BDD1, Lecture guidée du poly sur les bases de données",
+"lien": "https://youtu.be/Fsv14IU17IY",
+"chapitres": [],
+"types": [
+"Informatique"
 ]
 },
 {

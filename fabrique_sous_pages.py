@@ -26,6 +26,7 @@ AUTRES_TYPES = {'Animations-cours': 'Animations des notes de cours',
 # Les vidéos hors des chapitres de physique, à mettre dans donnees_videos.csv avec un
 # chapitre vide. Elles remplacent {TYPE} dans les modèles informatique.txt et prepa.txt
 HORS_CHAPITRE = {'Python': 'Python',
+                 'Informatique': 'Algorithmique et bases de données',
                  'Prépa': 'La prépa au lycée Kléber',
                  'Conférence': 'Conférences'}
 

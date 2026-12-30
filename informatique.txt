@@ -19,3 +19,7 @@ de base ou sur les cours qui ont pu être mis sous format vidéo.
 ## Python en vidéo
 
 {Python}
+
+## Algorithmique et bases de données
+
+{Informatique}

@@ -26,3 +26,11 @@ de base ou sur les cours qui ont pu être mis sous format vidéo.
 <div class="video"><a href="https://youtu.be/t358cif-OHo" data-video="t358cif-OHo"><img src="https://i.ytimg.com/vi/t358cif-OHo/mqdefault.jpg" alt="" loading="lazy"><span>Python, opérations sur les listes et coûts associés</span></a></div>
 <div class="video"><a href="https://youtu.be/VNXTTL16FmE" data-video="VNXTTL16FmE"><img src="https://i.ytimg.com/vi/VNXTTL16FmE/mqdefault.jpg" alt="" loading="lazy"><span>Python, erreur logique courante</span></a></div>
 </div>
+
+## Algorithmique et bases de données
+
+<div class="grille">
+<div class="video"><a href="https://youtu.be/9Oi0tQchkHg" data-video="9Oi0tQchkHg"><img src="https://i.ytimg.com/vi/9Oi0tQchkHg/mqdefault.jpg" alt="" loading="lazy"><span>L&#x27;essentiel: estimation de la complexité sur un exemple</span></a></div>
+<div class="video"><a href="https://youtu.be/AtR-RlsBeQw" data-video="AtR-RlsBeQw"><img src="https://i.ytimg.com/vi/AtR-RlsBeQw/mqdefault.jpg" alt="" loading="lazy"><span>L&#x27;essentiel: preuve d&#x27;algorithme par invariant de boucle</span></a></div>
+<div class="video"><a href="https://youtu.be/Fsv14IU17IY" data-video="Fsv14IU17IY"><img src="https://i.ytimg.com/vi/Fsv14IU17IY/mqdefault.jpg" alt="" loading="lazy"><span>BDD1, Lecture guidée du poly sur les bases de données</span></a></div>
+</div>
