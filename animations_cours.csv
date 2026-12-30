@@ -1,0 +1,6 @@
+Chapitre;Fichier;Titre
+S7;S07_regime_force;Établissement du régime sinusoïdal forcé
+S7;S07_fresnel_somme;Construction de Fresnel de la somme de deux signaux
+S7;S07_fresnel_RLC;Construction de Fresnel pour le circuit RLC série
+S7;S07_determination_Q_f0_tension;Déterminer la fréquence propre et le facteur de qualité, résonance en tension
+S7;S07_determination_Q_f0_intensite;Déterminer la fréquence propre et le facteur de qualité, résonance en intensité
