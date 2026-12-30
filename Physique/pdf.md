@@ -3,7 +3,7 @@
 
 NB: les notes de cours et TD sont fournies «as is». Si vous détectez un problème, n'hésitez pas à le signaler.
 
-NB2: pour voir les animations incluses dans les pdf, pensez à les ouvrir avec Acrobat Reader et cliquer sur la flèche de lecture sous l'animation.
+NB2: pour voir les animations incluses dans les pdf, pensez à les ouvrir avec Acrobat Reader et cliquer sur la flèche de lecture sous l'animation. Pour les chapitres les plus récents, les animations sont des vidéos à regarder sur [cette page](Animations-cours.html).
 
 NB3: les TD ne sont pas (et de loin) tous corrigés, mais je ne désespère pas de les compléter au fil des années. Si vous voulez une correction d'un exercice en particulier, n'hésitez pas à la demander via les commentaires sur la chaîne et si j'ai le temps, il est possible que je puisse le faire, par exemple sous forme d'un short.
 
