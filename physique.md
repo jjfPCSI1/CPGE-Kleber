@@ -15,19 +15,19 @@ chacun leur playlist. En particulier:
 ## Classement par type de vidéos
 
 * L'[essentiel du cours](Physique/Essentiel.html)
+* Les [démonstrations rapide](Physique/DiaN.html)
+* Les [animations d'illustration](Physique/Animation.html)
 * Les [vidéos de cours](Physique/Cours.html)
-* Les [TP-express](Physique/TP-express.html)
-* Les [CapNum](Physique/CapNum.html) (Capacités Numériques)
 * Les [PrepaTD](Physique/PrepaTD.html) pour préparer en amont le TD à venir
 * Les [corrections d'exercice](Physique/TD.html)
-* Les [démonstrations rapide](Physique/DiaN.html)
-* Les [expériences amusantes](Physique/Expérience.html)
-* Les [animations d'illustration](Physique/Animation.html)
-* Les [animations des notes de cours](Physique/Animations-cours.html)
 * Les [savoirs-faire](Physique/Savoir-faire.html) essentiels
 * Les [points-méthode](Physique/PM.html)
-* Les [savoirs-faire de TP](Physique/TP.html)
 * Les [définitions](Physique/Pardef.html) du cours
+* Les [savoirs-faire de TP](Physique/TP.html)
+* Les [expériences amusantes](Physique/Expérience.html)
+* Les [animations des notes de cours](Physique/Animations-cours.html)
+* Les [TP-express](Physique/TP-express.html)
+* Les [CapNum](Physique/CapNum.html) (Capacités Numériques)
 
 ## Le détail des chapitres
 

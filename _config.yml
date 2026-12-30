@@ -1,1 +1,5 @@
 theme: jekyll-theme-architect
+title: CPGE-Kleber
+lang: fr
+# index.txt sert de modèle à index.md
+exclude: [index.txt]

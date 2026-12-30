@@ -1,92 +1,75 @@
 # PrépaTD en Physique
 
+## Outils transversaux
 
+### [S0, Homogénéité et incertitudes](S0.html)
 
-### Outils transversaux
-
-* [PrepaTD: Analyse dimensionnelle, énoncé](https://youtube.com/shorts/nSPSkvKMz-Q)
-<div style="text-align:center">
-<iframe width="560" height="315" src="https://www.youtube.com/embed/nSPSkvKMz-Q" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
-</div>
-* [PrepaTD: Analyse dimensionnelle, corrigé](https://youtu.be/PZWnmiiT_rA)
-<div style="text-align:center">
-<iframe width="560" height="315" src="https://www.youtube.com/embed/PZWnmiiT_rA" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+<div class="grille">
+<div class="video short"><a href="https://youtube.com/shorts/nSPSkvKMz-Q" data-video="nSPSkvKMz-Q"><img src="https://i.ytimg.com/vi/nSPSkvKMz-Q/mqdefault.jpg" alt="" loading="lazy"><span>PrepaTD: Analyse dimensionnelle, énoncé</span></a></div>
+<div class="video"><a href="https://youtu.be/PZWnmiiT_rA" data-video="PZWnmiiT_rA"><img src="https://i.ytimg.com/vi/PZWnmiiT_rA/mqdefault.jpg" alt="" loading="lazy"><span>PrepaTD: Analyse dimensionnelle, corrigé</span></a></div>
 </div>
 
+## Optique
 
-### Optique
+### [S1, Optique géométrique](S1.html)
 
-* [PrepaTD: Pièce dans un mug, énoncé](https://youtube.com/shorts/CFGRPG6eRgw?feature=share)
-<div style="text-align:center">
-<iframe width="560" height="315" src="https://www.youtube.com/embed/CFGRPG6eRgw?feature=share" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
-</div>
-* [PrepaTD: Pièce dans un mug, corrigé](https://youtu.be/dPyzw4LygNc)
-<div style="text-align:center">
-<iframe width="560" height="315" src="https://www.youtube.com/embed/dPyzw4LygNc" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
-</div>
-* [PrepaTD: Téléobjectif, énoncé](https://youtube.com/shorts/tkXR35YkITk?feature=share)
-<div style="text-align:center">
-<iframe width="560" height="315" src="https://www.youtube.com/embed/tkXR35YkITk?feature=share" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
-</div>
-* [PrepaTD: Téléobjectif, corrigé](https://youtu.be/9sujC3s3E4c)
-<div style="text-align:center">
-<iframe width="560" height="315" src="https://www.youtube.com/embed/9sujC3s3E4c" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+<div class="grille">
+<div class="video short"><a href="https://youtube.com/shorts/CFGRPG6eRgw?feature=share" data-video="CFGRPG6eRgw"><img src="https://i.ytimg.com/vi/CFGRPG6eRgw/mqdefault.jpg" alt="" loading="lazy"><span>PrepaTD: Pièce dans un mug, énoncé</span></a></div>
+<div class="video"><a href="https://youtu.be/dPyzw4LygNc" data-video="dPyzw4LygNc"><img src="https://i.ytimg.com/vi/dPyzw4LygNc/mqdefault.jpg" alt="" loading="lazy"><span>PrepaTD: Pièce dans un mug, corrigé</span></a></div>
 </div>
 
+### [S2, Lentilles minces dans l’approximation de Gauss](S2.html)
 
-### Electricité
-
-* [PrepaTD: Circuits électriques de base, énoncé](https://youtube.com/shorts/q2dqrkMo2Kc?feature=share)
-<div style="text-align:center">
-<iframe width="560" height="315" src="https://www.youtube.com/embed/q2dqrkMo2Kc?feature=share" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
-</div>
-* [PrepaTD: Circuits électriques de base, corrigé](https://youtu.be/CAorK-7J9k4)
-<div style="text-align:center">
-<iframe width="560" height="315" src="https://www.youtube.com/embed/CAorK-7J9k4" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
-</div>
-* [PrepaTD: Circuits du premier ordre, énoncé](https://youtube.com/shorts/rxOAt-qW-qo?feature=share)
-<div style="text-align:center">
-<iframe width="560" height="315" src="https://www.youtube.com/embed/rxOAt-qW-qo?feature=share" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+<div class="grille">
+<div class="video short"><a href="https://youtube.com/shorts/tkXR35YkITk?feature=share" data-video="tkXR35YkITk"><img src="https://i.ytimg.com/vi/tkXR35YkITk/mqdefault.jpg" alt="" loading="lazy"><span>PrepaTD: Téléobjectif, énoncé</span></a></div>
+<div class="video"><a href="https://youtu.be/9sujC3s3E4c" data-video="9sujC3s3E4c"><img src="https://i.ytimg.com/vi/9sujC3s3E4c/mqdefault.jpg" alt="" loading="lazy"><span>PrepaTD: Téléobjectif, corrigé</span></a></div>
 </div>
 
+## Electricité
 
-### Electricité & Mécanique
+### [S3, Circuits électriques dans le cadre de l’Approximation des Régimes Quasi-Stationnaires (ARQS)](S3.html)
 
-* [PrepaTD: étincelle de rupture, énoncé](https://youtube.com/shorts/D0sZ3RgLxxg)
-<div style="text-align:center">
-<iframe width="560" height="315" src="https://www.youtube.com/embed/D0sZ3RgLxxg" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
-</div>
-* [PrepaTD: étincelle de rupture, corrigé](https://youtu.be/Y2EC2-_nvac)
-<div style="text-align:center">
-<iframe width="560" height="315" src="https://www.youtube.com/embed/Y2EC2-_nvac" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+<div class="grille">
+<div class="video short"><a href="https://youtube.com/shorts/q2dqrkMo2Kc?feature=share" data-video="q2dqrkMo2Kc"><img src="https://i.ytimg.com/vi/q2dqrkMo2Kc/mqdefault.jpg" alt="" loading="lazy"><span>PrepaTD: Circuits électriques de base, énoncé</span></a></div>
+<div class="video"><a href="https://youtu.be/CAorK-7J9k4" data-video="CAorK-7J9k4"><img src="https://i.ytimg.com/vi/CAorK-7J9k4/mqdefault.jpg" alt="" loading="lazy"><span>PrepaTD: Circuits électriques de base, corrigé</span></a></div>
 </div>
 
+### [S4, Circuits du premier ordre](S4.html)
 
-### Mécanique
-
-* [PrepaTD: cinématique, traversée de bateau à la dérive, énoncé](https://youtube.com/shorts/HWYg5fA261Q?feature=share)
-<div style="text-align:center">
-<iframe width="560" height="315" src="https://www.youtube.com/embed/HWYg5fA261Q?feature=share" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
-</div>
-* [PrepaTD: cinématique, traversée de bateau à la dérive, corrigé](https://youtu.be/IfQhfxk4bhM)
-<div style="text-align:center">
-<iframe width="560" height="315" src="https://www.youtube.com/embed/IfQhfxk4bhM" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
-</div>
-* [PrepaTD: équilibre de ressorts, énoncé](https://youtube.com/shorts/-xZeExU0kQk?feature=share)
-<div style="text-align:center">
-<iframe width="560" height="315" src="https://www.youtube.com/embed/-xZeExU0kQk?feature=share" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+<div class="grille">
+<div class="video short"><a href="https://youtube.com/shorts/rxOAt-qW-qo?feature=share" data-video="rxOAt-qW-qo"><img src="https://i.ytimg.com/vi/rxOAt-qW-qo/mqdefault.jpg" alt="" loading="lazy"><span>PrepaTD: Circuits du premier ordre, énoncé</span></a></div>
 </div>
 
+## Electricité & Mécanique
 
-### Induction
+### [S5, Oscillateurs amortis, régime libre](S5.html)
 
-* [PrepaTD: Charge d'un condensateur par induction, énoncé](https://youtube.com/shorts/rkMQLM7IWGo?feature=share)
-<div style="text-align:center">
-<iframe width="560" height="315" src="https://www.youtube.com/embed/rkMQLM7IWGo?feature=share" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
-</div>
-* [PrepaTD: Charge d'un condensateur par induction, corrigé](https://youtube.com/shorts/zv5RUfYnYAA?feature=share)
-<div style="text-align:center">
-<iframe width="560" height="315" src="https://www.youtube.com/embed/zv5RUfYnYAA?feature=share" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+<div class="grille">
+<div class="video short"><a href="https://youtube.com/shorts/D0sZ3RgLxxg" data-video="D0sZ3RgLxxg"><img src="https://i.ytimg.com/vi/D0sZ3RgLxxg/mqdefault.jpg" alt="" loading="lazy"><span>PrepaTD: étincelle de rupture, énoncé</span></a></div>
+<div class="video"><a href="https://youtu.be/Y2EC2-_nvac" data-video="Y2EC2-_nvac"><img src="https://i.ytimg.com/vi/Y2EC2-_nvac/mqdefault.jpg" alt="" loading="lazy"><span>PrepaTD: étincelle de rupture, corrigé</span></a></div>
 </div>
 
+## Mécanique
+
+### [M1, Cinématique](M1.html)
+
+<div class="grille">
+<div class="video short"><a href="https://youtube.com/shorts/HWYg5fA261Q?feature=share" data-video="HWYg5fA261Q"><img src="https://i.ytimg.com/vi/HWYg5fA261Q/mqdefault.jpg" alt="" loading="lazy"><span>PrepaTD: cinématique, traversée de bateau à la dérive, énoncé</span></a></div>
+<div class="video"><a href="https://youtu.be/IfQhfxk4bhM" data-video="IfQhfxk4bhM"><img src="https://i.ytimg.com/vi/IfQhfxk4bhM/mqdefault.jpg" alt="" loading="lazy"><span>PrepaTD: cinématique, traversée de bateau à la dérive, corrigé</span></a></div>
+</div>
+
+### [M2, Relation fondamentale de la dynamique](M2.html)
+
+<div class="grille">
+<div class="video short"><a href="https://youtube.com/shorts/-xZeExU0kQk?feature=share" data-video="-xZeExU0kQk"><img src="https://i.ytimg.com/vi/-xZeExU0kQk/mqdefault.jpg" alt="" loading="lazy"><span>PrepaTD: équilibre de ressorts, énoncé</span></a></div>
+</div>
+
+## Induction
+
+### [I4, Circuit mobile dans un champ stationnaire](I4.html)
+
+<div class="grille">
+<div class="video short"><a href="https://youtube.com/shorts/rkMQLM7IWGo?feature=share" data-video="rkMQLM7IWGo"><img src="https://i.ytimg.com/vi/rkMQLM7IWGo/mqdefault.jpg" alt="" loading="lazy"><span>PrepaTD: Charge d&#x27;un condensateur par induction, énoncé</span></a></div>
+<div class="video short"><a href="https://youtube.com/shorts/zv5RUfYnYAA?feature=share" data-video="zv5RUfYnYAA"><img src="https://i.ytimg.com/vi/zv5RUfYnYAA/mqdefault.jpg" alt="" loading="lazy"><span>PrepaTD: Charge d&#x27;un condensateur par induction, corrigé</span></a></div>
+</div>
 

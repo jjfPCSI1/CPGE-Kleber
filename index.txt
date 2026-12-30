@@ -1,0 +1,33 @@
+---
+title: La physique de CPGE en vidéo
+---
+<div class="bandeau">
+<h1>La physique de CPGE en vidéo</h1>
+<p>Cours, exercices et animations de la PCSI1 du lycée Kléber, ouverts à tous.</p>
+<h2>Nouveautés</h2>
+{NOUVEAUTES}
+</div>
+
+## Chapitres
+{: #chapitres}
+
+{CHAPITRES}
+
+<p><small>Le nombre à droite est celui des vidéos du chapitre.</small></p>
+
+## Par type de vidéo
+{: #types}
+
+{TYPES}
+
+Les notes de cours et les TD sont rassemblés sur [la page des pdf](Physique/pdf.html). Les vidéos d'informatique ont [leur propre page](informatique.html).
+
+## Absent une semaine ?
+
+La [progression de l'année 2023-2024](Physique/planning/) indique les vidéos à regarder semaine par semaine. Elle donne un ordre d'idée : les semaines ne correspondent pas exactement à celles de cette année.
+
+## Présentation
+
+<div style="text-align:center">
+<iframe width="560" height="315" src="https://www.youtube.com/embed/k6EF5_F3SN0" title="Présentation en vidéo" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+</div>

@@ -72,6 +72,6 @@ NB3: les TD ne sont pas (et de loin) tous corrigés, mais je ne désespère pas 
 
 ## Phénomènes ondulatoires
 
-* S9, Propagation de signaux: [Vidéos](S9.html), [notes de cours](pdf/S09_propagation_signal.pdf), [énoncés](pdf/tdS09_propagation_signal_enonce.pdf) et [corrigés (partiels)](pdf/tdS09_oscillateurs_amortis_forces_corrige.pdf) des TD
+* S9, Propagation de signaux: [Vidéos](S9.html), [notes de cours](pdf/S09_propagation_signal.pdf), [énoncés](pdf/tdS09_propagation_signal_enonce.pdf) et [corrigés (partiels)](pdf/tdS09_propagation_signal_corrige.pdf) des TD
 * S10, Superposition de signaux: [Vidéos](S10.html), [notes de cours](pdf/S10_interferences_ondes_stationnaires_diffraction.pdf), [énoncés](pdf/tdS10_interferences_ondes_stationnaires_diffraction_enonce.pdf) et [corrigés (partiels)](pdf/tdS10_interferences_ondes_stationnaires_diffraction_corrige.pdf) des TD
 * S11, Introduction au monde quantique: [Vidéos](S11.html), [notes de cours](pdf/S11_introduction_monde_quantique.pdf), [énoncés](pdf/tdS11_introduction_monde_quantique_enonce.pdf) et [corrigés (partiels)](pdf/tdS11_introduction_monde_quantique_corrige.pdf) des TD

@@ -1,0 +1,4383 @@
+{
+"types": {
+"Essentiel": "L'essentiel du cours",
+"DiaN": "Démos in a Nutshell",
+"Animation": "Animations",
+"Cours": "Vidéos de cours",
+"PrepaTD": "PrépaTD",
+"TD": "Exercices de TD",
+"Savoir-faire": "Savoir-faire",
+"PM": "Points méthode",
+"Pardef": "Par définition",
+"TP": "Savoir-faire de TP",
+"Expérience": "Expériences amusantes",
+"Animations-cours": "Animations des notes de cours",
+"TP-express": "TP-express",
+"CapNum": "CapNum (capacités numériques)"
+},
+"chapitres": {
+"S0": {
+"titre": "Homogénéité et incertitudes",
+"bloc": "Outils transversaux"
+},
+"S1": {
+"titre": "Optique géométrique",
+"bloc": "Optique"
+},
+"S2": {
+"titre": "Lentilles minces dans l’approximation de Gauss",
+"bloc": "Optique"
+},
+"S3": {
+"titre": "Circuits électriques dans le cadre de l’Approximation des Régimes Quasi-Stationnaires (ARQS)",
+"bloc": "Electricité"
+},
+"S4": {
+"titre": "Circuits du premier ordre",
+"bloc": "Electricité"
+},
+"S5": {
+"titre": "Oscillateurs amortis, régime libre",
+"bloc": "Electricité & Mécanique"
+},
+"S6": {
+"titre": "Oscillateur harmonique",
+"bloc": "Electricité & Mécanique"
+},
+"S7": {
+"titre": "Oscillateurs amortis, régime sinusoïdal forcé",
+"bloc": "Electricité & Mécanique"
+},
+"S8": {
+"titre": "Filtrage linéaire",
+"bloc": "Electricité & Mécanique"
+},
+"S9": {
+"titre": "Propagation de signaux",
+"bloc": "Phénomènes ondulatoires"
+},
+"S10": {
+"titre": "Superposition de signaux",
+"bloc": "Phénomènes ondulatoires"
+},
+"S11": {
+"titre": "Introduction au monde quantique",
+"bloc": "Phénomènes ondulatoires"
+},
+"M0": {
+"titre": "Notions de base sur les vecteurs",
+"bloc": "Mécanique"
+},
+"M1": {
+"titre": "Cinématique",
+"bloc": "Mécanique"
+},
+"M2": {
+"titre": "Relation fondamentale de la dynamique",
+"bloc": "Mécanique"
+},
+"M3": {
+"titre": "Approche énergétique du mouvement d’un point matériel",
+"bloc": "Mécanique"
+},
+"M4": {
+"titre": "Systèmes à un degré de liberté et oscillateurs",
+"bloc": "Mécanique"
+},
+"M5": {
+"titre": "Mouvement de particules chargées",
+"bloc": "Mécanique"
+},
+"M6": {
+"titre": "Mouvement d’un solide autour d’un axe fixe, théorème du moment cinétique",
+"bloc": "Mécanique"
+},
+"M7": {
+"titre": "Mouvement dans un champ de force centrale conservatif",
+"bloc": "Mécanique"
+},
+"I1": {
+"titre": "Champ magnétique",
+"bloc": "Induction"
+},
+"I2": {
+"titre": "Forces de Laplace",
+"bloc": "Induction"
+},
+"I3": {
+"titre": "Loi de Faraday",
+"bloc": "Induction"
+},
+"I4": {
+"titre": "Circuit mobile dans un champ stationnaire",
+"bloc": "Induction"
+},
+"I5": {
+"titre": "Circuit fixe dans un champ variable",
+"bloc": "Induction"
+},
+"T0": {
+"titre": "Statique des fluides",
+"bloc": "Thermodynamique"
+},
+"T1": {
+"titre": "Approche microscopique et macroscopique d’un système à l’équilibre",
+"bloc": "Thermodynamique"
+},
+"T2": {
+"titre": "Gaz réels, phases condensées et changement d’état",
+"bloc": "Thermodynamique"
+},
+"T3": {
+"titre": "Energie échangée par un système lors d’une transformation",
+"bloc": "Thermodynamique"
+},
+"T4": {
+"titre": "Premier principe de la thermodynamique, bilans d’énergie",
+"bloc": "Thermodynamique"
+},
+"T5": {
+"titre": "Deuxième principe de la thermodynamique, bilans d’entropie",
+"bloc": "Thermodynamique"
+},
+"T6": {
+"titre": "Machines thermiques",
+"bloc": "Thermodynamique"
+}
+},
+"videos": [
+{
+"titre": "I1, Champ magnétique, partie 1",
+"lien": "https://youtu.be/p2GF7quALM8",
+"chapitres": [
+"I1"
+],
+"types": [
+"Cours"
+]
+},
+{
+"titre": "I1, Champ magnétique, partie 2",
+"lien": "https://youtu.be/T88rg9_am0I",
+"chapitres": [
+"I1"
+],
+"types": [
+"Cours"
+]
+},
+{
+"titre": "I1, champ magnétique, partie 3",
+"lien": "https://youtu.be/XBN0OlfytTU",
+"chapitres": [
+"I1"
+],
+"types": [
+"Cours"
+]
+},
+{
+"titre": "TD I1 et I2, partie 1",
+"lien": "https://youtu.be/nuIbV-iBHbw",
+"chapitres": [
+"I1",
+"I2"
+],
+"types": [
+"TD"
+]
+},
+{
+"titre": "L'essentiel, un champ magnétique, c'est quoi ?",
+"lien": "https://youtu.be/rc4548OyN3E",
+"chapitres": [
+"I1"
+],
+"types": [
+"Essentiel"
+]
+},
+{
+"titre": "Faisons Court (Ancien PCSI1) - Champ Magnétique et Electro-Aimant",
+"lien": "https://youtu.be/abQcDpGsAsY",
+"chapitres": [
+"I1"
+],
+"types": [
+"Essentiel"
+]
+},
+{
+"titre": "I2, forces de Laplace, partie 1",
+"lien": "https://youtu.be/CUhJA9H9y3s",
+"chapitres": [
+"I2"
+],
+"types": [
+"Cours"
+]
+},
+{
+"titre": "I2, forces de Laplace, partie 2, action des forces de Laplace sur une spire rectangulaire",
+"lien": "https://youtu.be/2t0Zkmru4Pw",
+"chapitres": [
+"I2"
+],
+"types": [
+"Cours"
+]
+},
+{
+"titre": "I2, forces de Laplace, partie 3, action d'un champ magnétique extérieur uniforme sur un aimant",
+"lien": "https://youtu.be/sH84mmkkZKU",
+"chapitres": [
+"I2"
+],
+"types": [
+"Cours"
+]
+},
+{
+"titre": "I2, forces de Laplace, partie 4, principe du moteur synchrone",
+"lien": "https://youtu.be/embesZcT59w",
+"chapitres": [
+"I2"
+],
+"types": [
+"Cours"
+]
+},
+{
+"titre": "L'essentiel, forces de Laplace",
+"lien": "https://youtu.be/H9RPVl1mxbk",
+"chapitres": [
+"I2"
+],
+"types": [
+"Essentiel"
+]
+},
+{
+"titre": "DiaN, rails de Laplace",
+"lien": "https://youtu.be/4fgPDHTHclc",
+"chapitres": [
+"I2",
+"I4"
+],
+"types": [
+"DiaN"
+]
+},
+{
+"titre": "Savoir faire, calculer une force de Laplace",
+"lien": "https://youtu.be/DdqvG1qYIDo",
+"chapitres": [
+"I2"
+],
+"types": [
+"Savoir-faire"
+]
+},
+{
+"titre": "I3, loi de Faraday, partie 1",
+"lien": "https://youtu.be/XZO-up9ttb0",
+"chapitres": [
+"I3"
+],
+"types": [
+"Cours"
+]
+},
+{
+"titre": "I3, loi de Faraday, partie 2",
+"lien": "https://youtu.be/X6mN1BHWx2Y",
+"chapitres": [
+"I3"
+],
+"types": [
+"Cours"
+]
+},
+{
+"titre": "TD I3, loi de Faraday, partie 1",
+"lien": "https://youtu.be/WS5DD5V5-Qk",
+"chapitres": [
+"I3"
+],
+"types": [
+"TD"
+]
+},
+{
+"titre": "TD I3, loi de Faraday, partie 2",
+"lien": "https://youtu.be/EG9b0B68E2w",
+"chapitres": [
+"I3"
+],
+"types": [
+"TD"
+]
+},
+{
+"titre": "Faisons Court (Ancien PCSI1) - Lois de Faraday et de Lenz",
+"lien": "https://youtu.be/xXxS0f1ynPE",
+"chapitres": [
+"I3"
+],
+"types": [
+"Essentiel"
+]
+},
+{
+"titre": "L'essentiel, utiliser la loi de Lenz",
+"lien": "https://youtu.be/aoH1N9rMAxM",
+"chapitres": [
+"I3"
+],
+"types": [
+"Essentiel"
+]
+},
+{
+"titre": "L'essentiel, utiliser la loi de Faraday",
+"lien": "https://youtu.be/mdgf9dzgGYY",
+"chapitres": [
+"I3"
+],
+"types": [
+"Essentiel"
+]
+},
+{
+"titre": "Savoir faire, calculer le flux d'un champ magnétique au travers d'un circuit",
+"lien": "https://youtu.be/0JGzGpSZxR4",
+"chapitres": [
+"I3"
+],
+"types": [
+"Savoir-faire"
+]
+},
+{
+"titre": "I4, Circuit mobile dans un champ stationnaire, partie I.1",
+"lien": "https://youtu.be/-ilV49YxJxk",
+"chapitres": [
+"I4"
+],
+"types": [
+"Cours"
+]
+},
+{
+"titre": "I4, Circuit mobile dans un champ stationnaire, parties I.2 et I.3",
+"lien": "https://youtu.be/O0X-MzXqo9E",
+"chapitres": [
+"I4"
+],
+"types": [
+"Cours"
+]
+},
+{
+"titre": "I4, Circuit mobile dans un champ stationnaire, Partie II.1, moteur à entrefer plan",
+"lien": "https://youtu.be/oLV2TIPk4p4",
+"chapitres": [
+"I4"
+],
+"types": [
+"Cours"
+]
+},
+{
+"titre": "I4, Circuit mobile dans un champ stationnaire, partie II.2, Haut-parleur",
+"lien": "https://youtu.be/xloTFWoS2L8",
+"chapitres": [
+"I4"
+],
+"types": [
+"Cours"
+]
+},
+{
+"titre": "TD I4 Circuit mobile dans un champ stationnaire, partie 1",
+"lien": "https://youtu.be/6_xqPg7rCiE",
+"chapitres": [
+"I4"
+],
+"types": [
+"TD"
+]
+},
+{
+"titre": "TD I4 Circuit mobile dans un champ stationnaire, partie 2",
+"lien": "https://youtu.be/Zq_Muua8LrU",
+"chapitres": [
+"I4"
+],
+"types": [
+"TD"
+]
+},
+{
+"titre": "TD I4 Circuit mobile dans un champ stationnaire, partie 3",
+"lien": "https://youtu.be/BlJoB1P1u18",
+"chapitres": [
+"I4"
+],
+"types": [
+"TD"
+]
+},
+{
+"titre": "Faisons Court (Ancien PCSI1) - Forces de Laplace",
+"lien": "https://youtu.be/LY8z7E-M_YY",
+"chapitres": [
+"I4"
+],
+"types": [
+"Essentiel"
+]
+},
+{
+"titre": "L'essentiel, analyse énergétique du système des rails de Laplace",
+"lien": "https://youtu.be/IyYxY93i3r4",
+"chapitres": [
+"I4"
+],
+"types": [
+"Essentiel"
+]
+},
+{
+"titre": "L'essentiel, principe du moteur à courant continu et entrefer plan",
+"lien": "https://youtu.be/3FQdNOgPfSI",
+"chapitres": [
+"I4"
+],
+"types": [
+"Essentiel"
+]
+},
+{
+"titre": "I5, Circuit fixe dans un champ variable, partie 1",
+"lien": "https://youtu.be/Ntu3UQzxycw",
+"chapitres": [
+"I5"
+],
+"types": [
+"Cours"
+]
+},
+{
+"titre": "I5, Circuit fixe dans un champ variable, partie 2",
+"lien": "https://youtu.be/9Atn9WUvYV4",
+"chapitres": [
+"I5"
+],
+"types": [
+"Cours"
+]
+},
+{
+"titre": "I5, Circuit fixe dans un champ variable, partie 3 (et 4)",
+"lien": "https://youtu.be/nNH3RYRSbDE",
+"chapitres": [
+"I5"
+],
+"types": [
+"Cours"
+]
+},
+{
+"titre": "TDI5, Circuit fixe soumis à un champ variable, partie 1",
+"lien": "https://youtu.be/NCYg_-ljX6w",
+"chapitres": [
+"I5"
+],
+"types": [
+"TD"
+]
+},
+{
+"titre": "TDI5, Circuit fixe soumis à un champ variable, partie 2",
+"lien": "https://youtu.be/NJuFpIj1hwg",
+"chapitres": [
+"I5"
+],
+"types": [
+"TD"
+]
+},
+{
+"titre": "M0, partie 1, Connaissances de base sur les vecteurs",
+"lien": "https://youtu.be/2NVeskm4Cc4",
+"chapitres": [
+"M0"
+],
+"types": [
+"Cours"
+]
+},
+{
+"titre": "M0, partie 2, projections",
+"lien": "https://youtu.be/PHPP5HAByk0",
+"chapitres": [
+"M0"
+],
+"types": [
+"Cours"
+]
+},
+{
+"titre": "M0, partie 3, produit vectoriel",
+"lien": "https://youtu.be/yxkOwnByyrk",
+"chapitres": [
+"M0"
+],
+"types": [
+"Cours"
+]
+},
+{
+"titre": "M0, partie 4.1, Résolution vectorielle d'équation différentielle, exemple simple",
+"lien": "https://youtu.be/KxD4IBSb1LM",
+"chapitres": [
+"M0"
+],
+"types": [
+"Cours"
+]
+},
+{
+"titre": "M0, partie 4.2, Exemple un peu plus évolué",
+"lien": "https://youtu.be/jYldm1OupGY",
+"chapitres": [
+"M0"
+],
+"types": [
+"Cours"
+]
+},
+{
+"titre": "M0, partie 5, barycentres",
+"lien": "https://youtu.be/-JoPHW85pSc",
+"chapitres": [
+"M0"
+],
+"types": [
+"Cours"
+]
+},
+{
+"titre": "Savoir-faire, projeter un vecteur sur une base orthonormée",
+"lien": "https://youtu.be/s_lBmr_1zBo",
+"chapitres": [
+"M0"
+],
+"types": [
+"Savoir-faire"
+]
+},
+{
+"titre": "Savoir-faire, produit vectoriel de deux vecteurs du plan",
+"lien": "https://youtu.be/5W-zXhNfQPU",
+"chapitres": [
+"M0"
+],
+"types": [
+"Savoir-faire"
+]
+},
+{
+"titre": "M1, partie 1, Notion d'espace-temps",
+"lien": "https://youtu.be/CqFj4KW17GI",
+"chapitres": [
+"M1"
+],
+"types": [
+"Cours"
+]
+},
+{
+"titre": "M1, partie 2, Référentiels d'observation",
+"lien": "https://youtu.be/07g1wnFqYbQ",
+"chapitres": [
+"M1"
+],
+"types": [
+"Cours"
+]
+},
+{
+"titre": "M1, partie 3.1, coordonnées cartésiennes",
+"lien": "https://youtu.be/6niaDxZ5PfA",
+"chapitres": [
+"M1"
+],
+"types": [
+"Cours"
+]
+},
+{
+"titre": "M1, partie 3.2, coordonnées polaires",
+"lien": "https://youtu.be/xhK788U3P20",
+"chapitres": [
+"M1"
+],
+"types": [
+"Cours"
+]
+},
+{
+"titre": "M1, Partie 3.3, Coordonnées cylindriques",
+"lien": "https://youtu.be/CmNHB9-P_lY",
+"chapitres": [
+"M1"
+],
+"types": [
+"Cours"
+]
+},
+{
+"titre": "M1, partie 3.4, Coordonnées sphériques",
+"lien": "https://youtu.be/aFHRSYoBnMM",
+"chapitres": [
+"M1"
+],
+"types": [
+"Cours"
+]
+},
+{
+"titre": "M1, Partie 3.5, Choix du système de coordonnées",
+"lien": "https://youtu.be/L882Jur7o0s",
+"chapitres": [
+"M1"
+],
+"types": [
+"Cours"
+]
+},
+{
+"titre": "M1, partie 4.1, mouvement à vecteur accélération constant",
+"lien": "https://youtu.be/1RZV-WzR6FY",
+"chapitres": [
+"M1"
+],
+"types": [
+"Cours"
+]
+},
+{
+"titre": "M1, partie 4.2 et 3 Mouvement circulaire uniforme et non uniforme",
+"lien": "https://youtu.be/ZoEIOszuqNw",
+"chapitres": [
+"M1"
+],
+"types": [
+"Cours"
+]
+},
+{
+"titre": "M1, partie 5, Cinématique du solide",
+"lien": "https://youtu.be/d-En8n5mVz8",
+"chapitres": [
+"M1"
+],
+"types": [
+"Cours"
+]
+},
+{
+"titre": "L'essentiel: cinématique, systèmes de coordonnées",
+"lien": "https://youtu.be/II58_TbS9Rc",
+"chapitres": [
+"M1"
+],
+"types": [
+"Essentiel"
+]
+},
+{
+"titre": "DiaN, Vitesse et accélération en coordonnées polaires",
+"lien": "https://youtu.be/DZOqlgy4gU8",
+"chapitres": [
+"M1"
+],
+"types": [
+"DiaN"
+]
+},
+{
+"titre": "DiaN, dérivée temporelle des vecteurs de la base polaire",
+"lien": "https://youtu.be/ww9DGJC0-k0",
+"chapitres": [
+"M1"
+],
+"types": [
+"DiaN"
+]
+},
+{
+"titre": "L'essentiel: cinématique, mouvements usuels",
+"lien": "https://youtu.be/ff1LIsekmg8",
+"chapitres": [
+"M1"
+],
+"types": [
+"Essentiel"
+]
+},
+{
+"titre": "DiaN, cinématique du mouvement circulaire uniforme",
+"lien": "https://youtu.be/RrdupdG3EE8",
+"chapitres": [
+"M1"
+],
+"types": [
+"DiaN"
+]
+},
+{
+"titre": "DiaN, cinématique du mouvement circulaire NON uniforme",
+"lien": "https://youtu.be/4xjNg41hUIk",
+"chapitres": [
+"M1"
+],
+"types": [
+"DiaN"
+]
+},
+{
+"titre": "M2, Partie 1.1 à 1.3, Forces",
+"lien": "https://youtu.be/rsaIdrSowFI",
+"chapitres": [
+"M2"
+],
+"types": [
+"Cours"
+]
+},
+{
+"titre": "M2, partie 1.4, poids, force gravitationnelle et lien entre les deux",
+"lien": "https://youtu.be/qR1s9VJKD3s",
+"chapitres": [
+"M2"
+],
+"types": [
+"Cours"
+]
+},
+{
+"titre": "M2, partie 1.4, forces de pression, poussée d'Archimède et force électrostatique",
+"lien": "https://youtu.be/jg98gZFrDnQ",
+"chapitres": [
+"M2"
+],
+"types": [
+"Cours"
+]
+},
+{
+"titre": "M2, partie 1.4, forces usuelles: tension du ressort et du fil",
+"lien": "https://youtu.be/v90QWXBW7tM",
+"chapitres": [
+"M2"
+],
+"types": [
+"Cours"
+]
+},
+{
+"titre": "M2, partie 1.4, forces de frottement",
+"lien": "https://youtu.be/-8xE5Rd5xHw",
+"chapitres": [
+"M2"
+],
+"types": [
+"Cours"
+]
+},
+{
+"titre": "M2, partie 1, fin (1.5 à 1.7), quantité de mouvement",
+"lien": "https://youtu.be/nWJja0Nuo4I",
+"chapitres": [
+"M2"
+],
+"types": [
+"Cours"
+]
+},
+{
+"titre": "M2, partie 2, Relation Fondamentale de la Dynamique dans un référentiel galiléen",
+"lien": "https://youtu.be/bCevVKUBe1E",
+"chapitres": [
+"M2"
+],
+"types": [
+"Cours"
+]
+},
+{
+"titre": "M2, partie 3, Mouvement dans un champ de pesanteur uniforme",
+"lien": "https://youtu.be/3TW41xR3MuI",
+"chapitres": [
+"M2"
+],
+"types": [
+"Cours"
+]
+},
+{
+"titre": "M2, partie 4, histoires de ressorts",
+"lien": "https://youtu.be/gLZRuEblvDM",
+"chapitres": [
+"M2"
+],
+"types": [
+"Cours"
+]
+},
+{
+"titre": "M2, partie 5, Pendule simple",
+"lien": "https://youtu.be/hR0xQCzbo_w",
+"chapitres": [
+"M2"
+],
+"types": [
+"Cours"
+]
+},
+{
+"titre": "M2, partie 6, Utilisation des lois de Coulomb du frottement de glissement",
+"lien": "https://youtu.be/Zfk-5h0iBeI",
+"chapitres": [
+"M2"
+],
+"types": [
+"Cours"
+]
+},
+{
+"titre": "L'essentiel: forces usuelles en mécanique",
+"lien": "https://youtu.be/QxIf3A-vYu0",
+"chapitres": [
+"M2"
+],
+"types": [
+"Essentiel"
+]
+},
+{
+"titre": "L'essentiel: tension d'un ressort",
+"lien": "https://youtu.be/KeQ69f1gg8Q",
+"chapitres": [
+"M2"
+],
+"types": [
+"Essentiel"
+]
+},
+{
+"titre": "L'essentiel, DiaN, le pendule simple",
+"lien": "https://youtu.be/jWPpqd4FXDA",
+"chapitres": [
+"M2"
+],
+"types": [
+"Essentiel"
+]
+},
+{
+"titre": "Matériel de TP, la plaque Sysam et LatisPro",
+"lien": "https://youtu.be/YGyb_nnhLRU",
+"chapitres": [
+"M2",
+"S4"
+],
+"types": [
+"TP"
+]
+},
+{
+"titre": "M3, Approche énergétique, partie 1, Puissance et travail",
+"lien": "https://youtu.be/Zvke_VeCS5Y",
+"chapitres": [
+"M3"
+],
+"types": [
+"Cours"
+]
+},
+{
+"titre": "M3, partie 2, Théorème de la puissance cinétique et de l'énergie cinétique",
+"lien": "https://youtu.be/2Jceu1A6-MQ",
+"chapitres": [
+"M3"
+],
+"types": [
+"Cours"
+]
+},
+{
+"titre": "M3, parties 3.1 et 3.2, forces conservatives",
+"lien": "https://youtu.be/ue5gcqn2cEY",
+"chapitres": [
+"M3"
+],
+"types": [
+"Cours"
+]
+},
+{
+"titre": "M3, parties 3.3 à 3.5, énergies potentielles usuelles",
+"lien": "https://youtu.be/0Dned2mGfko",
+"chapitres": [
+"M3"
+],
+"types": [
+"Cours"
+]
+},
+{
+"titre": "M3, partie 4, Théorème de l'énergie mécanique",
+"lien": "https://youtu.be/zKJyHBLNZw8",
+"chapitres": [
+"M3"
+],
+"types": [
+"Cours"
+]
+},
+{
+"titre": "L'essentiel, approche énergétique du mouvement d'un point matériel",
+"lien": "https://youtu.be/8AEfu_sqwHc",
+"chapitres": [
+"M3"
+],
+"types": [
+"Essentiel"
+]
+},
+{
+"titre": "DiaN, énergie potentielle élastique associée à un ressort",
+"lien": "https://youtu.be/WvA-O1sxlno",
+"chapitres": [
+"M3"
+],
+"types": [
+"DiaN"
+]
+},
+{
+"titre": "DiaN, énergies potentielles électrostatiques",
+"lien": "https://youtu.be/q5zy9PDUJt4",
+"chapitres": [
+"M3"
+],
+"types": [
+"DiaN"
+]
+},
+{
+"titre": "DiaN, énergie potentielle gravitationnelle",
+"lien": "https://youtu.be/5wVOIGUBeeU",
+"chapitres": [
+"M3"
+],
+"types": [
+"DiaN"
+]
+},
+{
+"titre": "DiaN, énergie potentielle de pesanteur",
+"lien": "https://youtu.be/yHyfkUfpbEA",
+"chapitres": [
+"M3"
+],
+"types": [
+"DiaN"
+]
+},
+{
+"titre": "DiaN, énergies potentielles usuelles en mécanique",
+"lien": "https://youtu.be/qyTQ-9M155o",
+"chapitres": [
+"M3"
+],
+"types": [
+"DiaN"
+]
+},
+{
+"titre": "M4, parties 1.1 et 1.2, Systèmes à un degré de liberté",
+"lien": "https://youtu.be/pomOptAqri0",
+"chapitres": [
+"M4"
+],
+"types": [
+"Cours"
+]
+},
+{
+"titre": "M4, partie 1.3, Positions d'équilibre et graphe en énergie potentielle",
+"lien": "https://youtu.be/sKaa3t1cTck",
+"chapitres": [
+"M4"
+],
+"types": [
+"Cours"
+]
+},
+{
+"titre": "M4, partie 1.4.a, perle sur un cercle vertical sans frottement",
+"lien": "https://youtu.be/tbHWSM9GIKM",
+"chapitres": [
+"M4"
+],
+"types": [
+"Cours"
+]
+},
+{
+"titre": "M4, partie 1.4.b, Oscillateur de Landau",
+"lien": "https://youtu.be/W53TNGzSHTQ",
+"chapitres": [
+"M4"
+],
+"types": [
+"Cours"
+]
+},
+{
+"titre": "M4, partie 2.1, Oscillateurs, Approximation harmonique",
+"lien": "https://youtu.be/kJxniEoaoRI",
+"chapitres": [
+"M4"
+],
+"types": [
+"Cours"
+]
+},
+{
+"titre": "M4, partie 2.2, Oscillateur de Landau",
+"lien": "https://youtu.be/wrLjlOuqwMQ",
+"chapitres": [
+"M4"
+],
+"types": [
+"Cours"
+]
+},
+{
+"titre": "M4, partie 2.3, Oscillateur de Landau tilté",
+"lien": "https://youtu.be/qRNo780xdgs",
+"chapitres": [
+"M4"
+],
+"types": [
+"Cours"
+]
+},
+{
+"titre": "L'essentiel: les systèmes à un degré de liberté",
+"lien": "https://youtu.be/E0L-pV_-w40",
+"chapitres": [
+"M4"
+],
+"types": [
+"Essentiel"
+]
+},
+{
+"titre": "DiaN, approximation harmonique pour l'énergie potentielle",
+"lien": "https://youtu.be/LGK2IZ77hZc",
+"chapitres": [
+"M4"
+],
+"types": [
+"DiaN"
+]
+},
+{
+"titre": "M5, partie 1, Force de Lorentz",
+"lien": "https://youtu.be/u4_OUxeSHVA",
+"chapitres": [
+"M5"
+],
+"types": [
+"Cours"
+]
+},
+{
+"titre": "M5, partie 2.1, Charge dans un champ électrique uniforme et indépendant du temps",
+"lien": "https://youtu.be/-9_8RdF5jhA",
+"chapitres": [
+"M5"
+],
+"types": [
+"Cours"
+]
+},
+{
+"titre": "M5, partie 2.2.a, Calcul complet pour le mouvement dans B uniforme et indépendant du temps",
+"lien": "https://youtu.be/FHUc2c-iJmc",
+"chapitres": [
+"M5"
+],
+"types": [
+"Cours"
+]
+},
+{
+"titre": "M5, partie 2.2.a.astuce, Résolution à l'aide des complexes",
+"lien": "https://youtu.be/_g7NE8wZIoo",
+"chapitres": [
+"M5"
+],
+"types": [
+"Cours"
+]
+},
+{
+"titre": "M5, partie 2.2.b, charge dans champ magnétique, calcul simplifié",
+"lien": "https://youtu.be/RaVOl_i9Y-Y",
+"chapitres": [
+"M5"
+],
+"types": [
+"Cours"
+]
+},
+{
+"titre": "M5, partie 2.3, limites relativistes",
+"lien": "https://youtu.be/B3qJxEJzI0o",
+"chapitres": [
+"M5"
+],
+"types": [
+"Cours"
+]
+},
+{
+"titre": "M5, partie 3.1, Applications: accélérateur linéaire de particules",
+"lien": "https://youtu.be/UyOzFZwzmPw",
+"chapitres": [
+"M5"
+],
+"types": [
+"Cours"
+]
+},
+{
+"titre": "M5, partie 3.2, Cyclotron",
+"lien": "https://youtu.be/akmILzFp1gM",
+"chapitres": [
+"M5"
+],
+"types": [
+"Cours"
+]
+},
+{
+"titre": "M5, partie 3.3, spectromètre de masse",
+"lien": "https://youtu.be/WFAqrG8-bQ4",
+"chapitres": [
+"M5"
+],
+"types": [
+"Cours"
+]
+},
+{
+"titre": "M5, partie 3.4, Principe de l'oscilloscope analogique",
+"lien": "https://youtu.be/dNvg91nOj1w",
+"chapitres": [
+"M5"
+],
+"types": [
+"Cours"
+]
+},
+{
+"titre": "L'essentiel, mouvement de particules chargées dans les champs électrique et magnétique",
+"lien": "https://youtu.be/EheHYstRxmE",
+"chapitres": [
+"M5"
+],
+"types": [
+"Essentiel"
+]
+},
+{
+"titre": "DiaN, accélérer une charge dans une différence de potentiel",
+"lien": "https://youtu.be/tFlnrm1ob4Y",
+"chapitres": [
+"M5"
+],
+"types": [
+"DiaN"
+]
+},
+{
+"titre": "DiaN, obtention rapide du rayon de la trajectoire d'une charge q dans un champ B uniforme",
+"lien": "https://youtu.be/OOdIYcvKI6k",
+"chapitres": [
+"M5"
+],
+"types": [
+"DiaN"
+]
+},
+{
+"titre": "M6, partie 1 1 a et 1 1 b, définition des moments cinétiques vectoriel et scalaire",
+"lien": "https://youtu.be/B_vegJqVuFA",
+"chapitres": [
+"M6"
+],
+"types": [
+"Cours"
+]
+},
+{
+"titre": "M6, partie 1 1 c et d, moment cinétique dans le cas des coordonnées polaires et cylindriques",
+"lien": "https://youtu.be/CsCxnNm1bpI",
+"chapitres": [
+"M6"
+],
+"types": [
+"Cours"
+]
+},
+{
+"titre": "M6, partie 1 2, moment cinétique d'un système discret de points matériels",
+"lien": "https://youtu.be/F-siMXP_SY0",
+"chapitres": [
+"M6"
+],
+"types": [
+"Cours"
+]
+},
+{
+"titre": "M6, pour aller plus loin, Moment d'inertie d'un solide continu, exemple du cylindre homogène",
+"lien": "https://youtu.be/EgvKN-NaFR0",
+"chapitres": [
+"M6"
+],
+"types": [
+"Cours"
+]
+},
+{
+"titre": "M6, parties 1.4 à 1.7, moment d'une force, couple, liaison pivot, moteur et frein",
+"lien": "https://youtu.be/pRqikjG47dw",
+"chapitres": [
+"M6"
+],
+"types": [
+"Cours"
+]
+},
+{
+"titre": "M6, partie 2, sections 1 et 2, énoncé de la loi du moment cinétique",
+"lien": "https://youtu.be/f8aPX6goICY",
+"chapitres": [
+"M6"
+],
+"types": [
+"Cours"
+]
+},
+{
+"titre": "M6, partie 2, section 3, Pendule de torsion",
+"lien": "https://youtu.be/F2NhXoWAUIo",
+"chapitres": [
+"M6"
+],
+"types": [
+"Cours"
+]
+},
+{
+"titre": "M6, partie 2 4, pendule pesant",
+"lien": "https://youtu.be/uAT1NOZjhOI",
+"chapitres": [
+"M6"
+],
+"types": [
+"Cours"
+]
+},
+{
+"titre": "M6, partie 3, approche énergétique",
+"lien": "https://youtu.be/pSLiNJE0pHs",
+"chapitres": [
+"M6"
+],
+"types": [
+"Cours"
+]
+},
+{
+"titre": "M6, Démonstration de la nullité du travail des forces internes dans un solide",
+"lien": "https://youtu.be/Yo6-yho8HlU",
+"chapitres": [
+"M6"
+],
+"types": [
+"Cours"
+]
+},
+{
+"titre": "L'essentiel, rotation autour d'un axe fixe",
+"lien": "https://youtu.be/VXF7KutbXfk",
+"chapitres": [
+"M6"
+],
+"types": [
+"Essentiel"
+]
+},
+{
+"titre": "Dian, Pendule pesant",
+"lien": "https://youtu.be/ATOgO_akMyQ",
+"chapitres": [
+"M6"
+],
+"types": [
+"DiaN"
+]
+},
+{
+"titre": "DiaN, Pendule de torsion",
+"lien": "https://youtu.be/ajWPes6YECQ",
+"chapitres": [
+"M6"
+],
+"types": [
+"DiaN"
+]
+},
+{
+"titre": "Principe du bras de levier (Ancienne version, 1/2)",
+"lien": "https://youtu.be/x9lkF3vjBjo",
+"chapitres": [
+"M6"
+],
+"types": [
+"Savoir-faire"
+]
+},
+{
+"titre": "Notion de bras de levier (Ancienne version, 2/2), application au métronome",
+"lien": "https://youtu.be/jBAX0KWxCj4",
+"chapitres": [
+"M6"
+],
+"types": [
+"Savoir-faire"
+]
+},
+{
+"titre": "Savoir faire, Principe du bras de levier (nouvelle version)",
+"lien": "https://youtu.be/yY1ZLUkDg60",
+"chapitres": [
+"M6"
+],
+"types": [
+"Savoir-faire"
+]
+},
+{
+"titre": "Savoir-faire: moment du poids pour le pendule simple",
+"lien": "https://youtu.be/GHK-nEhEP_g",
+"chapitres": [
+"M6"
+],
+"types": [
+"Savoir-faire"
+]
+},
+{
+"titre": "M7, partie 1, champ de force centrale",
+"lien": "https://youtu.be/EHrFJYf4qCY",
+"chapitres": [
+"M7"
+],
+"types": [
+"Cours"
+]
+},
+{
+"titre": "M7, partie 2, champ de force centrale conservatif",
+"lien": "https://youtu.be/zR5yxj6e14U",
+"chapitres": [
+"M7"
+],
+"types": [
+"Cours"
+]
+},
+{
+"titre": "M7, parties 3.1 à 3.3, Cas particulier du champ newtonien attracteur",
+"lien": "https://youtu.be/PWbmI6zkPPc",
+"chapitres": [
+"M7"
+],
+"types": [
+"Cours"
+]
+},
+{
+"titre": "M7, parties 3 4 et 3 5, Vitesses cosmiques et énergie mécanique",
+"lien": "https://youtu.be/CzJp-rn6YjI",
+"chapitres": [
+"M7"
+],
+"types": [
+"Cours"
+]
+},
+{
+"titre": "M7, Complément sur la géométrie des ellipses",
+"lien": "https://youtu.be/38K4JBt8J_w",
+"chapitres": [
+"M7"
+],
+"types": [
+"Cours"
+]
+},
+{
+"titre": "L'essentiel, mouvement dans un champ de force centrale conservatif",
+"lien": "https://youtu.be/eJDIWLQ1f1M",
+"chapitres": [
+"M7"
+],
+"types": [
+"Essentiel"
+]
+},
+{
+"titre": "DiaN, Énergie mécanique pour une orbite elliptique ou circulaire ?",
+"lien": "https://youtu.be/naYH4SEFl2Q",
+"chapitres": [
+"M7"
+],
+"types": [
+"DiaN"
+]
+},
+{
+"titre": "DiaN, Pourquoi a t on un mouvement plan lorsqu'on est soumis à une force centrale ?",
+"lien": "https://youtu.be/1brOZRgw9hA",
+"chapitres": [
+"M7"
+],
+"types": [
+"DiaN"
+]
+},
+{
+"titre": "DiaN, 3e loi de Képler",
+"lien": "https://youtu.be/kc-r903YD_s",
+"chapitres": [
+"M7"
+],
+"types": [
+"DiaN"
+]
+},
+{
+"titre": "DiaN, vitesse de libération",
+"lien": "https://youtu.be/H6LRCG_VQcc",
+"chapitres": [
+"M7"
+],
+"types": [
+"DiaN"
+]
+},
+{
+"titre": "DiaN, vitesse de circularisation pour une force gravitationnelle",
+"lien": "https://youtu.be/JrKlD2VLjwg",
+"chapitres": [
+"M7"
+],
+"types": [
+"DiaN"
+]
+},
+{
+"titre": "DiaN, énergie potentielle effective pour une force centrale conservative",
+"lien": "https://youtu.be/biRfGAh3g-c",
+"chapitres": [
+"M7"
+],
+"types": [
+"DiaN"
+]
+},
+{
+"titre": "Par déf, force centrale conservative ?",
+"lien": "https://youtu.be/-qFl4VbnpKU",
+"chapitres": [
+"M7"
+],
+"types": [
+"Pardef"
+]
+},
+{
+"titre": "S0, partie 1, Homogénéité",
+"lien": "https://youtu.be/PfdRpjnDgH8",
+"chapitres": [
+"S0"
+],
+"types": [
+"Cours"
+]
+},
+{
+"titre": "Point méthode, analyse dimensionnelle",
+"lien": "https://youtu.be/l9o3QecW2Hk",
+"chapitres": [
+"S0"
+],
+"types": [
+"PM"
+]
+},
+{
+"titre": "S0, partie 2, incertitudes",
+"lien": "https://youtu.be/6WI6fVDCZwc",
+"chapitres": [
+"S0"
+],
+"types": [
+"Cours"
+]
+},
+{
+"titre": "Dérivée de fonctions composées (1/2), présentation",
+"lien": "https://youtu.be/tejCkGhKs0M",
+"chapitres": [
+"S0"
+],
+"types": [
+"PM"
+]
+},
+{
+"titre": "Dérivée de fonctions composées (2/2), correction",
+"lien": "https://youtu.be/eL12EbBF80U",
+"chapitres": [
+"S0"
+],
+"types": [
+"PM"
+]
+},
+{
+"titre": "Développements limités en physique (1/2), présentation",
+"lien": "https://youtu.be/gV4t036TqHo",
+"chapitres": [
+"S0"
+],
+"types": [
+"PM"
+]
+},
+{
+"titre": "Développements limités en physique (2/2), correction",
+"lien": "https://youtu.be/oO9nZhnofjc",
+"chapitres": [
+"S0"
+],
+"types": [
+"PM"
+]
+},
+{
+"titre": "Angle de réfraction limite",
+"lien": "https://youtu.be/cYNm_0nwc74",
+"chapitres": [
+"S1"
+],
+"types": [
+"DiaN"
+]
+},
+{
+"titre": "Condition de réflexion totale",
+"lien": "https://youtu.be/iRdZpablVdI",
+"chapitres": [
+"S1"
+],
+"types": [
+"DiaN"
+]
+},
+{
+"titre": "L’essentiel sur l’optique géométrique",
+"lien": "https://youtu.be/ALNDFzfj5NQ",
+"chapitres": [
+"S1"
+],
+"types": [
+"Essentiel"
+]
+},
+{
+"titre": "Optique géométrique, partie 1, la lumière",
+"lien": "https://youtu.be/IuTHPE5BToc",
+"chapitres": [
+"S1"
+],
+"types": [
+"Cours"
+]
+},
+{
+"titre": "Optique géométrique, partie 2, lois de Descartes",
+"lien": "https://youtu.be/1dDZTVz0n74",
+"chapitres": [
+"S1"
+],
+"types": [
+"Cours"
+]
+},
+{
+"titre": "NCIS: interrogation room, Principe du miroir sans tain",
+"lien": "https://youtu.be/796zHx_vdiw",
+"chapitres": [
+"S1"
+],
+"types": [
+"Expérience"
+]
+},
+{
+"titre": "Optique géométrique, partie 3, miroir et dioptre plans",
+"lien": "https://youtu.be/LOOMgec_RuY",
+"chapitres": [
+"S1"
+],
+"types": [
+"Cours"
+]
+},
+{
+"titre": "L’énigme du biberon de lait",
+"lien": "https://youtu.be/5oXs0ruxRbk",
+"chapitres": [
+"S1"
+],
+"types": [
+"Expérience"
+]
+},
+{
+"titre": "Le mystère du doigt en triple",
+"lien": "https://youtu.be/qqzBjvEmtTA",
+"chapitres": [
+"S1"
+],
+"types": [
+"Expérience"
+]
+},
+{
+"titre": "Plongée en eaux troubles chez les axolotls",
+"lien": "https://youtu.be/u_QVmyIKyS4",
+"chapitres": [
+"S1"
+],
+"types": [
+"Expérience"
+]
+},
+{
+"titre": "Un burin dans mon aquarium",
+"lien": "https://youtu.be/69_ScPtD7R8",
+"chapitres": [
+"S1"
+],
+"types": [
+"Expérience"
+]
+},
+{
+"titre": "S10, parties I 1 à I 4, Interférences, les outils",
+"lien": "https://youtu.be/Z50Z3nbbdCM",
+"chapitres": [
+"S10"
+],
+"types": [
+"Cours"
+]
+},
+{
+"titre": "S10, partie 1, interférences, le cœur du problème",
+"lien": "https://youtu.be/mGbDAO7Usuc",
+"chapitres": [
+"S10"
+],
+"types": [
+"Cours"
+]
+},
+{
+"titre": "S10, partie 1, Interférence, démo en option",
+"lien": "https://youtu.be/r7fbmLoCkhw",
+"chapitres": [
+"S10"
+],
+"types": [
+"Cours"
+]
+},
+{
+"titre": "S10, partie 2, battements",
+"lien": "https://youtu.be/wu3dkVVi2YM",
+"chapitres": [
+"S10"
+],
+"types": [
+"Cours"
+]
+},
+{
+"titre": "S10, partie 3, ondes stationnaires, début",
+"lien": "https://youtu.be/UQK6G0KkdCw",
+"chapitres": [
+"S10"
+],
+"types": [
+"Cours"
+]
+},
+{
+"titre": "S10, partie 3, ondes stationnaires, fin",
+"lien": "https://youtu.be/r8RISdIDpco",
+"chapitres": [
+"S10"
+],
+"types": [
+"Cours"
+]
+},
+{
+"titre": "S10, partie 4, diffraction à l'infini",
+"lien": "https://youtu.be/X82xhdKwQdA",
+"chapitres": [
+"S10"
+],
+"types": [
+"Cours"
+]
+},
+{
+"titre": "Représentation de Fresnel (1/3), principe",
+"lien": "https://youtu.be/L7qd21sR5nU",
+"chapitres": [
+"S10",
+"S7"
+],
+"types": [
+"Savoir-faire"
+]
+},
+{
+"titre": "Représentation de Fresnel (2/3), application à l'addition de deux signaux",
+"lien": "https://youtu.be/s9LVY44vB7s",
+"chapitres": [
+"S10",
+"S7"
+],
+"types": [
+"Savoir-faire"
+]
+},
+{
+"titre": "Application de la représentation de Fresnel (3/3), quelques exemples",
+"lien": "https://youtu.be/lnbqEsXiMdA",
+"chapitres": [
+"S10",
+"S7"
+],
+"types": [
+"Savoir-faire"
+]
+},
+{
+"titre": "S11, partie 1, Aspect corpusculaire de la lumière",
+"lien": "https://youtu.be/D55aqpU5mfM",
+"chapitres": [
+"S11"
+],
+"types": [
+"Cours"
+]
+},
+{
+"titre": "S11, partie 2, aspect ondulatoire de la matière",
+"lien": "https://youtu.be/7CP0iHkhzeA",
+"chapitres": [
+"S11"
+],
+"types": [
+"Cours"
+]
+},
+{
+"titre": "S11, partie 3, Oscillateur Harmonique Quantique, Puits infini et atome de Bohr",
+"lien": "https://youtu.be/BQq1lKvCTlA",
+"chapitres": [
+"S11"
+],
+"types": [
+"Cours"
+]
+},
+{
+"titre": "S11, Exos 1 à 4",
+"lien": "https://youtu.be/r5mHWGwlj74",
+"chapitres": [
+"S11"
+],
+"types": [
+"TD"
+]
+},
+{
+"titre": "Quantalouette, S11, Ex09",
+"lien": "https://youtu.be/7bW6xF9MF1I",
+"chapitres": [
+"S11"
+],
+"types": [
+"TD"
+]
+},
+{
+"titre": "Quantum interference experiment with large molecules, S11, Ex14",
+"lien": "https://youtu.be/UqVaLmI_6yg",
+"chapitres": [
+"S11"
+],
+"types": [
+"TD"
+]
+},
+{
+"titre": "Principe de superposition linéaire, S11, Ex17",
+"lien": "https://youtu.be/l1aT0Rz2Dfg",
+"chapitres": [
+"S11"
+],
+"types": [
+"TD"
+]
+},
+{
+"titre": "Puits infini et niveau de Fermi, S11, Ex20",
+"lien": "https://youtu.be/DbZuuv_a7vI",
+"chapitres": [
+"S11"
+],
+"types": [
+"TD"
+]
+},
+{
+"titre": "Passage algébrique de Descartes à Newton pour les lentilles minces",
+"lien": "https://youtu.be/ovTa2IEEEj0",
+"chapitres": [
+"S2"
+],
+"types": [
+"DiaN"
+]
+},
+{
+"titre": "DiaN, image réelle d'un objet réel pour une lentille convergente: D supérieure ou égale à 4f'",
+"lien": "https://youtu.be/9PHgwUCi8nA",
+"chapitres": [
+"S2"
+],
+"types": [
+"DiaN"
+]
+},
+{
+"titre": "L’essentiel sur les lentilles minces",
+"lien": "https://youtu.be/T3nog9EKSJ8",
+"chapitres": [
+"S2"
+],
+"types": [
+"Essentiel"
+]
+},
+{
+"titre": "S2, partie 1, lentilles minces dans l’approximation de Gauss",
+"lien": "https://youtu.be/j19WY4taPNE",
+"chapitres": [
+"S2"
+],
+"types": [
+"Cours"
+]
+},
+{
+"titre": "S2, partie 2, constructions graphiques",
+"lien": "https://youtu.be/HF5o2zR8mPM",
+"chapitres": [
+"S2"
+],
+"types": [
+"Cours"
+]
+},
+{
+"titre": "S2, partie 3, relations de conjugaison",
+"lien": "https://youtu.be/wuzqU0xa6S0",
+"chapitres": [
+"S2"
+],
+"types": [
+"Cours"
+]
+},
+{
+"titre": "S2, partie 4, instruments d’optique",
+"lien": "https://youtu.be/TJ1ajAUVhIg",
+"chapitres": [
+"S2"
+],
+"types": [
+"Cours"
+]
+},
+{
+"titre": "Animation sur les défauts de l’œil",
+"lien": "https://youtu.be/QSHyidVFEsw",
+"chapitres": [
+"S2"
+],
+"types": [
+"Animation"
+]
+},
+{
+"titre": "Animation lunette astronomique",
+"lien": "https://youtu.be/xBk9Hl6tTvs",
+"chapitres": [
+"S2"
+],
+"types": [
+"Animation"
+]
+},
+{
+"titre": "Objet-image pour les lentilles",
+"lien": "https://youtu.be/St9bJM89aUI",
+"chapitres": [
+"S2"
+],
+"types": [
+"Animation"
+]
+},
+{
+"titre": "Tracé d’une image à partir d’un objet AB",
+"lien": "https://youtu.be/Y404htGFNmM",
+"chapitres": [
+"S2"
+],
+"types": [
+"Savoir-faire"
+]
+},
+{
+"titre": "Tracé d'un objet à partir d’une image A’B’",
+"lien": "https://youtu.be/XbFz0rUWSUc",
+"chapitres": [
+"S2"
+],
+"types": [
+"Savoir-faire"
+]
+},
+{
+"titre": "L’essentiel sur les circuits électriques",
+"lien": "https://youtu.be/v_-H_8wRB10",
+"chapitres": [
+"S3"
+],
+"types": [
+"Essentiel"
+]
+},
+{
+"titre": "S3, partie 1, Circuits électriques dans le cadre de l’ARQS",
+"lien": "https://youtu.be/LFiQk27hqAE",
+"chapitres": [
+"S3"
+],
+"types": [
+"Cours"
+]
+},
+{
+"titre": "S3, partie 2.1, dipôles usuels: la résistance",
+"lien": "https://youtu.be/c3e9ZrVHU7g",
+"chapitres": [
+"S3"
+],
+"types": [
+"Cours"
+]
+},
+{
+"titre": "S3, partie 2.2, dipôles usuels: le condensateur",
+"lien": "https://youtu.be/MKjnF010xeM",
+"chapitres": [
+"S3"
+],
+"types": [
+"Cours"
+]
+},
+{
+"titre": "S3, partie 2.2, dipôles usuels: la bobine",
+"lien": "https://youtu.be/O7KuqkmZhYo",
+"chapitres": [
+"S3"
+],
+"types": [
+"Cours"
+]
+},
+{
+"titre": "S3, partie 2.4, sources linéaires",
+"lien": "https://youtu.be/Wd8ZsSGNGLo",
+"chapitres": [
+"S3"
+],
+"types": [
+"Cours"
+]
+},
+{
+"titre": "S3, partie 3, association de résistances et raccourcis",
+"lien": "https://youtu.be/cV7ihzZdZAQ",
+"chapitres": [
+"S3"
+],
+"types": [
+"Cours"
+]
+},
+{
+"titre": "S3, partie 4, caractéristique de dipôles",
+"lien": "https://youtu.be/RosRQrNt2Zo",
+"chapitres": [
+"S3"
+],
+"types": [
+"Cours"
+]
+},
+{
+"titre": "S4, Circuit linéaires du premier ordre, partie 1, Expérience du RC série",
+"lien": "https://youtu.be/mnkBSEg17rE",
+"chapitres": [
+"S4"
+],
+"types": [
+"Cours"
+]
+},
+{
+"titre": "S4, partie 2, Mise en équation",
+"lien": "https://youtu.be/4Ba_2_0oiLU",
+"chapitres": [
+"S4"
+],
+"types": [
+"Cours"
+]
+},
+{
+"titre": "S4, partie 3, commutation sur un circuit RL",
+"lien": "https://youtu.be/fO38pnqPG98",
+"chapitres": [
+"S4"
+],
+"types": [
+"Cours"
+]
+},
+{
+"titre": "Expérience du circuit RC série",
+"lien": "https://youtu.be/_FTwRYAQIhA",
+"chapitres": [
+"S4"
+],
+"types": [
+"Expérience",
+"TP"
+]
+},
+{
+"titre": "L'essentiel: détermination des conditions initiales",
+"lien": "https://youtu.be/5kQwORcuAyI",
+"chapitres": [
+"S4",
+"S5"
+],
+"types": [
+"Essentiel"
+]
+},
+{
+"titre": "L'essentiel: circuits du premier ordre",
+"lien": "https://youtu.be/1someJAuFz0",
+"chapitres": [
+"S4"
+],
+"types": [
+"Essentiel"
+]
+},
+{
+"titre": "DiaN: Exemple de résolution de circuit du premier ordre",
+"lien": "https://youtu.be/xXNI_Yn3Cg4",
+"chapitres": [
+"S4"
+],
+"types": [
+"DiaN"
+]
+},
+{
+"titre": "DiaN: Charge d'un circuit RC",
+"lien": "https://youtu.be/oeXvNClYOQc",
+"chapitres": [
+"S4"
+],
+"types": [
+"DiaN"
+]
+},
+{
+"titre": "Diagrammes de phase (1/4), principe",
+"lien": "https://youtu.be/QJG9Yt7eg4c",
+"chapitres": [
+"S4"
+],
+"types": [
+"Savoir-faire"
+]
+},
+{
+"titre": "Diagrammes de phase (2/4), premier ordre",
+"lien": "https://youtu.be/S3BH-WQ9YKw",
+"chapitres": [
+"S4"
+],
+"types": [
+"Savoir-faire"
+]
+},
+{
+"titre": "Diagrammes de phase (3/4), application au COVID19",
+"lien": "https://youtu.be/MH0XN-1jW_4",
+"chapitres": [
+"S4"
+],
+"types": [
+"Savoir-faire"
+]
+},
+{
+"titre": "Diagrammes de phase (4/4), systèmes plus complexes",
+"lien": "https://youtu.be/82YcVb1ZBvM",
+"chapitres": [
+"S4"
+],
+"types": [
+"Savoir-faire"
+]
+},
+{
+"titre": "S5, partie 1, Oscillateurs amortis, régime libre",
+"lien": "https://youtu.be/np3oLodpw2M",
+"chapitres": [
+"S5"
+],
+"types": [
+"Cours"
+]
+},
+{
+"titre": "S5, partie 2, Recherche des solutions",
+"lien": "https://youtu.be/br1SkE9U0Vo",
+"chapitres": [
+"S5"
+],
+"types": [
+"Cours"
+]
+},
+{
+"titre": "L'essentiel: circuit du 2e ordre",
+"lien": "https://youtu.be/J1LAqBhiPQ4",
+"chapitres": [
+"S5"
+],
+"types": [
+"Essentiel"
+]
+},
+{
+"titre": "S6, l'oscillateur harmonique, parties 1 et 2",
+"lien": "https://youtu.be/1G5UsxES9R8",
+"chapitres": [
+"S6"
+],
+"types": [
+"Cours"
+]
+},
+{
+"titre": "S6, partie 3, Confrontation en théorie et expérience",
+"lien": "https://youtu.be/lmoHDhehZrQ",
+"chapitres": [
+"S6"
+],
+"types": [
+"Cours"
+]
+},
+{
+"titre": "L'essentiel: l'oscillateur harmonique",
+"lien": "https://youtu.be/EMBQCbn9n6k",
+"chapitres": [
+"S6"
+],
+"types": [
+"Essentiel"
+]
+},
+{
+"titre": "S7, partie 1, régime sinusoïdal forcé et notation complexe",
+"lien": "https://youtu.be/mtbVY64U7fQ",
+"chapitres": [
+"S7"
+],
+"types": [
+"Cours"
+]
+},
+{
+"titre": "S7, partie 2, impédance complexe",
+"lien": "https://youtu.be/oarBKzvv-FM",
+"chapitres": [
+"S7"
+],
+"types": [
+"Cours"
+]
+},
+{
+"titre": "S7, partie 3 1 et 3 2, étude qualitative de la résonance en courant",
+"lien": "https://youtu.be/Q1JAPjF6Z6g",
+"chapitres": [
+"S7"
+],
+"types": [
+"Cours"
+]
+},
+{
+"titre": "S7, partie 3 2 c, amplitude et déphasage pour la résonance en intensité",
+"lien": "https://youtu.be/TlPN5o4QIpQ",
+"chapitres": [
+"S7"
+],
+"types": [
+"Cours"
+]
+},
+{
+"titre": "S7, partie 3 2 c suite, lien entre facteur de qualité et largeur de résonance",
+"lien": "https://youtu.be/9LMPM6-Wtjw",
+"chapitres": [
+"S7"
+],
+"types": [
+"Cours"
+]
+},
+{
+"titre": "S7, partie 3.2.c fin, pourquoi parle t on de résonance en intensité ou en vitesse",
+"lien": "https://youtu.be/Xgk6TQCdh2U",
+"chapitres": [
+"S7"
+],
+"types": [
+"Cours"
+]
+},
+{
+"titre": "S7, partie 3.3, rôle du facteur de qualité dans la résonance en tension ou en élongation",
+"lien": "https://youtu.be/RuAecK6hZ9c",
+"chapitres": [
+"S7"
+],
+"types": [
+"Cours"
+]
+},
+{
+"titre": "S7, partie 3.4 Détermination de w0 et Q à partir de graphes expérimentaux",
+"lien": "https://youtu.be/OaDKCosR2VM",
+"chapitres": [
+"S7"
+],
+"types": [
+"Cours"
+]
+},
+{
+"titre": "Expérience de cours, S7, résonance dans le RLC série",
+"lien": "https://youtu.be/eEcj6zSbKr4",
+"chapitres": [
+"S7"
+],
+"types": [
+"TP"
+]
+},
+{
+"titre": "Savoir faire, Déterminer w0 et Q pour une résonance en vitesse à partir de graphes expérimentaux",
+"lien": "https://youtu.be/mS3E9z6hokM",
+"chapitres": [
+"S7"
+],
+"types": [
+"Savoir-faire"
+]
+},
+{
+"titre": "Savoir faire, Détermination de Q et w0 pour une résonance en élongation",
+"lien": "https://youtu.be/lijzDI59sUE",
+"chapitres": [
+"S7"
+],
+"types": [
+"Savoir-faire"
+]
+},
+{
+"titre": "Matériel de TP, le générateur basse fréquence GBF",
+"lien": "https://youtu.be/cc5qh-ecE2Q",
+"chapitres": [
+"S7"
+],
+"types": [
+"TP"
+]
+},
+{
+"titre": "Matériel de TP, l'oscilloscope, guide de survie",
+"lien": "https://youtu.be/LvbWWGnyRoc",
+"chapitres": [
+"S7"
+],
+"types": [
+"TP"
+]
+},
+{
+"titre": "Matériel de TP, mesures au multimètre en mode AC",
+"lien": "https://youtu.be/6rNykh1Suns",
+"chapitres": [
+"S7"
+],
+"types": [
+"TP"
+]
+},
+{
+"titre": "Par déf, Impédance complexe",
+"lien": "https://youtu.be/Bwr80nZXxW8",
+"chapitres": [
+"S7"
+],
+"types": [
+"Pardef"
+]
+},
+{
+"titre": "Par déf, notation complexe en régime sinusoïdal forcé",
+"lien": "https://youtu.be/QrAbmfEGpvQ",
+"chapitres": [
+"S7"
+],
+"types": [
+"Pardef"
+]
+},
+{
+"titre": "S8, filtrage linéaire, partie 1, signaux périodiques",
+"lien": "https://youtu.be/bDLAx6rHOEk",
+"chapitres": [
+"S8"
+],
+"types": [
+"Cours"
+]
+},
+{
+"titre": "S8, partie 2, notion de filtrage linéaire",
+"lien": "https://youtu.be/uwV_NXLlfVA",
+"chapitres": [
+"S8"
+],
+"types": [
+"Cours"
+]
+},
+{
+"titre": "S8, partie 2 2 d, Construction pratique d'un diagramme de Bode, exemple du filtre RC",
+"lien": "https://youtu.be/iOaxb68D0TA",
+"chapitres": [
+"S8"
+],
+"types": [
+"Cours"
+]
+},
+{
+"titre": "S8, classification des divers filtres à disposition",
+"lien": "https://youtu.be/tPdNomgUxTY",
+"chapitres": [
+"S8"
+],
+"types": [
+"Cours"
+]
+},
+{
+"titre": "S8, parties 2 3 à 2 5, gabarit, usages détournés, mise en cascade",
+"lien": "https://youtu.be/DKyddOdrxnQ",
+"chapitres": [
+"S8"
+],
+"types": [
+"Cours"
+]
+},
+{
+"titre": "S8, partie 3 1, Amortisseurs de voiture",
+"lien": "https://youtu.be/EJcE9slpzBA",
+"chapitres": [
+"S8"
+],
+"types": [
+"Cours"
+]
+},
+{
+"titre": "S8, partie 3 2, sismomètre et accéléromètre",
+"lien": "https://youtu.be/Wq9cr4X7JFs",
+"chapitres": [
+"S8"
+],
+"types": [
+"Cours"
+]
+},
+{
+"titre": "L'essentiel, reconnaître la fonction de transfert d'un filtre du premier ordre",
+"lien": "https://youtu.be/MA8YZNMTCTs",
+"chapitres": [
+"S8"
+],
+"types": [
+"Essentiel"
+]
+},
+{
+"titre": "L'essentiel, analyse qualitative d'un filtre du second ordre",
+"lien": "https://youtu.be/04p7WE6VOu8",
+"chapitres": [
+"S8"
+],
+"types": [
+"Essentiel"
+]
+},
+{
+"titre": "Savoir faire, action d'un filtre à partir de son diagramme de Bode",
+"lien": "https://youtu.be/uuL6twOdx1U",
+"chapitres": [
+"S8"
+],
+"types": [
+"Savoir-faire"
+]
+},
+{
+"titre": "S9, partie 1, Propagation d'un signal, Signaux de la vie de tous les jours",
+"lien": "https://youtu.be/eSjBN59rx7Y",
+"chapitres": [
+"S9"
+],
+"types": [
+"Cours"
+]
+},
+{
+"titre": "S9, partie 2, Notion d'onde progressive",
+"lien": "https://youtu.be/EIXhp5R6tWk",
+"chapitres": [
+"S9"
+],
+"types": [
+"Cours"
+]
+},
+{
+"titre": "S9, partie 3, onde progressive sinusoïdale",
+"lien": "https://youtu.be/o8nvT6soRJ4",
+"chapitres": [
+"S9"
+],
+"types": [
+"Cours"
+]
+},
+{
+"titre": "T0, début de l'hydrostatique",
+"lien": "https://youtu.be/6SsroJWV3VM",
+"chapitres": [
+"T0"
+],
+"types": [
+"Cours"
+]
+},
+{
+"titre": "T0, partie 3, Résultante des forces de pression",
+"lien": "https://youtu.be/n30gw5A8TlE",
+"chapitres": [
+"T0"
+],
+"types": [
+"Cours"
+]
+},
+{
+"titre": "T0, partie 4, Forces volumiques de pression",
+"lien": "https://youtu.be/k2_jqGKFhl4",
+"chapitres": [
+"T0"
+],
+"types": [
+"Cours"
+]
+},
+{
+"titre": "TD T0T1, partie 1",
+"lien": "https://youtu.be/d18akoqTae4",
+"chapitres": [
+"T0",
+"T1"
+],
+"types": [
+"TD"
+]
+},
+{
+"titre": "TDT0T1, partie 2",
+"lien": "https://youtu.be/tJq8GvrwOrY",
+"chapitres": [
+"T0",
+"T1"
+],
+"types": [
+"TD"
+]
+},
+{
+"titre": "Limitateur de pression, T0, Ex06",
+"lien": "https://youtu.be/rNdWPLfwtvA",
+"chapitres": [
+"T0"
+],
+"types": [
+"TD"
+]
+},
+{
+"titre": "Glaçons et écologie, T0, Ex08",
+"lien": "https://youtu.be/fTHAJgOo6IU",
+"chapitres": [
+"T0"
+],
+"types": [
+"TD"
+]
+},
+{
+"titre": "Flottaison de deux boules, T0, Ex09",
+"lien": "https://youtu.be/Njm3KBUJQkE",
+"chapitres": [
+"T0"
+],
+"types": [
+"TD"
+]
+},
+{
+"titre": "TDT0 - Exo 2 \"Poussée d'Archimède\"",
+"lien": "https://youtu.be/vdbDwMKLOok",
+"chapitres": [
+"T0"
+],
+"types": [
+"TD"
+]
+},
+{
+"titre": "TDT0 Exo 10 - Oscillateur d'Archimède",
+"lien": "https://youtu.be/3zgGXJEiN3Y",
+"chapitres": [
+"T0"
+],
+"types": [
+"TD"
+]
+},
+{
+"titre": "Niveaux de population dans le dioxygène, T0, Ex17",
+"lien": "https://youtu.be/_VjkVGft9nU",
+"chapitres": [
+"T0"
+],
+"types": [
+"TD"
+]
+},
+{
+"titre": "Distribution canonique dans l'hélium, T0, Ex18",
+"lien": "https://youtu.be/VdAzLxjNz4A",
+"chapitres": [
+"T0"
+],
+"types": [
+"TD"
+]
+},
+{
+"titre": "Pneu de fourgonette, T0, Ex16",
+"lien": "https://youtu.be/OP2YWCss-O8",
+"chapitres": [
+"T0"
+],
+"types": [
+"TD"
+]
+},
+{
+"titre": "Barrage hémicylindrique, T0, Ex21",
+"lien": "https://youtu.be/o45jq4sXtMI",
+"chapitres": [
+"T0"
+],
+"types": [
+"TD"
+]
+},
+{
+"titre": "Ballon atmosphérique, T0, Ex25",
+"lien": "https://youtu.be/Pl1DIUqYwCo",
+"chapitres": [
+"T0"
+],
+"types": [
+"TD"
+]
+},
+{
+"titre": "L'essentiel, travail des forces pressantes sur un système thermodynamique",
+"lien": "https://youtu.be/b9aoSWqzHP0",
+"chapitres": [
+"T0"
+],
+"types": [
+"Essentiel"
+]
+},
+{
+"titre": "L'essentiel, notion de pression dans un fluide",
+"lien": "https://youtu.be/4bo11_9oYXA",
+"chapitres": [
+"T0"
+],
+"types": [
+"Essentiel"
+]
+},
+{
+"titre": "DiaN, évolution de la pression pour le modèle de l'atmosphère isotherme",
+"lien": "https://youtu.be/KbHYb5W-cVw",
+"chapitres": [
+"T0"
+],
+"types": [
+"DiaN"
+]
+},
+{
+"titre": "T1, partie 1, théorie cinétique des gaz",
+"lien": "https://youtu.be/ktCqwVC5n9s",
+"chapitres": [
+"T1"
+],
+"types": [
+"Cours"
+]
+},
+{
+"titre": "T1, partie 2, Vocabulaire thermodynamique",
+"lien": "https://youtu.be/cUUJYNLDgTk",
+"chapitres": [
+"T1"
+],
+"types": [
+"Cours"
+]
+},
+{
+"titre": "T1 (Description microscopique et macroscopique d'un système à l'équilibre), partie 3",
+"lien": "https://youtu.be/bqJ-u8jQ-7I",
+"chapitres": [
+"T1"
+],
+"types": [
+"Cours"
+]
+},
+{
+"titre": "L'essentiel, notion d'énergie interne U",
+"lien": "https://youtu.be/XKQ3HkihIv0",
+"chapitres": [
+"T1"
+],
+"types": [
+"Essentiel"
+]
+},
+{
+"titre": "L'essentiel, théorie cinétique des gaz",
+"lien": "https://youtu.be/HsgYArgXnrA",
+"chapitres": [
+"T1"
+],
+"types": [
+"Essentiel"
+]
+},
+{
+"titre": "DiaN, notion de pression cinétique",
+"lien": "https://youtu.be/UdODT76lFfk",
+"chapitres": [
+"T1"
+],
+"types": [
+"DiaN"
+]
+},
+{
+"titre": "T2, gaz réels, phases condensée et changements d'état, partie 1",
+"lien": "https://youtu.be/ijNMe-uezY4",
+"chapitres": [
+"T2"
+],
+"types": [
+"Cours"
+]
+},
+{
+"titre": "T2, partie 2, présentation générale des changements d'état",
+"lien": "https://youtu.be/CuhtpmLiEeE",
+"chapitres": [
+"T2"
+],
+"types": [
+"Cours"
+]
+},
+{
+"titre": "T2, partie 3, diagramme P,T",
+"lien": "https://youtu.be/1ALJnYm5ZHM",
+"chapitres": [
+"T2"
+],
+"types": [
+"Cours"
+]
+},
+{
+"titre": "T2, partie 4, équilibre liquide-vapeur",
+"lien": "https://youtu.be/HH0Fcz-rouY",
+"chapitres": [
+"T2"
+],
+"types": [
+"Cours"
+]
+},
+{
+"titre": "Savoir faire, passer de 1 à n moles",
+"lien": "https://youtu.be/eoyVSGgZaAk",
+"chapitres": [
+"T2"
+],
+"types": [
+"Savoir-faire"
+]
+},
+{
+"titre": "Interpolation linéaire (1/3), principe",
+"lien": "https://youtu.be/xhCcHVWayjA",
+"chapitres": [
+"T2"
+],
+"types": [
+"Savoir-faire"
+]
+},
+{
+"titre": "Interpolation linéaire (2/3), vision intuitive",
+"lien": "https://youtu.be/S3VTX_4CyQ8",
+"chapitres": [
+"T2"
+],
+"types": [
+"Savoir-faire"
+]
+},
+{
+"titre": "Interpolation linéaire (3/3), application pratique",
+"lien": "https://youtu.be/Bgi1SMRQ2vA",
+"chapitres": [
+"T2"
+],
+"types": [
+"Savoir-faire"
+]
+},
+{
+"titre": "Interpolation linéaire par théorème de Thalès",
+"lien": "https://youtube.com/shorts/joDMRQ--gLY?feature=share",
+"chapitres": [
+"T2"
+],
+"types": [
+"Savoir-faire"
+]
+},
+{
+"titre": "Lecture table thermo, T2, Ex01",
+"lien": "https://youtu.be/NssSqHn1hF0",
+"chapitres": [
+"T2"
+],
+"types": [
+"TD"
+]
+},
+{
+"titre": "Lecture de tables thermodynamiques, T2, Ex02",
+"lien": "https://youtu.be/iXsQ4X1gZ7s",
+"chapitres": [
+"T2"
+],
+"types": [
+"TD"
+]
+},
+{
+"titre": "De l'eau qui bout à 70°C, T2, Ex03",
+"lien": "https://youtu.be/9f9elCuFDww",
+"chapitres": [
+"T2"
+],
+"types": [
+"TD"
+]
+},
+{
+"titre": "Isothermes expérimentales de SF6, T2, Ex04",
+"lien": "https://youtu.be/sPgyXsnDf9I",
+"chapitres": [
+"T2"
+],
+"types": [
+"TD"
+]
+},
+{
+"titre": "Humidité relative et masse en eau, T2, Ex05 et 06",
+"lien": "https://youtu.be/9FAIlrM3D4s",
+"chapitres": [
+"T2"
+],
+"types": [
+"TD"
+]
+},
+{
+"titre": "Marmite sous pression ! T2, Ex09",
+"lien": "https://youtu.be/jLh4GAivJ9M",
+"chapitres": [
+"T2"
+],
+"types": [
+"TD"
+]
+},
+{
+"titre": "Pression au fond des océans, T2, Ex12",
+"lien": "https://youtu.be/2PKyVu6PabA",
+"chapitres": [
+"T2"
+],
+"types": [
+"TD"
+]
+},
+{
+"titre": "Transformations d'un gaz réel, T2, Ex15",
+"lien": "https://youtu.be/8q0sHgazEvw",
+"chapitres": [
+"T2"
+],
+"types": [
+"TD"
+]
+},
+{
+"titre": "Lecture d'un abaque, T2, Ex17",
+"lien": "https://youtu.be/wz7yKmFVvCc",
+"chapitres": [
+"T2"
+],
+"types": [
+"TD"
+]
+},
+{
+"titre": "Masse de vapeur, T2, Ex18",
+"lien": "https://youtu.be/Feqtf11dAuc",
+"chapitres": [
+"T2"
+],
+"types": [
+"TD"
+]
+},
+{
+"titre": "Thermomètre de Galilée, T2, Ex21",
+"lien": "https://youtu.be/z_LwetUgJ6M",
+"chapitres": [
+"T2"
+],
+"types": [
+"TD"
+]
+},
+{
+"titre": "Cylindre et piston avec de l'eau, T2, Ex24",
+"lien": "https://youtu.be/sH6bH_oRWMo",
+"chapitres": [
+"T2"
+],
+"types": [
+"TD"
+]
+},
+{
+"titre": "Diagramme de Clapeyron, (1/4)lecture du travail",
+"lien": "https://youtu.be/HVJW3qC5glc",
+"chapitres": [
+"T2"
+],
+"types": [
+"TD"
+]
+},
+{
+"titre": "Clapeyron, (2/4) Exemple du cycle d'Ericsson",
+"lien": "https://youtu.be/ZjGxGV-spIg",
+"chapitres": [
+"T2"
+],
+"types": [
+"TD"
+]
+},
+{
+"titre": "Clapeyron, (3/4) théorème des moments",
+"lien": "https://youtu.be/_lg9BuSepmo",
+"chapitres": [
+"T2"
+],
+"types": [
+"TD"
+]
+},
+{
+"titre": "Clapeyron, application au réfrigérateur",
+"lien": "https://youtu.be/kXR_HGJXLf0",
+"chapitres": [
+"T2"
+],
+"types": [
+"TD"
+]
+},
+{
+"titre": "T3, partie 1, Transformations",
+"lien": "https://youtu.be/DQzr9HLxfH8",
+"chapitres": [
+"T3"
+],
+"types": [
+"Cours"
+]
+},
+{
+"titre": "T3, partie 2, Travail",
+"lien": "https://youtu.be/aLZTNl_hCs8",
+"chapitres": [
+"T3"
+],
+"types": [
+"Cours"
+]
+},
+{
+"titre": "T3, partie 2.3, Travaux usuels",
+"lien": "https://youtu.be/6ytgvfGlsYM",
+"chapitres": [
+"T3"
+],
+"types": [
+"Cours"
+]
+},
+{
+"titre": "T3, partie 3, transfert thermique",
+"lien": "https://youtu.be/dZOeQvPfVi8",
+"chapitres": [
+"T3"
+],
+"types": [
+"Cours"
+]
+},
+{
+"titre": "Le travail dépend du chemin suivi, T3, Ex01",
+"lien": "https://youtu.be/ohbzhTEPb3E",
+"chapitres": [
+"T3"
+],
+"types": [
+"TD"
+]
+},
+{
+"titre": "Evolution rectiligne, T3, Ex02",
+"lien": "https://youtu.be/4aTRmoEIK5k",
+"chapitres": [
+"T3"
+],
+"types": [
+"TD"
+]
+},
+{
+"titre": "Compression isotherme et détente adiabatique, T3, Ex04",
+"lien": "https://youtu.be/ZmkTB_oAgcU",
+"chapitres": [
+"T3"
+],
+"types": [
+"TD"
+]
+},
+{
+"titre": "Confinement dans trois compartiments, T3, Ex08",
+"lien": "https://youtu.be/gH8DPAPfEKM",
+"chapitres": [
+"T3"
+],
+"types": [
+"TD"
+]
+},
+{
+"titre": "Oscillations adiabatiques d'un piston, T3, Ex12",
+"lien": "https://youtu.be/bH9nDcUjWek",
+"chapitres": [
+"T3"
+],
+"types": [
+"TD"
+]
+},
+{
+"titre": "Expérience de Clément-Desormes, T3, Ex13",
+"lien": "https://youtu.be/kd4FvBhmrTc",
+"chapitres": [
+"T3"
+],
+"types": [
+"TD"
+]
+},
+{
+"titre": "Confinement d'un gaz par un liquide, T3, Ex15",
+"lien": "https://youtu.be/nN7MPDjkz1E",
+"chapitres": [
+"T3"
+],
+"types": [
+"TD"
+]
+},
+{
+"titre": "Cylindre et piston, T3, Ex16",
+"lien": "https://youtu.be/orPuAVzuG1E",
+"chapitres": [
+"T3"
+],
+"types": [
+"TD"
+]
+},
+{
+"titre": "Cycle de Lenoir, T3, Ex17",
+"lien": "https://youtu.be/IW9lSyTvplY",
+"chapitres": [
+"T3"
+],
+"types": [
+"TD"
+]
+},
+{
+"titre": "L'essentiel, comment travailler en prépa, euh, en thermo",
+"lien": "https://youtu.be/U2_km104OcU",
+"chapitres": [
+"T3"
+],
+"types": [
+"Essentiel"
+]
+},
+{
+"titre": "T4, partie 1, Premier principe",
+"lien": "https://youtu.be/lmuawOKuajQ",
+"chapitres": [
+"T4"
+],
+"types": [
+"Cours"
+]
+},
+{
+"titre": "T4, partie 2, la fonction enthalpie",
+"lien": "https://youtu.be/tB-L3UYWwlg",
+"chapitres": [
+"T4"
+],
+"types": [
+"Cours"
+]
+},
+{
+"titre": "T4, partie 3, enthalpie de changement d'état",
+"lien": "https://youtu.be/nIGE2dd1Ikk",
+"chapitres": [
+"T4"
+],
+"types": [
+"Cours"
+]
+},
+{
+"titre": "T4, partie 4, Premier principe en écoulement stationnaire",
+"lien": "https://youtu.be/dY_RP5nvKag",
+"chapitres": [
+"T4"
+],
+"types": [
+"Cours"
+]
+},
+{
+"titre": "Application directe avec changement d'état, T4, Ex02",
+"lien": "https://youtu.be/EF_6YixS_1I",
+"chapitres": [
+"T4"
+],
+"types": [
+"TD"
+]
+},
+{
+"titre": "Richtig oder Falsh, Premier principe, T4, Ex03",
+"lien": "https://youtu.be/v2UXt1R2-tU",
+"chapitres": [
+"T4"
+],
+"types": [
+"TD"
+]
+},
+{
+"titre": "Comparaison Gaz Réel et Gaz Parfait, T4, Ex08",
+"lien": "https://youtu.be/EHy4fs2XCLs",
+"chapitres": [
+"T4"
+],
+"types": [
+"TD"
+]
+},
+{
+"titre": "Arrêt par sac de sable, T4, Ex14",
+"lien": "https://youtu.be/xJEHK1ZSJ_4",
+"chapitres": [
+"T4"
+],
+"types": [
+"TD"
+]
+},
+{
+"titre": "Chauffage d'un gaz par une résistance, T4, Ex17",
+"lien": "https://youtu.be/l_9Qz3iD6BQ",
+"chapitres": [
+"T4"
+],
+"types": [
+"TD"
+]
+},
+{
+"titre": "Lecture d'un diagramme enthalpique, T4, Ex15",
+"lien": "https://youtu.be/VSXKufMuzAY",
+"chapitres": [
+"T4"
+],
+"types": [
+"TD"
+]
+},
+{
+"titre": "Fusil à air comprimé, T4, Ex18",
+"lien": "https://youtu.be/JsFFXwHKTI4",
+"chapitres": [
+"T4"
+],
+"types": [
+"TD"
+]
+},
+{
+"titre": "Calorimétrie, méthode des débits, T4, Ex19",
+"lien": "https://youtu.be/9MCBwedLapE",
+"chapitres": [
+"T4"
+],
+"types": [
+"TD"
+]
+},
+{
+"titre": "Histoires d'eau, T4, Ex20",
+"lien": "https://youtu.be/46SQqQ29ECA",
+"chapitres": [
+"T4"
+],
+"types": [
+"TD"
+]
+},
+{
+"titre": "Expérience de Rückardt, T4, Ex21",
+"lien": "https://youtu.be/bpd1lPgvZjI",
+"chapitres": [
+"T4"
+],
+"types": [
+"TD"
+]
+},
+{
+"titre": "Turboréacteur, T4, Ex22",
+"lien": "https://youtu.be/8zo83Ur1xWc",
+"chapitres": [
+"T4"
+],
+"types": [
+"TD"
+]
+},
+{
+"titre": "L'essentiel, que faire face à un exercice de thermodynamique ?",
+"lien": "https://youtu.be/eym5KnCWD10",
+"chapitres": [
+"T4"
+],
+"types": [
+"Essentiel"
+]
+},
+{
+"titre": "L'essentiel, la mystérieuse fonction enthalpie",
+"lien": "https://youtu.be/rpIq472lq4g",
+"chapitres": [
+"T4"
+],
+"types": [
+"Essentiel"
+]
+},
+{
+"titre": "L'essentiel, premier principe de la thermodynamique",
+"lien": "https://youtu.be/WT5vlr94fKc",
+"chapitres": [
+"T4"
+],
+"types": [
+"Essentiel"
+]
+},
+{
+"titre": "DiaN, premier principe en écoulement stationnaire",
+"lien": "https://youtu.be/NDvnm8X7cCo",
+"chapitres": [
+"T4"
+],
+"types": [
+"DiaN"
+]
+},
+{
+"titre": "T5, partie 1, irréversibilité en thermodynamique",
+"lien": "https://youtu.be/QqTzU3xEfVM",
+"chapitres": [
+"T5"
+],
+"types": [
+"Cours"
+]
+},
+{
+"titre": "T5, partie 2, Deuxième principe de la thermodynamique, notion d'entropie",
+"lien": "https://youtu.be/arcL-gOY01E",
+"chapitres": [
+"T5"
+],
+"types": [
+"Cours"
+]
+},
+{
+"titre": "T5, partie 3, variation d'entropie d'un système",
+"lien": "https://youtu.be/fPI8megGcmg",
+"chapitres": [
+"T5"
+],
+"types": [
+"Cours"
+]
+},
+{
+"titre": "T5, parties 4 et 5, Principe de Nernst et cas pratiques",
+"lien": "https://youtu.be/YUmmIs9nUNo",
+"chapitres": [
+"T5"
+],
+"types": [
+"Cours"
+]
+},
+{
+"titre": "Condensation de vapeur d'eau, T5, Ex05",
+"lien": "https://youtu.be/qFPVpF-op6E",
+"chapitres": [
+"T5"
+],
+"types": [
+"TD"
+]
+},
+{
+"titre": "Enoncé de Clausius du second principe, T5, Ex12",
+"lien": "https://youtu.be/2WcT4lLvOCw",
+"chapitres": [
+"T5"
+],
+"types": [
+"TD"
+]
+},
+{
+"titre": "Bilans d'énergie et d'entropie, T5, Ex13",
+"lien": "https://youtu.be/zGljePI3e2I",
+"chapitres": [
+"T5"
+],
+"types": [
+"TD"
+]
+},
+{
+"titre": "Evolution isentropique d'un mélange de gaz parfaits, T5, Ex15",
+"lien": "https://youtu.be/f7GmRgfzuUI",
+"chapitres": [
+"T5"
+],
+"types": [
+"TD"
+]
+},
+{
+"titre": "Mélange d'eau liquide et d'eau vapeur dans un calorimètre, T5, Ex17",
+"lien": "https://youtu.be/3nRBuJCDmAY",
+"chapitres": [
+"T5"
+],
+"types": [
+"TD"
+]
+},
+{
+"titre": "Vaporisation dans le vide, T5, Ex18",
+"lien": "https://youtu.be/ooiciiA-INA",
+"chapitres": [
+"T5"
+],
+"types": [
+"TD"
+]
+},
+{
+"titre": "Surfusion, T5, Ex20",
+"lien": "https://youtu.be/AFapVMlGQ1g",
+"chapitres": [
+"T5"
+],
+"types": [
+"TD"
+]
+},
+{
+"titre": "Fonction caractéristique, T5, Ex24",
+"lien": "https://youtu.be/Xdn7expggoE",
+"chapitres": [
+"T5"
+],
+"types": [
+"TD"
+]
+},
+{
+"titre": "Transformation irréversible d'un gaz parfait, T5, Ex26",
+"lien": "https://youtu.be/R7u4EIRWTdQ",
+"chapitres": [
+"T5"
+],
+"types": [
+"TD"
+]
+},
+{
+"titre": "T6, partie 1, Etude théorique des machines cycliques polythermes",
+"lien": "https://youtu.be/AW45t8r4v8o",
+"chapitres": [
+"T6"
+],
+"types": [
+"Cours"
+]
+},
+{
+"titre": "T6, partie 2, moteur à 4 temps",
+"lien": "https://youtu.be/GKCBZ-bj2MA",
+"chapitres": [
+"T6"
+],
+"types": [
+"Cours"
+]
+},
+{
+"titre": "T6, partie 3, théorèmes de Carnot",
+"lien": "https://youtu.be/q65BnaKZA70",
+"chapitres": [
+"T6"
+],
+"types": [
+"Cours"
+]
+},
+{
+"titre": "T6, partie 4, Fonctionnement d'une machine thermique avec changement d'état",
+"lien": "https://youtu.be/h7GFW6vlEFY",
+"chapitres": [
+"T6"
+],
+"types": [
+"Cours"
+]
+},
+{
+"titre": "Installation frigorifique, T6, Ex01",
+"lien": "https://youtu.be/ME2J-ZipWp0",
+"chapitres": [
+"T6"
+],
+"types": [
+"TD"
+]
+},
+{
+"titre": "Réfrigérateur réversible puis irréversible, T6, Ex02",
+"lien": "https://youtu.be/h8miwYitki8",
+"chapitres": [
+"T6"
+],
+"types": [
+"TD"
+]
+},
+{
+"titre": "Développement durable, T6, Ex03",
+"lien": "https://youtu.be/dOb966R64y4",
+"chapitres": [
+"T6"
+],
+"types": [
+"TD"
+]
+},
+{
+"titre": "Comment marche une centrale nucléaire, T6, Ex05",
+"lien": "https://youtu.be/WHeSF_D6VNs",
+"chapitres": [
+"T6"
+],
+"types": [
+"TD"
+]
+},
+{
+"titre": "Mise en route d'un réfrigérateur, T6, Ex06",
+"lien": "https://youtu.be/lc-C2IGM5Bw",
+"chapitres": [
+"T6"
+],
+"types": [
+"TD"
+]
+},
+{
+"titre": "Cycle Diesel, T6, Ex08",
+"lien": "https://youtu.be/_3dJN5Qib_s",
+"chapitres": [
+"T6"
+],
+"types": [
+"TD"
+]
+},
+{
+"titre": "Solidification et fonctionnement d'un réfrigérateur, T6, Ex07",
+"lien": "https://youtu.be/2wVDF8BNY3k",
+"chapitres": [
+"T6"
+],
+"types": [
+"TD"
+]
+},
+{
+"titre": "Machine de Linde, production de N2, T6, Ex09",
+"lien": "https://youtu.be/qB2BNvIyqnQ",
+"chapitres": [
+"T6"
+],
+"types": [
+"TD"
+]
+},
+{
+"titre": "Machine à vapeur avec surchauffe, T6, Ex10",
+"lien": "https://youtu.be/RiCx7yrVIhk",
+"chapitres": [
+"T6"
+],
+"types": [
+"TD"
+]
+},
+{
+"titre": "Machine avec fluide en écoulement, T6, Ex13",
+"lien": "https://youtu.be/ntlwiDfGT5A",
+"chapitres": [
+"T6"
+],
+"types": [
+"TD"
+]
+},
+{
+"titre": "Pompe à chaleur avec pseudo-source, T6, Ex14",
+"lien": "https://youtu.be/W5WYoAE7_a4",
+"chapitres": [
+"T6"
+],
+"types": [
+"TD"
+]
+},
+{
+"titre": "Machine à vapeur, T6, Ex15",
+"lien": "https://youtu.be/718nFJFSdvc",
+"chapitres": [
+"T6"
+],
+"types": [
+"TD"
+]
+},
+{
+"titre": "Erratum, TDT6, Ex15",
+"lien": "https://youtu.be/MHhFR9gVKLQ",
+"chapitres": [
+"T6"
+],
+"types": [
+"TD"
+]
+},
+{
+"titre": "MP XENS 2012, T6, Ex17, partie 1, diagramme de Mollier",
+"lien": "https://youtu.be/aCpNyXRco2E",
+"chapitres": [
+"T6"
+],
+"types": [
+"TD"
+]
+},
+{
+"titre": "MP XENS 2012, T6, Ex17, partie 2, pompe à chaleur, le cycle",
+"lien": "https://youtu.be/_ZwpL4YVO9I",
+"chapitres": [
+"T6"
+],
+"types": [
+"TD"
+]
+},
+{
+"titre": "MP XENS 2012, T6, Ex17, partie 3, cycle du compresseur",
+"lien": "https://youtu.be/blXStlBo6-U",
+"chapitres": [
+"T6"
+],
+"types": [
+"TD"
+]
+},
+{
+"titre": "DiaN, Théorème de Carnot pour le rendement d'un moteur ditherme",
+"lien": "https://youtu.be/LIFbSJejA2Q",
+"chapitres": [
+"T6"
+],
+"types": [
+"DiaN"
+]
+},
+{
+"titre": "DiaN, diviseur de tension",
+"lien": "https://youtu.be/q-Rzt0N78gs",
+"chapitres": [
+"S3"
+],
+"types": [
+"DiaN"
+]
+},
+{
+"titre": "DiaN, diviseur de courant",
+"lien": "https://youtu.be/3JyIYnJh8-k",
+"chapitres": [
+"S3"
+],
+"types": [
+"DiaN"
+]
+},
+{
+"titre": "DiaN, équivalence Thévenin/Norton",
+"lien": "https://youtu.be/_FjEDjBIK38",
+"chapitres": [
+"S3"
+],
+"types": [
+"DiaN"
+]
+},
+{
+"titre": "Les bases de l'électricité",
+"lien": "https://youtu.be/g8Y7RQ6bzuQ",
+"chapitres": [
+"S3"
+],
+"types": [
+"Essentiel"
+]
+},
+{
+"titre": "Méthode de TP, détermination d'une focale par observation directe et autocollimation",
+"lien": "https://youtu.be/86xVw33ymmo",
+"chapitres": [
+"S2"
+],
+"types": [
+"TP"
+]
+},
+{
+"titre": "Méthode de TP, Bessel et Silbermann",
+"lien": "https://youtu.be/y3h5wXbA19U",
+"chapitres": [
+"S2"
+],
+"types": [
+"TP"
+]
+},
+{
+"titre": "Méthode de TP, focométrie directe, effet loupe",
+"lien": "https://youtu.be/hOlMasYyluo",
+"chapitres": [
+"S2"
+],
+"types": [
+"TP"
+]
+},
+{
+"titre": "Méthode de TP, méthode de Bessel pour déterminer la focale d'une lentille convergente",
+"lien": "https://youtu.be/CuRzsw7NEkA",
+"chapitres": [
+"S2"
+],
+"types": [
+"TP"
+]
+},
+{
+"titre": "Focométrie 1, autocollimation",
+"lien": "https://youtu.be/G52c-ukof3o",
+"chapitres": [
+"S2"
+],
+"types": [
+"TP"
+]
+},
+{
+"titre": "Focométrie 2, méthode de Silbermann",
+"lien": "https://youtu.be/7XQyz407r4Q",
+"chapitres": [
+"S2"
+],
+"types": [
+"TP"
+]
+},
+{
+"titre": "Focométrie 3, méthode de Bessel",
+"lien": "https://youtu.be/hWHCcpRAB_g",
+"chapitres": [
+"S2"
+],
+"types": [
+"TP"
+]
+},
+{
+"titre": "Instruments usuels en TP d'électricité, multimètre et boîtes à décade",
+"lien": "https://youtu.be/vATBNoVAKK4",
+"chapitres": [
+"S3"
+],
+"types": [
+"TP"
+]
+},
+{
+"titre": "Goniomètre, réglages et utilisation",
+"lien": "https://youtu.be/M5z_kLhqUjM",
+"chapitres": [
+"S2"
+],
+"types": [
+"TP",
+"TP-express"
+]
+},
+{
+"titre": "Montage d'un circuit RL",
+"lien": "https://youtu.be/WkP08qd9ViU",
+"chapitres": [
+"S4"
+],
+"types": [
+"TP"
+]
+},
+{
+"titre": "Expérience de l'échelon de tension sur un circuit RL non idéal",
+"lien": "https://youtu.be/lXEHokd_dWo",
+"chapitres": [
+"S4"
+],
+"types": [
+"TP"
+]
+},
+{
+"titre": "Expérience: circuit RLC série",
+"lien": "https://youtu.be/RYX_tsd8BUs",
+"chapitres": [
+"S5"
+],
+"types": [
+"TP"
+]
+},
+{
+"titre": "Experience classique de Clément Desormes",
+"lien": "https://youtu.be/2lsx18_emKA",
+"chapitres": [
+"T4"
+],
+"types": [
+"TP"
+]
+},
+{
+"titre": "PrepaTD: Analyse dimensionnelle, énoncé",
+"lien": "https://youtube.com/shorts/nSPSkvKMz-Q",
+"chapitres": [
+"S0"
+],
+"types": [
+"PrepaTD"
+]
+},
+{
+"titre": "PrepaTD: Analyse dimensionnelle, corrigé",
+"lien": "https://youtu.be/PZWnmiiT_rA",
+"chapitres": [
+"S0"
+],
+"types": [
+"PrepaTD"
+]
+},
+{
+"titre": "PrepaTD: Pièce dans un mug, énoncé",
+"lien": "https://youtube.com/shorts/CFGRPG6eRgw?feature=share",
+"chapitres": [
+"S1"
+],
+"types": [
+"PrepaTD"
+]
+},
+{
+"titre": "PrepaTD: Pièce dans un mug, corrigé",
+"lien": "https://youtu.be/dPyzw4LygNc",
+"chapitres": [
+"S1"
+],
+"types": [
+"PrepaTD"
+]
+},
+{
+"titre": "PrepaTD: Téléobjectif, énoncé",
+"lien": "https://youtube.com/shorts/tkXR35YkITk?feature=share",
+"chapitres": [
+"S2"
+],
+"types": [
+"PrepaTD"
+]
+},
+{
+"titre": "PrepaTD: Téléobjectif, corrigé",
+"lien": "https://youtu.be/9sujC3s3E4c",
+"chapitres": [
+"S2"
+],
+"types": [
+"PrepaTD"
+]
+},
+{
+"titre": "PrepaTD: Circuits électriques de base, énoncé",
+"lien": "https://youtube.com/shorts/q2dqrkMo2Kc?feature=share",
+"chapitres": [
+"S3"
+],
+"types": [
+"PrepaTD"
+]
+},
+{
+"titre": "PrepaTD: Circuits électriques de base, corrigé",
+"lien": "https://youtu.be/CAorK-7J9k4",
+"chapitres": [
+"S3"
+],
+"types": [
+"PrepaTD"
+]
+},
+{
+"titre": "PrepaTD: Circuits du premier ordre, énoncé",
+"lien": "https://youtube.com/shorts/rxOAt-qW-qo?feature=share",
+"chapitres": [
+"S4"
+],
+"types": [
+"PrepaTD"
+]
+},
+{
+"titre": "PrepaTD: Charge d'un condensateur par induction, énoncé",
+"lien": "https://youtube.com/shorts/rkMQLM7IWGo?feature=share",
+"chapitres": [
+"I4"
+],
+"types": [
+"PrepaTD"
+]
+},
+{
+"titre": "PrepaTD: Charge d'un condensateur par induction, corrigé",
+"lien": "https://youtube.com/shorts/zv5RUfYnYAA?feature=share",
+"chapitres": [
+"I4"
+],
+"types": [
+"PrepaTD"
+]
+},
+{
+"titre": "PrepaTD: étincelle de rupture, énoncé",
+"lien": "https://youtube.com/shorts/D0sZ3RgLxxg",
+"chapitres": [
+"S5"
+],
+"types": [
+"PrepaTD"
+]
+},
+{
+"titre": "PrepaTD: étincelle de rupture, corrigé",
+"lien": "https://youtu.be/Y2EC2-_nvac",
+"chapitres": [
+"S5"
+],
+"types": [
+"PrepaTD"
+]
+},
+{
+"titre": "PrepaTD: cinématique, traversée de bateau à la dérive, énoncé",
+"lien": "https://youtube.com/shorts/HWYg5fA261Q?feature=share",
+"chapitres": [
+"M1"
+],
+"types": [
+"PrepaTD"
+]
+},
+{
+"titre": "PrepaTD: cinématique, traversée de bateau à la dérive, corrigé",
+"lien": "https://youtu.be/IfQhfxk4bhM",
+"chapitres": [
+"M1"
+],
+"types": [
+"PrepaTD"
+]
+},
+{
+"titre": "PrepaTD: équilibre de ressorts, énoncé",
+"lien": "https://youtube.com/shorts/-xZeExU0kQk?feature=share",
+"chapitres": [
+"M2"
+],
+"types": [
+"PrepaTD"
+]
+},
+{
+"titre": "Vitesse et accélération en coordonnées cylindriques",
+"lien": "https://youtu.be/AIbOwR8c42k",
+"chapitres": [
+"M1"
+],
+"types": [
+"Animation"
+]
+},
+{
+"titre": "Les coordonnées cylindriques en 1 minute",
+"lien": "https://youtube.com/shorts/E_2wi4vEXqE",
+"chapitres": [
+"M1"
+],
+"types": [
+"Animation"
+]
+},
+{
+"titre": "Vitesse et accélération en coordonnées sphériques (hors programme)",
+"lien": "https://youtu.be/YfbY69V2dR4",
+"chapitres": [
+"M1"
+],
+"types": [
+"Animation"
+]
+},
+{
+"titre": "Les coordonnées sphériques en 1 minute (hors programme)",
+"lien": "https://youtube.com/shorts/rYfazfRml90",
+"chapitres": [
+"M1"
+],
+"types": [
+"Animation"
+]
+},
+{
+"titre": "CapNum08, Régression linéaire et tirage de Monte Carlo : vitesse initiale en cinétique chimique",
+"lien": "https://youtu.be/0bHTNebsIiA",
+"chapitres": [],
+"types": [
+"CapNum"
+]
+},
+{
+"titre": "CapNum09, Régression linéaire et tirage de Monte Carlo : mesurer g",
+"lien": "https://youtu.be/qWGsayiXABE",
+"chapitres": [],
+"types": [
+"CapNum"
+]
+},
+{
+"titre": "CapNum10, intégration numérique d'une équation non linéaire : le pendule non linéaire",
+"lien": "https://youtu.be/N2untg6FpV4",
+"chapitres": [],
+"types": [
+"CapNum"
+]
+},
+{
+"titre": "CapNum11, intégration numérique d'une équation non linéaire : oscillateur de Landau",
+"lien": "https://youtu.be/JuKH655eB0A",
+"chapitres": [],
+"types": [
+"CapNum"
+]
+},
+{
+"titre": "CapNum12, intégration numérique d'une équation non linéaire : avancée du périhélie de Mercure",
+"lien": "https://youtu.be/IsRVeC8J2O0",
+"chapitres": [],
+"types": [
+"CapNum"
+]
+},
+{
+"titre": "TP01, Mesure d'un indice de réfraction",
+"lien": "https://youtu.be/xkiSuKKCrak",
+"chapitres": [],
+"types": [
+"TP-express"
+]
+},
+{
+"titre": "TP02, Un appareil photo dans votre smartphone",
+"lien": "https://youtu.be/0U5vn8nZPic",
+"chapitres": [],
+"types": [
+"TP-express"
+]
+},
+{
+"titre": "TP03, Méthodes de focométrie",
+"lien": "https://youtu.be/EJUuShjVsS8",
+"chapitres": [],
+"types": [
+"TP-express"
+]
+},
+{
+"titre": "TP04, Le viseur",
+"lien": "https://youtu.be/iZ8TzjNQsS4",
+"chapitres": [],
+"types": [
+"TP-express"
+]
+},
+{
+"titre": "TP06, GBF oscilloscope et plaque sysam",
+"lien": "https://youtu.be/jXJj0PtvIDE",
+"chapitres": [],
+"types": [
+"TP-express"
+]
+},
+{
+"titre": "TP07, Fabrication d'un condensateur artisanal",
+"lien": "https://youtu.be/ZnNFSPWxMLU",
+"chapitres": [],
+"types": [
+"TP-express"
+]
+},
+{
+"titre": "TP08, Étude énergétique d'un circuit RLC",
+"lien": "https://youtu.be/0hT2Hg1Cwws",
+"chapitres": [],
+"types": [
+"TP-express"
+]
+},
+{
+"titre": "TP09, L'accéléromètre nous mentirait-il ?",
+"lien": "https://youtu.be/d66IclttROY",
+"chapitres": [],
+"types": [
+"TP-express"
+]
+},
+{
+"titre": "TP10, Raideur d'un ressort par méthode dynamique",
+"lien": "https://youtu.be/Erz7PSRIOp0",
+"chapitres": [],
+"types": [
+"TP-express"
+]
+},
+{
+"titre": "TP11, Photodiode et luxmètre",
+"lien": "https://youtu.be/ke1qgGUfLc8",
+"chapitres": [],
+"types": [
+"TP-express"
+]
+},
+{
+"titre": "TP12, Luxmètre et mesure de distance avec arduino",
+"lien": "https://youtu.be/MCwnuAoE7Ek",
+"chapitres": [],
+"types": [
+"TP-express"
+]
+},
+{
+"titre": "TP13, Étude énergétique du pendule asymétrique",
+"lien": "https://youtu.be/NO7lpXQ_Fxg",
+"chapitres": [],
+"types": [
+"TP-express"
+]
+},
+{
+"titre": "TP14, Mesure d'une constante de torsion",
+"lien": "https://youtu.be/npo813iIWGI",
+"chapitres": [],
+"types": [
+"TP-express"
+]
+},
+{
+"titre": "TP15, Moment d'inertie d'un disque",
+"lien": "https://youtu.be/eUC9_alYH7U",
+"chapitres": [],
+"types": [
+"TP-express"
+]
+},
+{
+"titre": "TP16, Oscilloscope et mesure d'impédance",
+"lien": "https://youtu.be/oQwzkBbgo2U",
+"chapitres": [],
+"types": [
+"TP-express"
+]
+},
+{
+"titre": "TP17, Comment bien calibrer sa FFT",
+"lien": "https://youtu.be/Q6-sjgGFWiw",
+"chapitres": [],
+"types": [
+"TP-express"
+]
+},
+{
+"titre": "TP18, Applications du filtrage",
+"lien": "https://youtu.be/esnWIxK86Pg",
+"chapitres": [],
+"types": [
+"TP-express"
+]
+},
+{
+"titre": "TP19, Module d'Young via soustracteur amplificateur à ALI",
+"lien": "https://youtu.be/g9u4581LrVw",
+"chapitres": [],
+"types": [
+"TP-express"
+]
+},
+{
+"titre": "TP20, Mesure du champ magnétique terrestre",
+"lien": "https://youtu.be/ZcyfI5hrGLA",
+"chapitres": [],
+"types": [
+"TP-express"
+]
+},
+{
+"titre": "TP21, 5 méthodes pour mesurer une inductance propre",
+"lien": "https://youtu.be/aH8iMXmnGB8",
+"chapitres": [],
+"types": [
+"TP-express"
+]
+},
+{
+"titre": "TP22, Mesure d'une inductance mutuelle",
+"lien": "https://youtu.be/UpTdgKGnPnE",
+"chapitres": [],
+"types": [
+"TP-express"
+]
+},
+{
+"titre": "TP23, Fabrication d'un thermomètre à diode",
+"lien": "https://youtu.be/QAjpWVQX70c",
+"chapitres": [],
+"types": [
+"TP-express"
+]
+},
+{
+"titre": "TP24, Utilisation pratique du thermomètre à diode",
+"lien": "https://youtu.be/8WrXEfV3W8U",
+"chapitres": [],
+"types": [
+"TP-express"
+]
+},
+{
+"titre": "TP25, Valeur en eau d'un calorimètre",
+"lien": "https://youtu.be/dAMmSOpcSeE",
+"chapitres": [],
+"types": [
+"TP-express"
+]
+},
+{
+"titre": "Établissement du régime sinusoïdal forcé",
+"lien": "Physique/Animations-cours.html#S07_regime_force",
+"chapitres": [
+"S7"
+],
+"types": [
+"Animations-cours"
+]
+},
+{
+"titre": "Construction de Fresnel de la somme de deux signaux",
+"lien": "Physique/Animations-cours.html#S07_fresnel_somme",
+"chapitres": [
+"S7"
+],
+"types": [
+"Animations-cours"
+]
+},
+{
+"titre": "Construction de Fresnel pour le circuit RLC série",
+"lien": "Physique/Animations-cours.html#S07_fresnel_RLC",
+"chapitres": [
+"S7"
+],
+"types": [
+"Animations-cours"
+]
+},
+{
+"titre": "Déterminer la fréquence propre et le facteur de qualité, résonance en tension",
+"lien": "Physique/Animations-cours.html#S07_determination_Q_f0_tension",
+"chapitres": [
+"S7"
+],
+"types": [
+"Animations-cours"
+]
+},
+{
+"titre": "Déterminer la fréquence propre et le facteur de qualité, résonance en intensité",
+"lien": "Physique/Animations-cours.html#S07_determination_Q_f0_intensite",
+"chapitres": [
+"S7"
+],
+"types": [
+"Animations-cours"
+]
+}
+]
+}
