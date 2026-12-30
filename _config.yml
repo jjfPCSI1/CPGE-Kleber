@@ -1,5 +1,5 @@
 theme: jekyll-theme-architect
 title: CPGE-Kleber
 lang: fr
-# index.txt sert de modèle à index.md
-exclude: [index.txt]
+# Ces fichiers servent de modèles à index.md, informatique.md et prepa.md
+exclude: [index.txt, informatique.txt, prepa.txt]

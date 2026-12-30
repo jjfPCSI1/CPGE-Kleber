@@ -24,6 +24,7 @@
 <div class="video"><a href="https://youtu.be/q-Rzt0N78gs" data-video="q-Rzt0N78gs"><img src="https://i.ytimg.com/vi/q-Rzt0N78gs/mqdefault.jpg" alt="" loading="lazy"><span>DiaN, diviseur de tension</span></a></div>
 <div class="video"><a href="https://youtu.be/3JyIYnJh8-k" data-video="3JyIYnJh8-k"><img src="https://i.ytimg.com/vi/3JyIYnJh8-k/mqdefault.jpg" alt="" loading="lazy"><span>DiaN, diviseur de courant</span></a></div>
 <div class="video"><a href="https://youtu.be/_FjEDjBIK38" data-video="_FjEDjBIK38"><img src="https://i.ytimg.com/vi/_FjEDjBIK38/mqdefault.jpg" alt="" loading="lazy"><span>DiaN, équivalence Thévenin/Norton</span></a></div>
+<div class="video"><a href="https://youtu.be/N1uQboYyHiE" data-video="N1uQboYyHiE"><img src="https://i.ytimg.com/vi/N1uQboYyHiE/mqdefault.jpg" alt="" loading="lazy"><span>Diviseur de tension, démonstration rapide</span></a></div>
 </div>
 
 ### [S4, Circuits du premier ordre](S4.html)

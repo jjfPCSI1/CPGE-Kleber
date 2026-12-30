@@ -13,7 +13,8 @@
     if (!lien || e.ctrlKey || e.metaKey || e.shiftKey) return;
     e.preventDefault();
     const lecteur = document.createElement('iframe');
-    lecteur.src = 'https://www.youtube.com/embed/' + lien.dataset.video + '?autoplay=1';
+    lecteur.src = 'https://www.youtube.com/embed/' + lien.dataset.video + '?autoplay=1' +
+      (lien.dataset.debut ? '&start=' + lien.dataset.debut : '');
     lecteur.title = lien.textContent.trim();
     lecteur.allow = 'accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture';
     lecteur.allowFullscreen = true;

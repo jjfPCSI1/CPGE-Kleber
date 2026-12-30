@@ -13,7 +13,11 @@
 "Expérience": "Expériences amusantes",
 "Animations-cours": "Animations des notes de cours",
 "TP-express": "TP-express",
-"CapNum": "CapNum (capacités numériques)"
+"CapNum": "CapNum (capacités numériques)",
+"Python": "Python",
+"Informatique": "Algorithmique et bases de données",
+"Prépa": "La prépa au lycée Kléber",
+"Conférence": "Conférences"
 },
 "chapitres": {
 "S0": {
@@ -4095,6 +4099,342 @@
 ],
 "types": [
 "Animation"
+]
+},
+{
+"titre": "PrepaTD: équilibre de ressorts, corrigé",
+"lien": "https://youtu.be/R3kRfQcvKnM",
+"chapitres": [
+"M2"
+],
+"types": [
+"PrepaTD"
+]
+},
+{
+"titre": "PrepaTD: Circuits du premier ordre, corrigé, 1/2",
+"lien": "https://youtu.be/0jgNpP-33YM",
+"chapitres": [
+"S4"
+],
+"types": [
+"PrepaTD"
+]
+},
+{
+"titre": "PrepaTD: Circuits du premier ordre, corrigé, 2/2",
+"lien": "https://youtu.be/IUELKnhLtgc",
+"chapitres": [
+"S4"
+],
+"types": [
+"PrepaTD"
+]
+},
+{
+"titre": "Diviseur de tension, démonstration rapide",
+"lien": "https://youtu.be/N1uQboYyHiE",
+"chapitres": [
+"S3"
+],
+"types": [
+"DiaN"
+]
+},
+{
+"titre": "Gentils et Méchants (1/3), le principe",
+"lien": "https://youtu.be/TR4EwaVldk8",
+"chapitres": [
+"S3"
+],
+"types": [
+"Savoir-faire"
+]
+},
+{
+"titre": "Gentils et Méchants (2/3), les équations différentielles",
+"lien": "https://youtu.be/EuOBUC5Olnw",
+"chapitres": [
+"S3"
+],
+"types": [
+"Savoir-faire"
+]
+},
+{
+"titre": "Gentils et Méchants (3/3), la ligue des Méchants !",
+"lien": "https://youtu.be/Gt1bt6xXGTU",
+"chapitres": [
+"S3"
+],
+"types": [
+"Savoir-faire"
+]
+},
+{
+"titre": "Astuce: Loi des nœuds en termes de potentiel ou théorème de Millman",
+"lien": "https://youtu.be/o__hjAOPPww",
+"chapitres": [
+"S3"
+],
+"types": [
+"Savoir-faire"
+]
+},
+{
+"titre": "Expérience amusante à deux ampoules, partie 1",
+"lien": "https://youtu.be/cFFwhBugkIQ",
+"chapitres": [
+"S3"
+],
+"types": [
+"Expérience"
+]
+},
+{
+"titre": "Expérience amusante à deux ampoules, partie 2",
+"lien": "https://youtu.be/cdqjouE80CM",
+"chapitres": [
+"S3"
+],
+"types": [
+"Expérience"
+]
+},
+{
+"titre": "Deux ampoules identiques, solution",
+"lien": "https://youtu.be/hhDPDnH73Rg",
+"chapitres": [
+"S3"
+],
+"types": [
+"Expérience"
+]
+},
+{
+"titre": "Méthode de la tangente, système du premier ordre",
+"lien": "https://youtu.be/h5vOUubhU40",
+"chapitres": [
+"S4"
+],
+"types": [
+"Savoir-faire"
+]
+},
+{
+"titre": "Résolution d'un exercice sur les régimes transitoires, Cahier de vacances SUP vers SPE",
+"lien": "https://youtu.be/bEfFurzRCiQ",
+"chapitres": [
+"S4"
+],
+"types": [
+"TD"
+]
+},
+{
+"titre": "ChatGPT4o et le régime transitoire",
+"lien": "https://youtu.be/UYRTu0fTLRw",
+"chapitres": [
+"S4"
+],
+"types": [
+"Expérience"
+]
+},
+{
+"titre": "ChatGPT4o et le régime transitoire (avec sous-titres)",
+"lien": "https://youtu.be/Rw450hP1rW0",
+"chapitres": [
+"S4"
+],
+"types": [
+"Expérience"
+]
+},
+{
+"titre": "Savoir-faire: détermination des caractéristiques d'une fonction sinusoïdale",
+"lien": "https://youtu.be/2YDX-XDQRw4",
+"chapitres": [
+"S6"
+],
+"types": [
+"Savoir-faire"
+]
+},
+{
+"titre": "Sommer deux signaux sinusoïdaux de même fréquence sans calculatrice",
+"lien": "https://youtu.be/wL2W_Bd67XU",
+"chapitres": [
+"S10"
+],
+"types": [
+"Savoir-faire"
+]
+},
+{
+"titre": "Aliasing aka repliement du spectre de Fourier",
+"lien": "https://youtu.be/CdFFnG1SlYs",
+"chapitres": [
+"S8"
+],
+"types": [
+"Savoir-faire"
+]
+},
+{
+"titre": "Symétries et invariances du champ magnétique",
+"lien": "https://youtu.be/xnXXbszkRjo",
+"chapitres": [
+"I1"
+],
+"types": [
+"Savoir-faire"
+]
+},
+{
+"titre": "TD I1 et I2, partie 2",
+"lien": "https://youtu.be/6wfmF_RmsVc",
+"chapitres": [
+"I2"
+],
+"types": [
+"TD"
+]
+},
+{
+"titre": "Bras de levier",
+"lien": "https://youtu.be/PRlrl9ZVXL8",
+"chapitres": [
+"M6"
+],
+"types": [
+"Savoir-faire"
+]
+},
+{
+"titre": "Détermination de distance focale pour lentille divergente",
+"lien": "https://youtu.be/QX5Mq3mHDKc",
+"chapitres": [
+"S2"
+],
+"types": [
+"TP"
+]
+},
+{
+"titre": "Compression adiabatique d'un gaz avec combustion spontanée",
+"lien": "https://youtu.be/hRo1owfh0Xc",
+"chapitres": [
+"T3"
+],
+"types": [
+"Expérience"
+]
+},
+{
+"titre": "Savoir faire, résoudre un système linéaire par pivot de Gauss",
+"lien": "https://youtu.be/uWEOKbogsQU",
+"chapitres": [
+"S0"
+],
+"types": [
+"Savoir-faire"
+]
+},
+{
+"titre": "Python, instructions conditionnelles",
+"lien": "https://youtu.be/t3KJrCInlRc",
+"chapitres": [],
+"types": [
+"Python"
+]
+},
+{
+"titre": "Python, boucle while",
+"lien": "https://youtu.be/CTpxsXkC6Uk",
+"chapitres": [],
+"types": [
+"Python"
+]
+},
+{
+"titre": "Python, boucle for",
+"lien": "https://youtu.be/5racpQZ0Rzw",
+"chapitres": [],
+"types": [
+"Python"
+]
+},
+{
+"titre": "Python, notion de liste",
+"lien": "https://youtu.be/v5UUvFTMxgs",
+"chapitres": [],
+"types": [
+"Python"
+]
+},
+{
+"titre": "Python, opérations sur les listes et coûts associés",
+"lien": "https://youtu.be/t358cif-OHo",
+"chapitres": [],
+"types": [
+"Python"
+]
+},
+{
+"titre": "Python, erreur logique courante",
+"lien": "https://youtu.be/VNXTTL16FmE",
+"chapitres": [],
+"types": [
+"Python"
+]
+},
+{
+"titre": "Une prépa scientifique (PCSI, MP2I ou MPSI) au Lycée Kléber, la parole aux élèves !",
+"lien": "https://youtu.be/fvHkja7OVXw",
+"chapitres": [],
+"types": [
+"Prépa"
+]
+},
+{
+"titre": "Un Prix Nobel au Lycée Kléber ! Une conférence de Jean-Pierre Sauvage sur les moteurs moléculaires",
+"lien": "https://youtu.be/EweyccERvpI",
+"chapitres": [],
+"types": [
+"Conférence"
+]
+},
+{
+"titre": "Conférence sur internet par Emeric Tourniaire au lycée Kléber, 23/01/23",
+"lien": "https://youtu.be/sVkc52ouV5Q",
+"chapitres": [],
+"types": [
+"Conférence"
+]
+},
+{
+"titre": "L'essentiel: estimation de la complexité sur un exemple",
+"lien": "https://youtu.be/9Oi0tQchkHg",
+"chapitres": [],
+"types": [
+"Informatique"
+]
+},
+{
+"titre": "L'essentiel: preuve d'algorithme par invariant de boucle",
+"lien": "https://youtu.be/AtR-RlsBeQw",
+"chapitres": [],
+"types": [
+"Informatique"
+]
+},
+{
+"titre": "BDD1, Lecture guidée du poly sur les bases de données",
+"lien": "https://youtu.be/Fsv14IU17IY",
+"chapitres": [],
+"types": [
+"Informatique"
 ]
 },
 {

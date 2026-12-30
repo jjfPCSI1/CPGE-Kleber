@@ -20,7 +20,7 @@ title: La physique de CPGE en vidéo
 
 {TYPES}
 
-Les notes de cours et les TD sont rassemblés sur [la page des pdf](Physique/pdf.html). Les vidéos d'informatique ont [leur propre page](informatique.html).
+Les notes de cours et les TD sont rassemblés sur [la page des pdf](Physique/pdf.html). Les vidéos d'informatique ont [leur propre page](informatique.html), tout comme [la prépa au lycée Kléber et les conférences](prepa.html).
 
 ## Absent une semaine ?
 

@@ -3,6 +3,7 @@ import csv
 import glob
 import html
 import os
+import re
 
 # L'ordre de cette liste est celui des rubriques dans les pages de chapitre
 ASSOC_TYPES = {'Essentiel': "L'essentiel du cours",
@@ -21,6 +22,13 @@ ASSOC_TYPES = {'Essentiel': "L'essentiel du cours",
 AUTRES_TYPES = {'Animations-cours': 'Animations des notes de cours',
                 'TP-express': 'TP-express',
                 'CapNum': 'CapNum (capacités numériques)'}
+
+# Les vidéos hors des chapitres de physique, à mettre dans donnees_videos.csv avec un
+# chapitre vide. Elles remplacent {TYPE} dans les modèles informatique.txt et prepa.txt
+HORS_CHAPITRE = {'Python': 'Python',
+                 'Informatique': 'Algorithmique et bases de données',
+                 'Prépa': 'La prépa au lycée Kléber',
+                 'Conférence': 'Conférences'}
 
 # Couleur de chaque bloc sur la page d'accueil
 COULEURS = {'Outils transversaux': '#5b6470', 'Optique': '#b45309', 'Electricité': '#1d6fa8',
@@ -89,9 +97,12 @@ def vignette(video):
         image = "{{ '/" + image + "' | relative_url }}"
     else:
         image = 'https://i.ytimg.com/vi/{}/mqdefault.jpg'.format(code)
+    # Une adresse en ?t=541 commence la lecture à 541 secondes
+    debut = re.search(r'[?&]t=(\d+)', video['Lien'])
+    debut = ' data-debut="{}"'.format(debut.group(1)) if debut else ''
     classe = 'video short' if '/shorts/' in video['Lien'] else 'video'
-    return ('<div class="{}"><a href="{}" data-video="{}"><img src="{}" alt="" loading="lazy">'
-            '<span>{}</span></a></div>\n').format(classe, html.escape(video['Lien']), code, image,
+    return ('<div class="{}"><a href="{}" data-video="{}"{}><img src="{}" alt="" loading="lazy">'
+            '<span>{}</span></a></div>\n').format(classe, html.escape(video['Lien']), code, debut, image,
                                                html.escape(video['Titre']))
 
 def grille(videos, classe='grille'):
@@ -212,6 +223,15 @@ def fabrique_accueil(matiere='Physique'):
     with open('index.md', 'w') as f:
         f.write(s)
 
+def fabrique_page_hors_chapitre(nom):
+    """ Fabrique nom.md en remplaçant {Python}, {Conférence}, etc dans nom.txt par les vidéos """
+    with open('{}.txt'.format(nom)) as f:
+        s = f.read()
+    for type in HORS_CHAPITRE:
+        s = s.replace('{' + type + '}', grille([v for v in DONNEES_VIDEOS if v['Type'] == type]).strip())
+    with open('{}.md'.format(nom), 'w') as f:
+        f.write(s)
+
 if __name__ == '__main__':
 
     CHAP_PHYS = lecture_chap('chapitres_physique.csv')
@@ -221,7 +241,7 @@ if __name__ == '__main__':
     DONNEES_VIDEOS, MATIERES, TYPES = lecture_donnees('donnees_videos.csv')
 
     # Création des différents répertoires
-    for matiere in MATIERES:
+    for matiere in CHAP:
         if not os.path.exists(matiere):
             os.mkdir(matiere)
             print('Création du répertoire {}/'.format(matiere))
@@ -265,6 +285,8 @@ if __name__ == '__main__':
             fabrique_page_type(type, matiere)
 
     fabrique_accueil()
+    fabrique_page_hors_chapitre('informatique')
+    fabrique_page_hors_chapitre('prepa')
 
     # Et pour finir, la liste des vidéos pour le champ de recherche
     from fabrique_recherche import fabrique_recherche

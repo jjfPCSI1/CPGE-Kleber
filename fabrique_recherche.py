@@ -10,7 +10,7 @@ import csv
 import json
 import re
 
-from fabrique_sous_pages import ASSOC_TYPES, AUTRES_TYPES, identifiant, lecture_chap, lecture_donnees
+from fabrique_sous_pages import ASSOC_TYPES, AUTRES_TYPES, HORS_CHAPITRE, identifiant, lecture_chap, lecture_donnees
 
 
 def fabrique_recherche():
@@ -43,7 +43,7 @@ def fabrique_recherche():
             ajoute(a['Fichier'], a['Titre'], 'Physique/Animations-cours.html#' + a['Fichier'],
                    a['Chapitre'], 'Animations-cours')
 
-    donnees = {'types': {**ASSOC_TYPES, **AUTRES_TYPES},
+    donnees = {'types': {**ASSOC_TYPES, **AUTRES_TYPES, **HORS_CHAPITRE},
                'chapitres': {c: {'titre': d['Titre'].strip(), 'bloc': d['Bloc']} for c, d in chapitres.items()},
                'videos': list(videos.values())}
     with open('recherche.json', 'w') as f:
